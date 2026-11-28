@@ -70,7 +70,7 @@
   {
     "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
     "name": "Falcon 9 Block 5 | USSF-380",
-    "net": "2026-11-29T04:39:03Z",
+    "net": "2026-11-29T06:26:45Z",
     "net_precision": {
       "id": 0,
       "name": "Second",
@@ -138,7 +138,7 @@
         "source": "youtube.com",
         "publisher": "SPACE AFFAIRS",
         "title": "GO! - SpaceX - Falcon 9 - USSF-380 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
-        "description": "Launch Date: November 28, 2026 (PST)\nLaunch Time: 8:39 p.m. PST (November 29, 0439 UTC, 05:39 CET)\nLaunch Window: Open until November 29, 12:39 a.m. PST\nLaunch Site: SLC-4E - Vandenberg Space Force Base, California\nTargeted Orbit: Low Earth Orbit (LEO)\nLaunch Inclination: Southeast\nLaunch Status: Scheduled and announced \n\nMission: USSF-380\nLaunch Provider: SpaceX\nLauncher System: Falcon 9 (Booster 1083 - Turnaround time 32 days)\nFlight for the Booster: 27\nPrevious Flights of the Booster: 26 - USSF-62, OneWeb Launch 20, NROL-145, Transporter-18, and 22 Starlink missions\nDroneship: Of Course I Still Love You (OCISLY)\n\nPrice: $74 million (Reusable version, without payload)\nDiameter: 3,7 m\nHeight: 70 meters\nPayload to Orbit: 22,800 LEO / 8,300 GTO\nLift-Off Thrust: 7,607 kilonewtons\nFairin...",
+        "description": "Launch Date: November 28, 2026 (PST)\nLaunch Time: 10:26 p.m. PST (November 29, 0626 UTC, 07:26 CET)\nLaunch Window: Open until November 29, 12:39 a.m. PST\nLaunch Site: SLC-4E - Vandenberg Space Force Base, California\nTargeted Orbit: Low Earth Orbit (LEO)\nLaunch Inclination: Southeast\nLaunch Status: Scheduled and announced \n\nMission: USSF-380\nLaunch Provider: SpaceX\nLauncher System: Falcon 9 (Booster 1083 - Turnaround time 32 days)\nFlight for the Booster: 27\nPrevious Flights of the Booster: 26 - USSF-62, OneWeb Launch 20, NROL-145, Transporter-18, and 22 Starlink missions\nDroneship: Of Course I Still Love You (OCISLY)\n\nPrice: $74 million (Reusable version, without payload)\nDiameter: 3,7 m\nHeight: 70 meters\nPayload to Orbit: 22,800 LEO / 8,300 GTO\nLift-Off Thrust: 7,607 kilonewtons\nFairi...",
         "feature_image": "https://i.ytimg.com/vi/xpfmP-4EGIw/maxresdefault.jpg?v=6afebd48",
         "url": "https://www.youtube.com/watch?v=xpfmP-4EGIw",
         "type": {
@@ -150,7 +150,7 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-11-29T04:26:00Z",
+        "start_time": "2026-11-29T06:13:00Z",
         "end_time": null,
         "live": false
       },
@@ -159,7 +159,7 @@
         "source": "youtube.com",
         "publisher": "Spaceflight Now",
         "title": "SpaceX Falcon 9 rocket launches U.S. Space Force satellites from Vandenberg, California",
-        "description": "Watch live coverage as SpaceX launches a Falcon 9 rocket from California carrying a classified payload for the U.S. Space Force. Liftoff from Space Launch Complex 4E (SLC-4E) at Vandenberg Space Force Base is scheduled for Saturday, Nov. 28, during a window that opens at 8:39 p.m. PST / 11:39 p.m. EDT (0439 UTC on Sunday).\n\nThe first-stage booster, serial number B1082, launching for an 27th time, will land on the drone ship 'Of Course I Still Love You' about 8.5 minutes into the flight.\n\nThe USSF-380 mission will take a south-easterly trajectory upon departure from Vandenberg. \n\nLive commentary from Spaceflight Now's Will Robinson-Smith will be provided starting about 30 minutes prior to launch.\n\nVideos like this are made possible by the support of our members. Join this channel to ge...",
+        "description": "Watch live coverage as SpaceX launches a Falcon 9 rocket from California carrying a classified payload for the U.S. Space Force. Liftoff from Space Launch Complex 4E (SLC-4E) at Vandenberg Space Force Base is scheduled for Saturday, Nov. 28 at 10:26 p.m. PST  (1:26 a.m. EST / 0626 UTC on Sunday).\n\nThe first-stage booster, serial number B1082, launching for an 27th time, will land on the drone ship 'Of Course I Still Love You' about 8.5 minutes into the flight.\n\nThe USSF-380 mission will take a south-easterly trajectory upon departure from Vandenberg. \n\nLive commentary from Spaceflight Now's Will Robinson-Smith will be provided starting about 30 minutes prior to launch.\n\nVideos like this are made possible by the support of our members. Join this channel to get access to perks:\nhttps://...",
         "feature_image": "https://i.ytimg.com/vi/IwYSJ4ne7GM/maxresdefault.jpg?v=6b097deb",
         "url": "https://www.youtube.com/watch?v=IwYSJ4ne7GM",
         "type": {
@@ -171,7 +171,7 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-11-29T04:09:00Z",
+        "start_time": "2026-11-29T05:56:00Z",
         "end_time": null,
         "live": false
       },
@@ -213,7 +213,7 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-11-29T04:27:00Z",
+        "start_time": "2026-11-29T06:15:00Z",
         "end_time": null,
         "live": false
       }
@@ -223,11 +223,11 @@
   {
     "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
     "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
-    "net": "2026-11-29T15:47:00Z",
+    "net": "2026-11-29T15:47:23Z",
     "net_precision": {
-      "id": 1,
-      "name": "Minute",
-      "abbrev": "MIN"
+      "id": 0,
+      "name": "Second",
+      "abbrev": "SEC"
     },
     "status": {
       "id": 1,
@@ -346,6 +346,27 @@
           "code": "en"
         },
         "start_time": "2026-11-29T15:23:00Z",
+        "end_time": null,
+        "live": false
+      },
+      {
+        "priority": 13,
+        "source": "youtube.com",
+        "publisher": "Spaceflight Now",
+        "title": "Watch Live: SpaceX Falcon 9 rocket launches Cygnus space station cargo ship from Cape Canaveral",
+        "description": "Watch live coverage as SpaceX launches a Falcon 9 rocket carrying Northrop Grumman's Cygnus cargo ship on a cargo resupply mission to the International Space Station. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for 10:47 a.m. EST on Sunday, Nov. 29 (1547 UTC). The first-stage booster, making its ninth flight, will land back at Cape Canaveral's Landing Zone 40 about seven and a half minutes after launch. \n\nOur live coverage of the NG-25 mission, with commentary by Will Robinson-Smith, will begin about an hour prior to launch.\n\nVideos like this are made possible by the support of our members. Join this channel to get access to perks:\nhttps://www.youtube.com/channel/UCoLdERT4-TJ82PJOHSrsZLQ/join",
+        "feature_image": "https://i.ytimg.com/vi/qroRtpNHVFU/maxresdefault.jpg?v=6b0ae650",
+        "url": "https://www.youtube.com/watch?v=qroRtpNHVFU",
+        "type": {
+          "id": 3,
+          "name": "Unofficial Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-11-29T14:47:00Z",
         "end_time": null,
         "live": false
       },
