@@ -40672,6 +40672,37 @@
     "mission_patches": [],
     "vid_urls": []
   },
+  "d74afbc7-0de5-491c-be05-4e9c31f736ac": {
+    "mission": {
+      "type": "Resupply",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      },
+      "description": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA."
+    },
+    "rocket_full_name": "Falcon 9 Block 5",
+    "pad_lat": 28.56194122,
+    "pad_lon": -80.57735736,
+    "mission_patches": [],
+    "vid_urls": [
+      {
+        "url": "https://www.youtube.com/watch?v=p60kliiJUTs"
+      },
+      {
+        "url": "https://plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commercial-resupply-services-25-launch/"
+      },
+      {
+        "url": "https://x.com/i/broadcasts/2gqOaJVRyzQolq"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=qroRtpNHVFU"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=wp27QzrSj1s"
+      }
+    ]
+  },
   "__years__": [
     2020,
     2021,
