@@ -40657,6 +40657,21 @@
     "mission_patches": [],
     "vid_urls": []
   },
+  "13270554-4bdb-42ae-916f-1bb54492204f": {
+    "mission": {
+      "type": "Earth Science",
+      "orbit": {
+        "abbrev": "SSO",
+        "name": "Sun-Synchronous Orbit"
+      },
+      "description": "Share-ride of 4 commercial Earth observation and technology demonstration satellites to SSO, including CAS' AIRSAT-12 & 13 X-band radar Earth observation satellites. Details TBD."
+    },
+    "rocket_full_name": "Long March 6C",
+    "pad_lat": 38.86913,
+    "pad_lon": 111.57956,
+    "mission_patches": [],
+    "vid_urls": []
+  },
   "__years__": [
     2020,
     2021,
