@@ -4,9 +4,9 @@
     "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
     "net": "2026-11-29T15:47:23Z",
     "status": {
-      "id": 9,
-      "name": "Payload Deployed",
-      "abbrev": "Deployed"
+      "id": 3,
+      "name": "Launch Successful",
+      "abbrev": "Success"
     },
     "launch_service_provider": {
       "id": 121,
