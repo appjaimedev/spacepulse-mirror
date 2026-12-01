@@ -40728,6 +40728,21 @@
       }
     ]
   },
+  "8b46d360-6b3b-423f-9036-d5568e485624": {
+    "mission": {
+      "type": "Navigation",
+      "orbit": {
+        "abbrev": "SSO",
+        "name": "Sun-Synchronous Orbit"
+      },
+      "description": "3 navigation signal augmentation satellites by Huoyan Location Digital Intelligence Technology Service Co., Ltd. and MinoSpace using Low Earth orbit Positioning, Navigation and Timing (LEO-PNT) technology."
+    },
+    "rocket_full_name": "Kinetica 1",
+    "pad_lat": 21.133333,
+    "pad_lon": 112.683333,
+    "mission_patches": [],
+    "vid_urls": []
+  },
   "__years__": [
     2020,
     2021,
