@@ -1,5 +1,63 @@
 [
   {
+    "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
+    "name": "Soyuz 2.1b | 16 x Rassvet-3",
+    "net": "2026-12-03T04:00:00Z",
+    "status": {
+      "id": 3,
+      "name": "Launch Successful",
+      "abbrev": "Success"
+    },
+    "launch_service_provider": {
+      "id": 63,
+      "name": "Russian Federal Space Agency (ROSCOSMOS)",
+      "country_code": null
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Soyuz 2.1b"
+      }
+    },
+    "pad": {
+      "name": "43/3 (43L)",
+      "location": {
+        "name": "Plesetsk Cosmodrome, Russian Federation"
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg"
+    }
+  },
+  {
+    "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
+    "name": "Kuaizhou 11 | DEAR-6 & DEAR-11",
+    "net": "2026-12-02T11:56:00Z",
+    "status": {
+      "id": 3,
+      "name": "Launch Successful",
+      "abbrev": "Success"
+    },
+    "launch_service_provider": {
+      "id": 194,
+      "name": "ExPace",
+      "country_code": null
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Kuaizhou 11"
+      }
+    },
+    "pad": {
+      "name": "Launch Area 95A",
+      "location": {
+        "name": "Jiuquan Satellite Launch Center, People's Republic of China"
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg"
+    }
+  },
+  {
     "id": "8b46d360-6b3b-423f-9036-d5568e485624",
     "name": "Kinetica 1 | Tiangang Group 01",
     "net": "2026-12-01T01:49:00Z",
