@@ -444,7 +444,26 @@
         "live": false
       }
     ],
-    "mission_patches": []
+    "mission_patches": [
+      {
+        "id": 1360,
+        "name": "NROL-53",
+        "priority": 10,
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/nrol-53_mission_patch_20261204053553.png",
+        "agency": {
+          "response_mode": "list",
+          "id": 121,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "name": "SpaceX",
+          "abbrev": "SpX",
+          "type": {
+            "id": 3,
+            "name": "Commercial"
+          }
+        },
+        "response_mode": "normal"
+      }
+    ]
   },
   {
     "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
