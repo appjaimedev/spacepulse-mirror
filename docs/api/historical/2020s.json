@@ -2,7 +2,7 @@
   {
     "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
     "name": "Soyuz 2.1b | 16 x Rassvet-3",
-    "net": "2026-12-03T04:00:00Z",
+    "net": "2026-12-03T03:30:00Z",
     "status": {
       "id": 3,
       "name": "Launch Successful",
@@ -19,7 +19,7 @@
       }
     },
     "pad": {
-      "name": "43/3 (43L)",
+      "name": "Unknown Pad",
       "location": {
         "name": "Plesetsk Cosmodrome, Russian Federation"
       }
