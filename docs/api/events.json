@@ -1,31 +1,5 @@
 [
   {
-    "id": 1579,
-    "name": "Shenzhou 23 Landing",
-    "type": {
-      "id": 9,
-      "name": "Spacecraft Landing"
-    },
-    "date": "2026-11-29T21:16:00Z",
-    "description": "The Shenzhou 23 Descent Capsule will land in the desert near Jiuquan Satellite Launch Center, China, bringing Zhang Zhiyuan, Lai Ka-ying and Muhammad Zeeshan Ali back to Earth as part of the eleventh mission to the Chinese Space Station.",
-    "video_url": null,
-    "launch": null,
-    "feature_image": null
-  },
-  {
-    "id": 1575,
-    "name": "NG-25 Cygnus Capture",
-    "type": {
-      "id": 29,
-      "name": "Spacecraft Capture"
-    },
-    "date": "2026-12-01T07:35:00Z",
-    "description": "NASA TV will livestream the rendezvous and capture of Northrop Grumman's NG-25 Cygnus cargo craft to the International Space Station.",
-    "video_url": null,
-    "launch": null,
-    "feature_image": null
-  },
-  {
     "id": 1572,
     "name": "NASA Roman First Images Reveal",
     "type": {
