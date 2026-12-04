@@ -40773,6 +40773,34 @@
     "mission_patches": [],
     "vid_urls": []
   },
+  "8bf5f61e-a7e1-41e6-aede-7b87e4beebab": {
+    "mission": {
+      "type": "Earth Science",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      },
+      "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and…"
+    },
+    "rocket_full_name": "Falcon 9 Block 5",
+    "pad_lat": 28.56194122,
+    "pad_lon": -80.57735736,
+    "mission_patches": [],
+    "vid_urls": [
+      {
+        "url": "https://www.youtube.com/watch?v=jH1r8hpNY78"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Mn8S3YsgJXU"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=95gIKH_Bk4A"
+      },
+      {
+        "url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM"
+      }
+    ]
+  },
   "__years__": [
     2020,
     2021,
