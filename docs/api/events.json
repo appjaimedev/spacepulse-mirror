@@ -1,18 +1,5 @@
 [
   {
-    "id": 1572,
-    "name": "NASA Roman First Images Reveal",
-    "type": {
-      "id": 20,
-      "name": "Press Event"
-    },
-    "date": "2026-12-07T20:30:00Z",
-    "description": "NASA will release the first images from its Nancy Grace Roman Space Telescope during a live stream from the American Geophysical Union (AGU) Annual Meeting in San Francisco.\r\n\r\nThe images will showcase the unique scientific capabilities of Roman, which will soon capture deep, panoramic, never-before-seen views of the universe to explore the mysteries of dark energy, dark matter, and worlds outside our solar system.",
-    "video_url": null,
-    "launch": null,
-    "feature_image": null
-  },
-  {
     "id": 1580,
     "name": "BepiColombo JAXA MMO separation",
     "type": {
