@@ -40230,7 +40230,7 @@
         "abbrev": "MEO",
         "name": "Medium Earth Orbit"
       },
-      "description": "Note: Payload identity uncertain. Glonass-K are the third generation of satellite design for GLONASS satellite navigation system. GLONASS is a Russian space-based navigation system comparable to the similar GPS and Galileo systems. This generation improves on accuracy, power consumption and design…"
+      "description": "Note: Kosmos designation uncertain. Glonass-K are the third generation of satellite design for GLONASS satellite navigation system. GLONASS is a Russian space-based navigation system comparable to the similar GPS and Galileo systems. This generation improves on accuracy, power consumption and desig…"
     },
     "rocket_full_name": "Soyuz 2.1b Fregat-M",
     "pad_lat": 62.9273,
@@ -40868,6 +40868,21 @@
     "rocket_full_name": "Long March 4B",
     "pad_lat": 40.960482,
     "pad_lon": 100.298059,
+    "mission_patches": [],
+    "vid_urls": []
+  },
+  "4fa7ff46-0475-41a1-ab4b-3eeea7386f54": {
+    "mission": {
+      "type": "Earth Science",
+      "orbit": {
+        "abbrev": "SSO",
+        "name": "Sun-Synchronous Orbit"
+      },
+      "description": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7."
+    },
+    "rocket_full_name": "Long March 4B",
+    "pad_lat": 38.863128,
+    "pad_lon": 111.589567,
     "mission_patches": [],
     "vid_urls": []
   },
