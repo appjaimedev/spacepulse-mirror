@@ -40886,6 +40886,51 @@
     "mission_patches": [],
     "vid_urls": []
   },
+  "8fca9e92-5fe8-405e-8713-a4c9ccff9c95": {
+    "mission": {
+      "type": "Government/Top Secret",
+      "orbit": {
+        "abbrev": "N/A",
+        "name": "Unknown"
+      },
+      "description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit."
+    },
+    "rocket_full_name": "Falcon 9 Block 5",
+    "pad_lat": 34.632,
+    "pad_lon": -120.611,
+    "mission_patches": [
+      {
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/nrol-53_mission_patch_20261204053553.png",
+        "priority": 10
+      }
+    ],
+    "vid_urls": [
+      {
+        "url": "https://www.youtube.com/watch?v=wTJnX7n0Vss"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pWOkk3kEZ-c"
+      },
+      {
+        "url": "https://x.com/i/broadcasts/2rJRYjqaenZgAn"
+      }
+    ]
+  },
+  "a2987e9d-6996-4d39-a386-4de61b3f122d": {
+    "mission": {
+      "type": "Government/Top Secret",
+      "orbit": {
+        "abbrev": "SSO",
+        "name": "Sun-Synchronous Orbit"
+      },
+      "description": "Classified satellite(s) for the Russian military."
+    },
+    "rocket_full_name": "Angara 1.2",
+    "pad_lat": 62.927319,
+    "pad_lon": 40.574897,
+    "mission_patches": [],
+    "vid_urls": []
+  },
   "__years__": [
     2020,
     2021,

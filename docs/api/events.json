@@ -1,18 +1,5 @@
 [
   {
-    "id": 1580,
-    "name": "BepiColombo JAXA MMO separation",
-    "type": {
-      "id": 13,
-      "name": "Spacecraft Release"
-    },
-    "date": "2026-12-09T22:47:00Z",
-    "description": "Separation in high Mercury orbit of JAXA’s Mercury Magnetospheric Orbiter (MMO) “Mio” from the Mercury Planetary Orbiter (MPO) for the ESA-JAXA BepiColombo mission.",
-    "video_url": null,
-    "launch": null,
-    "feature_image": null
-  },
-  {
     "id": 384,
     "name": "Solar Orbiter Venus Flyby",
     "type": {
