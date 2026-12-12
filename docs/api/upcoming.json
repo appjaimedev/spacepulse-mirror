@@ -134,7 +134,7 @@
     "webcast_live": false,
     "vid_urls": [
       {
-        "priority": 8,
+        "priority": 7,
         "source": "youtube.com",
         "publisher": "SPACE AFFAIRS",
         "title": "GO! - SpaceX - Falcon 9 - USSF-321 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
@@ -151,6 +151,27 @@
           "code": "en"
         },
         "start_time": "2026-12-13T23:58:00Z",
+        "end_time": null,
+        "live": false
+      },
+      {
+        "priority": 9,
+        "source": "youtube.com",
+        "publisher": "NASASpaceflight",
+        "title": "SpaceX Launches Falcon 9 with USSF-321",
+        "description": "Launch Window: December 13th 16:11-20:11 PST (00:11-04:11 UTC on the 14th)\nCurrent T0: December 13th at 16:11:00 PST (00:11:00 UTC on the 14th)\n\nMission: Falcon 9 launch of USSF-321 mission for the US Space Force\nLaunch location: Space Launch Complex 4 East (SLC-4E), Vandenberg Space Force Base, Earth. \nTarget orbit: Low-Earth Orbit (LEO), 80º orbit\nBooster: B1093-19; 43d 20h 6min 26s turnaround\nPast customer missions: SDA T1TL-B, SDA T1TL-C, Transporter 16.\nPast Starlink missions: 11-11, 15-5, 15-9, 15-2, 17-4, 11-14, 15-12, 17-30, 17-26, 17-36, 17-54, 15-14, 17-38, 15-27, 15-18.\nSatellites launched: 548, will be 565 after this mission\nBooster recovery: Of Course I Still Love You (OCISLY)\nFairing recovery: Doug\nRocket trajectory: South-Southeast\nPayload mass: Unknown, but likely arou...",
+        "feature_image": "https://i.ytimg.com/vi/xLMwPl33QMU/maxresdefault.jpg?v=6b1b4e7e",
+        "url": "https://www.youtube.com/watch?v=xLMwPl33QMU",
+        "type": {
+          "id": 3,
+          "name": "Unofficial Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-13T23:11:00Z",
         "end_time": null,
         "live": false
       },
@@ -384,7 +405,7 @@
   },
   {
     "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-    "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+    "name": "Falcon 9 Block 5 | USSF-491",
     "net": "2026-12-17T02:21:00Z",
     "net_precision": {
       "id": 1,
@@ -392,9 +413,9 @@
       "abbrev": "MIN"
     },
     "status": {
-      "id": 8,
-      "name": "To Be Confirmed",
-      "abbrev": "TBC"
+      "id": 1,
+      "name": "Go for Launch",
+      "abbrev": "Go"
     },
     "launch_service_provider": {
       "id": 121,
@@ -419,7 +440,7 @@
       }
     },
     "mission": {
-      "name": "USSF-xxx (\"R-8\")",
+      "name": "USSF-491",
       "type": "Government/Top Secret",
       "orbit": {
         "abbrev": "LEO",
@@ -447,7 +468,29 @@
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg"
     },
     "webcast_live": false,
-    "vid_urls": [],
+    "vid_urls": [
+      {
+        "priority": 10,
+        "source": "x.com",
+        "publisher": "X",
+        "title": "USSF-491 Mission",
+        "description": "Livestream on X",
+        "feature_image": "https://pbs.twimg.com/media/HZSd93qbgAAEILS.jpg",
+        "url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr",
+        "type": {
+          "id": 1,
+          "name": "Official Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-17T02:09:00Z",
+        "end_time": null,
+        "live": false
+      }
+    ],
     "mission_patches": []
   },
   {
