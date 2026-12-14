@@ -40931,6 +40931,71 @@
     "mission_patches": [],
     "vid_urls": []
   },
+  "548df42c-ae26-4cc9-921a-f0042941911a": {
+    "mission": {
+      "type": "Earth Science",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      },
+      "description": "Note: Payload and customer identities are uncertain. 6th of the BlackSky Gen-3 high resolution Earth-imaging satellites."
+    },
+    "rocket_full_name": "Electron",
+    "pad_lat": -39.260881,
+    "pad_lon": 177.865826,
+    "mission_patches": [],
+    "vid_urls": []
+  },
+  "5ce59e3a-c343-430f-ae4e-e608ba536754": {
+    "mission": {
+      "type": "Communications",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      },
+      "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites."
+    },
+    "rocket_full_name": "Long March 12",
+    "pad_lat": 19.59755,
+    "pad_lon": 110.936481,
+    "mission_patches": [],
+    "vid_urls": [
+      {
+        "url": "https://www.youtube.com/watch?v=f_72kKO26wk"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=olmTsPOEWuA"
+      }
+    ]
+  },
+  "204d06d4-dc38-4551-9f8b-129db30504c5": {
+    "mission": {
+      "type": "Government/Top Secret",
+      "orbit": {
+        "abbrev": "PO",
+        "name": "Polar Orbit"
+      },
+      "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program. The Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, gl…"
+    },
+    "rocket_full_name": "Falcon 9 Block 5",
+    "pad_lat": 34.632,
+    "pad_lon": -120.611,
+    "mission_patches": [],
+    "vid_urls": [
+      {
+        "url": "https://www.youtube.com/watch?v=XZOgRpGg8hc"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=7TI9xdmhjt0"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=xLMwPl33QMU"
+      },
+      {
+        "url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk"
+      }
+    ]
+  },
   "__years__": [
     2020,
     2021,
