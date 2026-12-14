@@ -1,12 +1,12 @@
 [
   {
     "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-    "name": "Electron | BlackSky Gen-3 6",
-    "net": "2026-12-14T12:15:00Z",
+    "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
+    "net": "2026-12-14T12:34:00Z",
     "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
+      "id": 3,
+      "name": "Launch Successful",
+      "abbrev": "Success"
     },
     "launch_service_provider": {
       "id": 147,
@@ -19,7 +19,7 @@
       }
     },
     "pad": {
-      "name": "Unknown Pad",
+      "name": "Rocket Lab Launch Complex 1A",
       "location": {
         "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
       }

@@ -13,19 +13,6 @@
     "feature_image": null
   },
   {
-    "id": 1136,
-    "name": "Europa Clipper Earth Flyby",
-    "type": {
-      "id": 23,
-      "name": "Flyby"
-    },
-    "date": "2026-12-31T00:00:00Z",
-    "description": "NASA’s Europa Clipper will fly by Earth for a second and final gravity assist on its way to Jupiter.",
-    "video_url": null,
-    "launch": null,
-    "feature_image": null
-  },
-  {
     "id": 362,
     "name": "SNC-1 Dream Chaser Berthing",
     "type": {
