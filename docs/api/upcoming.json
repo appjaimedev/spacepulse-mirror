@@ -329,7 +329,7 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-17T23:13:00Z",
+        "start_time": "2026-12-18T00:07:00Z",
         "end_time": null,
         "live": false
       },
@@ -371,7 +371,7 @@
           "name": "French",
           "code": "fr"
         },
-        "start_time": "2026-12-17T23:13:00Z",
+        "start_time": "2026-12-18T00:07:00Z",
         "end_time": null,
         "live": false
       }
@@ -994,16 +994,16 @@
   {
     "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
     "name": "Vega-C | IRIDE 1",
-    "net": "2026-12-23T09:44:00Z",
+    "net": "2026-12-23T09:44:25Z",
     "net_precision": {
-      "id": 1,
-      "name": "Minute",
-      "abbrev": "MIN"
+      "id": 0,
+      "name": "Second",
+      "abbrev": "SEC"
     },
     "status": {
-      "id": 8,
-      "name": "To Be Confirmed",
-      "abbrev": "TBC"
+      "id": 1,
+      "name": "Go for Launch",
+      "abbrev": "Go"
     },
     "launch_service_provider": {
       "id": 159,
@@ -1031,8 +1031,8 @@
       "name": "IRIDE 1",
       "type": "Earth Science",
       "orbit": {
-        "abbrev": "SSO",
-        "name": "Sun-Synchronous Orbit"
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
       }
     },
     "pad": {
@@ -1299,74 +1299,6 @@
     "mission": {
       "name": "LOXSAT 1",
       "type": "Technology",
-      "orbit": {
-        "abbrev": "LEO",
-        "name": "Low Earth Orbit"
-      }
-    },
-    "pad": {
-      "name": "Unknown Pad",
-      "latitude": -39.260881,
-      "longitude": 177.865826,
-      "location": {
-        "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "country": {
-          "id": 51,
-          "name": "New Zealand",
-          "alpha_2_code": "NZ",
-          "alpha_3_code": "NZL",
-          "nationality_name": "Kiwi",
-          "nationality_name_composed": "Kiwi"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
-  },
-  {
-    "id": "f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
-    "name": "Electron | iQPS Launch 11",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": {
-      "id": 14,
-      "name": "Year",
-      "abbrev": "Y"
-    },
-    "status": {
-      "id": 2,
-      "name": "To Be Determined",
-      "abbrev": "TBD"
-    },
-    "launch_service_provider": {
-      "id": 147,
-      "name": "Rocket Lab",
-      "abbrev": "RL",
-      "country": [
-        {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Electron",
-        "full_name": "Electron",
-        "reusable": false
-      }
-    },
-    "mission": {
-      "name": "iQPS Launch 11",
-      "type": "Earth Science",
       "orbit": {
         "abbrev": "LEO",
         "name": "Low Earth Orbit"
@@ -1935,74 +1867,6 @@
     "mission_patches": []
   },
   {
-    "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
-    "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": {
-      "id": 11,
-      "name": "Quarter 4",
-      "abbrev": "Q4"
-    },
-    "status": {
-      "id": 2,
-      "name": "To Be Determined",
-      "abbrev": "TBD"
-    },
-    "launch_service_provider": {
-      "id": 121,
-      "name": "SpaceX",
-      "abbrev": "SpX",
-      "country": [
-        {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Falcon 9",
-        "full_name": "Falcon 9 Block 5",
-        "reusable": true
-      }
-    },
-    "mission": {
-      "name": "SDA Tranche 1 Transport Layer D",
-      "type": "Government/Top Secret",
-      "orbit": {
-        "abbrev": "PO",
-        "name": "Polar Orbit"
-      }
-    },
-    "pad": {
-      "name": "Space Launch Complex 4E",
-      "latitude": 34.632,
-      "longitude": -120.611,
-      "location": {
-        "name": "Vandenberg SFB, CA, USA",
-        "country": {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
-  },
-  {
     "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
     "name": "Gravity-2 | Demo Flight",
     "net": "2026-12-31T00:00:00Z",
@@ -2123,6 +1987,74 @@
     "image": {
       "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
+    "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
+    "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
+    "net": "2026-12-31T00:00:00Z",
+    "net_precision": {
+      "id": 11,
+      "name": "Quarter 4",
+      "abbrev": "Q4"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 121,
+      "name": "SpaceX",
+      "abbrev": "SpX",
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Falcon 9",
+        "full_name": "Falcon 9 Block 5",
+        "reusable": true
+      }
+    },
+    "mission": {
+      "name": "SDA Tranche 1 Transport Layer D",
+      "type": "Government/Top Secret",
+      "orbit": {
+        "abbrev": "PO",
+        "name": "Polar Orbit"
+      }
+    },
+    "pad": {
+      "name": "Space Launch Complex 4E",
+      "latitude": 34.632,
+      "longitude": -120.611,
+      "location": {
+        "name": "Vandenberg SFB, CA, USA",
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
     },
     "webcast_live": false,
     "vid_urls": [],
@@ -4703,6 +4635,74 @@
     "mission_patches": []
   },
   {
+    "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
+    "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
+    "net": "2027-03-31T00:00:00Z",
+    "net_precision": {
+      "id": 8,
+      "name": "Quarter 1",
+      "abbrev": "Q1"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 1046,
+      "name": "Isar Aerospace",
+      "abbrev": "ISAR",
+      "country": [
+        {
+          "id": 4,
+          "name": "Germany",
+          "alpha_2_code": "DE",
+          "alpha_3_code": "DEU",
+          "nationality_name": "German",
+          "nationality_name_composed": "Germano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Spectrum",
+        "full_name": "Spectrum",
+        "reusable": false
+      }
+    },
+    "mission": {
+      "name": "AT-Astra and Others (Spectrum Flight 3)",
+      "type": "Technology",
+      "orbit": {
+        "abbrev": "SSO",
+        "name": "Sun-Synchronous Orbit"
+      }
+    },
+    "pad": {
+      "name": "Orbital Launch Pad",
+      "latitude": 69.1084,
+      "longitude": 15.5895,
+      "location": {
+        "name": "Andøya Spaceport",
+        "country": {
+          "id": 49,
+          "name": "Norway",
+          "alpha_2_code": "NO",
+          "alpha_3_code": "NOR",
+          "nationality_name": "Norwegian",
+          "nationality_name_composed": "Norwegian"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spectrum_on_the_image_20250321072643.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spectrum_on_the_image_thumbnail_20250321072643.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
     "id": "526b4a0f-f0c9-4a20-9066-e9fc8c79307b",
     "name": "Ariane 62 Block 2 | PLATO",
     "net": "2027-03-31T00:00:00Z",
@@ -4788,74 +4788,6 @@
         "response_mode": "normal"
       }
     ]
-  },
-  {
-    "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
-    "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
-    "net": "2027-03-31T00:00:00Z",
-    "net_precision": {
-      "id": 8,
-      "name": "Quarter 1",
-      "abbrev": "Q1"
-    },
-    "status": {
-      "id": 2,
-      "name": "To Be Determined",
-      "abbrev": "TBD"
-    },
-    "launch_service_provider": {
-      "id": 1046,
-      "name": "Isar Aerospace",
-      "abbrev": "ISAR",
-      "country": [
-        {
-          "id": 4,
-          "name": "Germany",
-          "alpha_2_code": "DE",
-          "alpha_3_code": "DEU",
-          "nationality_name": "German",
-          "nationality_name_composed": "Germano"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Spectrum",
-        "full_name": "Spectrum",
-        "reusable": false
-      }
-    },
-    "mission": {
-      "name": "AT-Astra and Others (Spectrum Flight 3)",
-      "type": "Technology",
-      "orbit": {
-        "abbrev": "SSO",
-        "name": "Sun-Synchronous Orbit"
-      }
-    },
-    "pad": {
-      "name": "Orbital Launch Pad",
-      "latitude": 69.1084,
-      "longitude": 15.5895,
-      "location": {
-        "name": "Andøya Spaceport",
-        "country": {
-          "id": 49,
-          "name": "Norway",
-          "alpha_2_code": "NO",
-          "alpha_3_code": "NOR",
-          "nationality_name": "Norwegian",
-          "nationality_name_composed": "Norwegian"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spectrum_on_the_image_20250321072643.jpeg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spectrum_on_the_image_thumbnail_20250321072643.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
   },
   {
     "id": "260a062e-ddff-410f-a17a-cc3241a5df47",
@@ -5693,6 +5625,74 @@
     "mission_patches": []
   },
   {
+    "id": "b40f5810-e8b6-4f2c-8686-8bde7ab950a1",
+    "name": "Electron | PolSIR-2",
+    "net": "2027-06-30T00:00:00Z",
+    "net_precision": {
+      "id": 7,
+      "name": "Month",
+      "abbrev": "M"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 147,
+      "name": "Rocket Lab",
+      "abbrev": "RL",
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Electron",
+        "full_name": "Electron",
+        "reusable": false
+      }
+    },
+    "mission": {
+      "name": "PolSIR-2",
+      "type": "Earth Science",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      }
+    },
+    "pad": {
+      "name": "Unknown Pad",
+      "latitude": -39.260881,
+      "longitude": 177.865826,
+      "location": {
+        "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "country": {
+          "id": 51,
+          "name": "New Zealand",
+          "alpha_2_code": "NZ",
+          "alpha_3_code": "NZL",
+          "nationality_name": "Kiwi",
+          "nationality_name_composed": "Kiwi"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
     "id": "846775f9-6a84-4a63-9077-660feffa4dab",
     "name": "Vega-C | CSG-4",
     "net": "2027-06-30T00:00:00Z",
@@ -5761,13 +5761,13 @@
     "mission_patches": []
   },
   {
-    "id": "b40f5810-e8b6-4f2c-8686-8bde7ab950a1",
-    "name": "Electron | PolSIR-2",
+    "id": "02e34864-4363-4056-b884-9d4a7a9cd5e8",
+    "name": "Falcon 9 Block 5 | Trinity",
     "net": "2027-06-30T00:00:00Z",
     "net_precision": {
-      "id": 7,
-      "name": "Month",
-      "abbrev": "M"
+      "id": 9,
+      "name": "Quarter 2",
+      "abbrev": "Q2"
     },
     "status": {
       "id": 2,
@@ -5775,9 +5775,9 @@
       "abbrev": "TBD"
     },
     "launch_service_provider": {
-      "id": 147,
-      "name": "Rocket Lab",
-      "abbrev": "RL",
+      "id": 121,
+      "name": "SpaceX",
+      "abbrev": "SpX",
       "country": [
         {
           "id": 2,
@@ -5791,38 +5791,38 @@
     },
     "rocket": {
       "configuration": {
-        "name": "Electron",
-        "full_name": "Electron",
-        "reusable": false
+        "name": "Falcon 9",
+        "full_name": "Falcon 9 Block 5",
+        "reusable": true
       }
     },
     "mission": {
-      "name": "PolSIR-2",
-      "type": "Earth Science",
+      "name": "Trinity",
+      "type": "Technology",
       "orbit": {
-        "abbrev": "LEO",
-        "name": "Low Earth Orbit"
+        "abbrev": "GTO",
+        "name": "Geostationary Transfer Orbit"
       }
     },
     "pad": {
       "name": "Unknown Pad",
-      "latitude": -39.260881,
-      "longitude": 177.865826,
+      "latitude": 28.458,
+      "longitude": -80.528,
       "location": {
-        "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "name": "Cape Canaveral SFS, FL, USA",
         "country": {
-          "id": 51,
-          "name": "New Zealand",
-          "alpha_2_code": "NZ",
-          "alpha_3_code": "NZL",
-          "nationality_name": "Kiwi",
-          "nationality_name_composed": "Kiwi"
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
         }
       }
     },
     "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg"
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
     },
     "webcast_live": false,
     "vid_urls": [],
@@ -6006,74 +6006,6 @@
       "orbit": {
         "abbrev": "SSO",
         "name": "Sun-Synchronous Orbit"
-      }
-    },
-    "pad": {
-      "name": "Unknown Pad",
-      "latitude": 28.458,
-      "longitude": -80.528,
-      "location": {
-        "name": "Cape Canaveral SFS, FL, USA",
-        "country": {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
-  },
-  {
-    "id": "02e34864-4363-4056-b884-9d4a7a9cd5e8",
-    "name": "Falcon 9 Block 5 | Trinity",
-    "net": "2027-06-30T00:00:00Z",
-    "net_precision": {
-      "id": 9,
-      "name": "Quarter 2",
-      "abbrev": "Q2"
-    },
-    "status": {
-      "id": 2,
-      "name": "To Be Determined",
-      "abbrev": "TBD"
-    },
-    "launch_service_provider": {
-      "id": 121,
-      "name": "SpaceX",
-      "abbrev": "SpX",
-      "country": [
-        {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Falcon 9",
-        "full_name": "Falcon 9 Block 5",
-        "reusable": true
-      }
-    },
-    "mission": {
-      "name": "Trinity",
-      "type": "Technology",
-      "orbit": {
-        "abbrev": "GTO",
-        "name": "Geostationary Transfer Orbit"
       }
     },
     "pad": {
@@ -7194,6 +7126,74 @@
       "orbit": {
         "abbrev": "GTO",
         "name": "Geostationary Transfer Orbit"
+      }
+    },
+    "pad": {
+      "name": "Launch Complex 39A",
+      "latitude": 28.60822681,
+      "longitude": -80.60428186,
+      "location": {
+        "name": "Kennedy Space Center, FL, USA",
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193632.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
+    "id": "1c4ac109-3f35-42a0-9105-3205ae4a38d4",
+    "name": "Falcon Heavy | USSF-155",
+    "net": "2027-06-30T00:00:00Z",
+    "net_precision": {
+      "id": 15,
+      "name": "Fiscal Year",
+      "abbrev": "FY"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 121,
+      "name": "SpaceX",
+      "abbrev": "SpX",
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Falcon Heavy",
+        "full_name": "Falcon Heavy",
+        "reusable": true
+      }
+    },
+    "mission": {
+      "name": "USSF-155",
+      "type": "Government/Top Secret",
+      "orbit": {
+        "abbrev": "N/A",
+        "name": "Unknown"
       }
     },
     "pad": {
