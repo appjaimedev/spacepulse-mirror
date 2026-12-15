@@ -716,9 +716,9 @@
       "abbrev": "MIN"
     },
     "status": {
-      "id": 8,
-      "name": "To Be Confirmed",
-      "abbrev": "TBC"
+      "id": 1,
+      "name": "Go for Launch",
+      "abbrev": "Go"
     },
     "launch_service_provider": {
       "id": 121,
@@ -2705,7 +2705,7 @@
   },
   {
     "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
-    "name": "New Glenn | Blue Ring-1",
+    "name": "New Glenn | Raven-1",
     "net": "2027-01-31T00:00:00Z",
     "net_precision": {
       "id": 7,
@@ -2740,7 +2740,7 @@
       }
     },
     "mission": {
-      "name": "Blue Ring-1",
+      "name": "Raven-1",
       "type": "Space Situational Awareness",
       "orbit": {
         "abbrev": "GTO",
