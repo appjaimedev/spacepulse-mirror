@@ -1,5 +1,34 @@
 [
   {
+    "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+    "name": "Kinetica 1 | 2 satellites",
+    "net": "2026-12-16T03:21:00Z",
+    "status": {
+      "id": 3,
+      "name": "Launch Successful",
+      "abbrev": "Success"
+    },
+    "launch_service_provider": {
+      "id": 1040,
+      "name": "CAS Space",
+      "country_code": null
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Kinetica 1"
+      }
+    },
+    "pad": {
+      "name": "Yellow Sea (launch location 6)",
+      "location": {
+        "name": "Haiyang Oriental Spaceport"
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhongke-1a_image_20220912002218.png"
+    }
+  },
+  {
     "id": "548df42c-ae26-4cc9-921a-f0042941911a",
     "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
     "net": "2026-12-14T12:34:00Z",
