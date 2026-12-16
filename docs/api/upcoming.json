@@ -1,80 +1,12 @@
 [
   {
-    "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-    "name": "HASTE | Blizzard",
-    "net": "2026-12-16T17:30:00Z",
-    "net_precision": {
-      "id": 2,
-      "name": "Hour",
-      "abbrev": "HR"
-    },
-    "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
-    },
-    "launch_service_provider": {
-      "id": 147,
-      "name": "Rocket Lab",
-      "abbrev": "RL",
-      "country": [
-        {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Electron",
-        "full_name": "Electron",
-        "reusable": false
-      }
-    },
-    "mission": {
-      "name": "Blizzard",
-      "type": "Government/Top Secret",
-      "orbit": {
-        "abbrev": "Sub",
-        "name": "Suborbital"
-      }
-    },
-    "pad": {
-      "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-      "latitude": 37.833262,
-      "longitude": -75.488235,
-      "location": {
-        "name": "Wallops Flight Facility, Virginia, USA",
-        "country": {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
-  },
-  {
     "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
     "name": "Falcon 9 Block 5 | USSF-491",
-    "net": "2026-12-17T02:21:00Z",
+    "net": "2026-12-17T02:25:37Z",
     "net_precision": {
-      "id": 1,
-      "name": "Minute",
-      "abbrev": "MIN"
+      "id": 0,
+      "name": "Second",
+      "abbrev": "SEC"
     },
     "status": {
       "id": 1,
@@ -138,7 +70,7 @@
         "source": "youtube.com",
         "publisher": "SPACE AFFAIRS",
         "title": "GO! - SpaceX - Falcon 9 - USSF-491 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
-        "description": "Launch Date: December 16, 2026 (PST)\nLaunch Time: 6:21 p.m. PST (December 17, 0221 UTC, 03:21 CET)\nLaunch Window: Open until 7:21 p.m. PST\nLaunch Site: SLC-4E - Vandenberg Space Force Base, California\nTargeted Orbit: Low Earth Orbit (LEO)\nLaunch Inclination: Southeast\nLaunch Status: Scheduled and announced \n\nMission: USSF-391\nLaunch Provider: SpaceX\nLauncher System: Falcon 9 (Booster 1093 - Turnaround time 47 days)\nFlight for the Booster: 19\nPrevious Flights of the Booster: 18 - SDA-T1TL-B, SDA-T1TL-C, Transporter-16, and 15 Starlink missions\nDroneship: Of Course I Still Love You (OCISLY)\n\nPrice: $74 million (Reusable version, without payload)\nDiameter: 3,7 m\nHeight: 70 meters\nPayload to Orbit: 22,800 LEO / 8,300 GTO\nLift-Off Thrust: 7,607 kilonewtons\nFairing: Diameter 5,2 meters / He...",
+        "description": "Launch Date: December 16, 2026 (PST)\nLaunch Time: 6:25 p.m. PST (December 17, 0225 UTC, 03:25 CET)\nLaunch Window: Open until 7:21 p.m. PST\nLaunch Site: SLC-4E - Vandenberg Space Force Base, California\nTargeted Orbit: Low Earth Orbit (LEO)\nLaunch Inclination: Southeast\nLaunch Status: Scheduled and announced \n\nMission: USSF-391\nLaunch Provider: SpaceX\nLauncher System: Falcon 9 (Booster 1093 - Turnaround time 47 days)\nFlight for the Booster: 19\nPrevious Flights of the Booster: 18 - SDA-T1TL-B, SDA-T1TL-C, Transporter-16, and 15 Starlink missions\nDroneship: Of Course I Still Love You (OCISLY)\n\nPrice: $74 million (Reusable version, without payload)\nDiameter: 3,7 m\nHeight: 70 meters\nPayload to Orbit: 22,800 LEO / 8,300 GTO\nLift-Off Thrust: 7,607 kilonewtons\nFairing: Diameter 5,2 meters / He...",
         "feature_image": "https://i.ytimg.com/vi/-ViTRYm3coQ/maxresdefault.jpg?v=6b1e478b",
         "url": "https://www.youtube.com/watch?v=-ViTRYm3coQ",
         "type": {
@@ -150,7 +82,28 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-17T02:08:00Z",
+        "start_time": "2026-12-17T02:13:00Z",
+        "end_time": null,
+        "live": false
+      },
+      {
+        "priority": 9,
+        "source": "youtube.com",
+        "publisher": "Spaceflight Now",
+        "title": "SpaceX Falcon 9 rocket launches from California on secretive mission for U.S. Space Force",
+        "description": "Watch live coverage as SpaceX launches a Falcon 9 rocket from California carrying a classified payload for the U.S. Space Force. Liftoff from Space Launch Complex 4E (SLC-4E) at Vandenberg Space Force Base is scheduled at 6:25 p.m. PST / 9:25 p.m. EST on Wednesday Dec.16 (0225 UTC on Dec. 17)\n\nThe first-stage booster, serial number B1093, launching for an 19th time, will land on the drone ship 'Of Course I Still Love You' about 8.5 minutes into the flight.\n\nThe USSF-491 mission will take a south-easterly trajectory upon departure from Vandenberg. \n\nLive commentary from Spaceflight Now's Will Robinson-Smith will be provided starting about 30 minutes prior to launch.\n\nVideos like this are made possible by the support of our members. Join this channel to get access to perks:\nhttps://www....",
+        "feature_image": "https://i.ytimg.com/vi/ardNhXWfoiM/maxresdefault.jpg?v=6b21db8e",
+        "url": "https://www.youtube.com/watch?v=ardNhXWfoiM",
+        "type": {
+          "id": 3,
+          "name": "Unofficial Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-17T01:55:00Z",
         "end_time": null,
         "live": false
       },
@@ -171,7 +124,7 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-17T02:09:00Z",
+        "start_time": "2026-12-17T02:13:00Z",
         "end_time": null,
         "live": false
       }
@@ -612,7 +565,7 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-18T21:04:00Z",
+        "start_time": "2026-12-19T16:25:00Z",
         "end_time": null,
         "live": false
       }
@@ -7215,6 +7168,74 @@
     "image": {
       "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
+    "id": "f3a1a032-5cca-4733-9ca8-04a5a1dba222",
+    "name": "Falcon 9 Block 5 | Vast-PAM-1 (Vast ISS Mission 1)",
+    "net": "2027-07-13T00:00:00Z",
+    "net_precision": {
+      "id": 5,
+      "name": "Day",
+      "abbrev": "DAY"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 121,
+      "name": "SpaceX",
+      "abbrev": "SpX",
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Falcon 9",
+        "full_name": "Falcon 9 Block 5",
+        "reusable": true
+      }
+    },
+    "mission": {
+      "name": "Vast-PAM-1 (Vast ISS Mission 1)",
+      "type": "Tourism",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      }
+    },
+    "pad": {
+      "name": "Space Launch Complex 40",
+      "latitude": 28.56194122,
+      "longitude": -80.57735736,
+      "location": {
+        "name": "Cape Canaveral SFS, FL, USA",
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
     },
     "webcast_live": false,
     "vid_urls": [],
