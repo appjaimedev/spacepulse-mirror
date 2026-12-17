@@ -41016,6 +41016,25 @@
     "mission_patches": [],
     "vid_urls": []
   },
+  "04522dea-1450-48f5-bc9d-2d7f1e637f9b": {
+    "mission": {
+      "type": "Government/Top Secret",
+      "orbit": {
+        "abbrev": "Sub",
+        "name": "Suborbital"
+      },
+      "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD."
+    },
+    "rocket_full_name": "Electron",
+    "pad_lat": 37.833262,
+    "pad_lon": -75.488235,
+    "mission_patches": [],
+    "vid_urls": [
+      {
+        "url": "https://www.youtube.com/watch?v=DjVaK7Lg6vU"
+      }
+    ]
+  },
   "__years__": [
     2020,
     2021,
