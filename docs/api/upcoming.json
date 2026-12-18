@@ -87,13 +87,13 @@
         "live": false
       },
       {
-        "priority": 9,
+        "priority": 8,
         "source": "youtube.com",
-        "publisher": "NASASpaceflight",
-        "title": "SpaceX Launches Falcon 9 with Amazon LEO (LF-04)",
-        "description": "Current T-0 03:53AM Eastern\n\n⚡ Become a member of NASASpaceflight's channel for exclusive discord access, fast turnaround clips, and other exclusive benefits. Your support helps us continue our 24/7 coverage. ⚡\n\n🔍 If you are interested in using footage captured by this stream, please review our content use policy: https://www.nasaspaceflight.com/content-use-policy/\n\n#SpaceX #Starlink #Falcon9 #Starlink1223 #LEO #SatelliteInternet #SpaceXLaunch #GlobalInternet #HighSpeedInternet #RocketLaunch #StarlinkMission #NextGenSatellites #SpaceTechnology\n\n LDAPAABJRG2UMCU3 🎵 Intro song: New Way Out by Denis. Licensed via PremiumBeat. LDAPAABJRG2UMCU3\n🎵 Music used on streams and in videos is licensed via EpidemicSound: https://share.epidemicsound.com/qvh38e\n\nAll content copyright NASASpaceflight ...",
-        "feature_image": "https://i.ytimg.com/vi/y1ltvm3biZM/maxresdefault.jpg?v=6b22cbb6",
-        "url": "https://www.youtube.com/watch?v=y1ltvm3biZM",
+        "publisher": "Spaceflight Now",
+        "title": "Live: SpaceX Falcon 9 rocket launches from Cape Canaveral with Amazon Leo satellites",
+        "description": "Watch live coverage as SpaceX launches a Falcon 9 rocket carrying 24 satellites for Amazon's Leo constellation. Liftoff from Space Launch Complex 40 at Cape Canaveral Space Force Station is scheduled for Saturday, Dec. 19, during a launch window that opens at 3:53 a.m. EDT (0853 UTC). \n\nThe first stage booster, tail number B1080, launching for a 30th time, will target a landing on the drone ship 'A Shortfall of Gravitas'.\n\nThe mission will take a north-easterly trajectory on departure from Florida's Space Coast.\n\nCommentary will be provided by Spaceflight Now's Will Robinson-Smith, starting approximately an hour prior to liftoff.\n\nVideos like this are made possible by the support of our members. Join this channel to get access to perks:\nhttps://www.youtube.com/channel/UCoLdERT4-TJ82PJ...",
+        "feature_image": "https://i.ytimg.com/vi/DS0Njsyy3ts/maxresdefault.jpg?v=6b249aca",
+        "url": "https://www.youtube.com/watch?v=DS0Njsyy3ts",
         "type": {
           "id": 3,
           "name": "Unofficial Webcast"
@@ -130,6 +130,136 @@
       }
     ],
     "mission_patches": []
+  },
+  {
+    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+    "name": "Ariane 62 | Metop-SG B1",
+    "net": "2026-12-20T00:36:00Z",
+    "net_precision": {
+      "id": 1,
+      "name": "Minute",
+      "abbrev": "MIN"
+    },
+    "status": {
+      "id": 1,
+      "name": "Go for Launch",
+      "abbrev": "Go"
+    },
+    "launch_service_provider": {
+      "id": 115,
+      "name": "Arianespace",
+      "abbrev": "ASA",
+      "country": [
+        {
+          "id": 1,
+          "name": "France",
+          "alpha_2_code": "FR",
+          "alpha_3_code": "FRA",
+          "nationality_name": "French",
+          "nationality_name_composed": "Franco"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Ariane 62",
+        "full_name": "Ariane 62",
+        "reusable": false
+      }
+    },
+    "mission": {
+      "name": "Metop-SG B1",
+      "type": "Earth Science",
+      "orbit": {
+        "abbrev": "SSO",
+        "name": "Sun-Synchronous Orbit"
+      }
+    },
+    "pad": {
+      "name": "Ariane Launch Area 4",
+      "latitude": 5.256319,
+      "longitude": -52.786838,
+      "location": {
+        "name": "Guiana Space Centre, French Guiana",
+        "country": {
+          "id": 50,
+          "name": "French Guiana",
+          "alpha_2_code": "GF",
+          "alpha_3_code": "GUF",
+          "nationality_name": "French Guianan",
+          "nationality_name_composed": "Franco-Guiano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [
+      {
+        "priority": 10,
+        "source": "youtube.com",
+        "publisher": "Arianespace",
+        "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
+        "description": "Following the technical event that occurred on December 17 during the launch chronology, teams have carried out the necessary analyses and checks to prepare for the restart of launch operations.\n\nArianespace announces that the Ariane 6 launch, set to place Metop-SGB1 into orbit, is now scheduled for December 19, 2026, at:\n\n19:36 (Washington, D.C.)\n21 :36 (Kourou)\n00 :36 (UTC)\n01 :36 (Paris/Berlin)\nThe satellite separation is expected to occur approximately 1 hour and 5 minutes after liftoff.\n\nAriane 6 and its passenger Metop-SGB1, remain in stable and safe conditions.\n\nMission VA272 will last approximately one hour and five minutes from lift-off to satellite separation, placing Metop-SGB1 into a sun-synchronous polar orbit at an altitude of around 800 km. This will be the eleventh fli...",
+        "feature_image": "https://i.ytimg.com/vi/mBuMJ2oDjbQ/maxresdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
+        "type": {
+          "id": 1,
+          "name": "Official Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-20T00:07:00Z",
+        "end_time": null,
+        "live": false
+      },
+      {
+        "priority": 12,
+        "source": "youtube.com",
+        "publisher": "Arianespace",
+        "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
+        "description": "Suite au fait technique survenu le 17 décembre pendant la séquence synchronisée, les équipes ont procédé aux analyses et vérifications nécessaires à la reprise des opérations de lancement.\n\nArianespace annonce que le vol Ariane 6 VA272/Metop-SGB1, est désormais prévu le 19 décembre 2026, à : \n\n19:36 (Washington, D.C.)\n21 :36 (Kourou)\n00 :36 (UTC)\n01 :36 (Paris/Berlin)\nLa séparation du satellite interviendra environ 1 heure et 5 minutes après le décollage.\n\nAriane 6 et son passager, le satellite Metop-SGB1, sont en configuration stable et en sécurité.\n\nD'une durée d'environ une heure et cinq minutes entre le décollage et la séparation du satellite, la mission VA272 placera Metop-SGB1 sur une orbite polaire héliosynchrone, à environ 800km d'altitude. VA272 est le onzième vol du lanceur ...",
+        "feature_image": "https://i.ytimg.com/vi/PK3ktub36WM/maxresdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
+        "type": {
+          "id": 1,
+          "name": "Official Webcast"
+        },
+        "language": {
+          "id": 4,
+          "name": "French",
+          "code": "fr"
+        },
+        "start_time": "2026-12-20T00:07:00Z",
+        "end_time": null,
+        "live": false
+      }
+    ],
+    "mission_patches": [
+      {
+        "id": 1359,
+        "name": "VA272 Patch",
+        "priority": 10,
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/va2722520patch_mission_patch_20261125091341.png",
+        "agency": {
+          "response_mode": "list",
+          "id": 115,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/115/",
+          "name": "Arianespace",
+          "abbrev": "ASA",
+          "type": {
+            "id": 3,
+            "name": "Commercial"
+          }
+        },
+        "response_mode": "normal"
+      }
+    ]
   },
   {
     "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -522,74 +652,6 @@
     "image": {
       "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg",
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
-  },
-  {
-    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-    "name": "Electron | LOXSAT 1",
-    "net": "2026-12-22T01:45:00Z",
-    "net_precision": {
-      "id": 1,
-      "name": "Minute",
-      "abbrev": "MIN"
-    },
-    "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
-    },
-    "launch_service_provider": {
-      "id": 147,
-      "name": "Rocket Lab",
-      "abbrev": "RL",
-      "country": [
-        {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Electron",
-        "full_name": "Electron",
-        "reusable": false
-      }
-    },
-    "mission": {
-      "name": "LOXSAT 1",
-      "type": "Technology",
-      "orbit": {
-        "abbrev": "LEO",
-        "name": "Low Earth Orbit"
-      }
-    },
-    "pad": {
-      "name": "Unknown Pad",
-      "latitude": -39.260881,
-      "longitude": 177.865826,
-      "location": {
-        "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "country": {
-          "id": 51,
-          "name": "New Zealand",
-          "alpha_2_code": "NZ",
-          "alpha_3_code": "NZL",
-          "nationality_name": "Kiwi",
-          "nationality_name_composed": "Kiwi"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg"
     },
     "webcast_live": false,
     "vid_urls": [],
@@ -999,7 +1061,7 @@
   },
   {
     "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-    "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+    "name": "Falcon 9 Block 5 | USSF-494",
     "net": "2026-12-28T01:48:00Z",
     "net_precision": {
       "id": 1,
@@ -1007,9 +1069,9 @@
       "abbrev": "MIN"
     },
     "status": {
-      "id": 8,
-      "name": "To Be Confirmed",
-      "abbrev": "TBC"
+      "id": 1,
+      "name": "Go for Launch",
+      "abbrev": "Go"
     },
     "launch_service_provider": {
       "id": 121,
@@ -1034,7 +1096,7 @@
       }
     },
     "mission": {
-      "name": "USSF-xxx (\"R-9\")",
+      "name": "USSF-494",
       "type": "Government/Top Secret",
       "orbit": {
         "abbrev": "LEO",
@@ -1062,7 +1124,29 @@
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg"
     },
     "webcast_live": false,
-    "vid_urls": [],
+    "vid_urls": [
+      {
+        "priority": 10,
+        "source": "x.com",
+        "publisher": "X",
+        "title": "USSF-494 Mission",
+        "description": "Livestream on X",
+        "feature_image": "https://pbs.twimg.com/media/HZ2ifGOXAAAk6n6.jpg",
+        "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
+        "type": {
+          "id": 1,
+          "name": "Official Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-28T01:36:00Z",
+        "end_time": null,
+        "live": false
+      }
+    ],
     "mission_patches": []
   },
   {
@@ -1128,6 +1212,74 @@
     "image": {
       "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg",
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
+    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+    "name": "Electron | LOXSAT 1",
+    "net": "2026-12-31T00:00:00Z",
+    "net_precision": {
+      "id": 7,
+      "name": "Month",
+      "abbrev": "M"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 147,
+      "name": "Rocket Lab",
+      "abbrev": "RL",
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Electron",
+        "full_name": "Electron",
+        "reusable": false
+      }
+    },
+    "mission": {
+      "name": "LOXSAT 1",
+      "type": "Technology",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      }
+    },
+    "pad": {
+      "name": "Unknown Pad",
+      "latitude": -39.260881,
+      "longitude": 177.865826,
+      "location": {
+        "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "country": {
+          "id": 51,
+          "name": "New Zealand",
+          "alpha_2_code": "NZ",
+          "alpha_3_code": "NZL",
+          "nationality_name": "Kiwi",
+          "nationality_name_composed": "Kiwi"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg"
     },
     "webcast_live": false,
     "vid_urls": [],
@@ -1336,157 +1488,6 @@
     "webcast_live": false,
     "vid_urls": [],
     "mission_patches": []
-  },
-  {
-    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-    "name": "Ariane 62 | Metop-SG B1",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": {
-      "id": 7,
-      "name": "Month",
-      "abbrev": "M"
-    },
-    "status": {
-      "id": 2,
-      "name": "To Be Determined",
-      "abbrev": "TBD"
-    },
-    "launch_service_provider": {
-      "id": 115,
-      "name": "Arianespace",
-      "abbrev": "ASA",
-      "country": [
-        {
-          "id": 1,
-          "name": "France",
-          "alpha_2_code": "FR",
-          "alpha_3_code": "FRA",
-          "nationality_name": "French",
-          "nationality_name_composed": "Franco"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Ariane 62",
-        "full_name": "Ariane 62",
-        "reusable": false
-      }
-    },
-    "mission": {
-      "name": "Metop-SG B1",
-      "type": "Earth Science",
-      "orbit": {
-        "abbrev": "SSO",
-        "name": "Sun-Synchronous Orbit"
-      }
-    },
-    "pad": {
-      "name": "Ariane Launch Area 4",
-      "latitude": 5.256319,
-      "longitude": -52.786838,
-      "location": {
-        "name": "Guiana Space Centre, French Guiana",
-        "country": {
-          "id": 50,
-          "name": "French Guiana",
-          "alpha_2_code": "GF",
-          "alpha_3_code": "GUF",
-          "nationality_name": "French Guianan",
-          "nationality_name_composed": "Franco-Guiano"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [
-      {
-        "priority": 10,
-        "source": "youtube.com",
-        "publisher": "Arianespace",
-        "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
-        "description": "On 17 December 2026 at 21:36 local time (18 December at 00:36 UTC and 01:36 Paris/Berlin time), Arianespace will launch the Metop-SGB1 satellite aboard Ariane 6 from Europe's Spaceport in French Guiana.\n\nMission VA272 will last approximately one hour and five minutes from lift-off to satellite separation, placing Metop-SGB1 into a sun-synchronous polar orbit at an altitude of around 800 km. This will be the eleventh flight of Ariane 6, Europe's heavy-lift launcher developed by ArianeGroup as prime contractor under the European Space Agency (ESA) programme. The procurement chain managed by ArianeGroup involves more than 600 companies in 13 European countries.\n\n\n► Subscribe to our channel to keep on touch on our futur contents: https://www.youtube.com/c/arianespace/featured\n\n► Arianespa...",
-        "feature_image": "https://i.ytimg.com/vi/hVEwA7QldlU/maxresdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
-        "type": {
-          "id": 1,
-          "name": "Official Webcast"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-18T00:07:34Z",
-        "end_time": "2026-12-18T00:43:52Z",
-        "live": false
-      },
-      {
-        "priority": 11,
-        "source": "youtube.com",
-        "publisher": "European Space Agency, ESA",
-        "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
-        "description": "Europe’s next-generation weather satellite, MetOp-SG-B1, is set to launch aboard an Ariane 6 rocket from Europe’s Spaceport in French Guiana on 18 December 2026 (17 December at 21:37 local time). The live broadcast begins at 01:10 CET, with liftoff expected at 01:37 CET.\n\nDeveloped by ESA in partnership with @EUMETSAT1, the MetOp-SG mission will deliver advanced observations of Earth’s atmosphere and environment, supporting weather forecasting and climate monitoring.\n\nCopyright information about our videos is available here: https://www.esa.int/publications/about-us/publications/copyright",
-        "feature_image": "https://i.ytimg.com/vi/bb47_l6WIGs/maxresdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=bb47_l6WIGs",
-        "type": {
-          "id": 1,
-          "name": "Official Webcast"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-18T00:09:37Z",
-        "end_time": "2026-12-18T00:45:25Z",
-        "live": false
-      },
-      {
-        "priority": 12,
-        "source": "youtube.com",
-        "publisher": "Arianespace",
-        "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
-        "description": "Le 17 décembre 2026 à 21h36 heure locale (soit le 18 décembre à 00h36 UTC et 01h36 heure de Paris/Berlin), Arianespace lancera le satellite Metop-SGB1 avec Ariane 6, depuis le port spatial européen, en Guyane française.\n\nD'une durée d'environ une heure et cinq minutes entre le décollage et la séparation du satellite, la mission VA272 placera Metop-SGB1 sur une orbite polaire héliosynchrone, à environ 800km d'altitude. VA272 est le onzième vol du lanceur lourd européen Ariane 6, développé par ArianeGroup, maître d'œuvre du programme de l'Agence spatiale européenne (ESA). \n\nLa chaîne d'approvisionnement d'Ariane 6, pilotée par ArianeGroup, implique plus de 600 entreprises réparties dans 13 pays européens.\n\n\n► Subscribe to our channel to keep on touch on our futur contents: https://www.y...",
-        "feature_image": "https://i.ytimg.com/vi/AD0MyjLVnMw/maxresdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw",
-        "type": {
-          "id": 1,
-          "name": "Official Webcast"
-        },
-        "language": {
-          "id": 4,
-          "name": "French",
-          "code": "fr"
-        },
-        "start_time": "2026-12-18T00:07:23Z",
-        "end_time": "2026-12-18T00:43:55Z",
-        "live": false
-      }
-    ],
-    "mission_patches": [
-      {
-        "id": 1359,
-        "name": "VA272 Patch",
-        "priority": 10,
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/va2722520patch_mission_patch_20261125091341.png",
-        "agency": {
-          "response_mode": "list",
-          "id": 115,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/115/",
-          "name": "Arianespace",
-          "abbrev": "ASA",
-          "type": {
-            "id": 3,
-            "name": "Commercial"
-          }
-        },
-        "response_mode": "normal"
-      }
-    ]
   },
   {
     "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
