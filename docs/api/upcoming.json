@@ -1,73 +1,5 @@
 [
   {
-    "id": "71b49ac5-941f-4804-9943-e9346877914a",
-    "name": "Long March 6A | Unknown Payload",
-    "net": "2026-12-18T17:10:00Z",
-    "net_precision": {
-      "id": 2,
-      "name": "Hour",
-      "abbrev": "HR"
-    },
-    "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
-    },
-    "launch_service_provider": {
-      "id": 88,
-      "name": "China Aerospace Science and Technology Corporation",
-      "abbrev": "CASC",
-      "country": [
-        {
-          "id": 6,
-          "name": "China",
-          "alpha_2_code": "CN",
-          "alpha_3_code": "CHN",
-          "nationality_name": "Chinese",
-          "nationality_name_composed": "Sino"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Long March 6A",
-        "full_name": "Long March 6A",
-        "reusable": false
-      }
-    },
-    "mission": {
-      "name": "Unknown Payload",
-      "type": "Unknown",
-      "orbit": {
-        "abbrev": "N/A",
-        "name": "Unknown"
-      }
-    },
-    "pad": {
-      "name": "Launch Complex 9A",
-      "latitude": 38.8583,
-      "longitude": 111.5802,
-      "location": {
-        "name": "Taiyuan Satellite Launch Center, People's Republic of China",
-        "country": {
-          "id": 6,
-          "name": "China",
-          "alpha_2_code": "CN",
-          "alpha_3_code": "CHN",
-          "nationality_name": "Chinese",
-          "nationality_name_composed": "Sino"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_20251209050223.jpeg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_thumbnail_20251209050224.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
-  },
-  {
     "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
     "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
     "net": "2026-12-19T08:53:00Z",
@@ -270,7 +202,7 @@
         "source": "youtube.com",
         "publisher": "SPACE AFFAIRS",
         "title": "GO! - SpaceX - Falcon 9 - Starlink 15-21 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
-        "description": "Launch Date: December 19, 2026\nLaunch Time:  8:35 a.m. PST, 1635 UTC, 17:35 CET\nLaunch Window: Open until 12:35 p.m. PST\nLaunch Site: SLC-4E - Vandenberg Space Force Base, California\nTargeted Orbit: Low Earth Orbit (LEO)\nLaunch Inclination: Southeast\nLaunch Status: Scheduled and announced\n\nMission: Starlink Group 15-21\nLaunch Provider: SpaceX\nLauncher System: Falcon 9 (Booster 1081 - Turnaround time 24 days)\nFlight for the Booster: 30\nPrevious Flights of the Booster: 29 - Crew 7, CRS-29, PACE, Transporter 10, EarthCARE, NROL-186, Transporter 13, TRACERS, NROL-48, CSG-3, USSF-153, USF-481, USSF-266, and 16 Starlink launches\nDroneship: Of Course I Still Love You (OCISLY)\n\nPrice: $74 million (without payload)\nDiameter: 3,7 m\nHeight: 70 meters\nPayload to Orbit: 22,800 LEO / 8,300 GTO\nLift...",
+        "description": "Launch Date: December 20, 2026\nLaunch Time:  12:45 p.m. PST, 2045 UTC, 21:45 CET\nLaunch Window: Open until 4:45 p.m. PST\nLaunch Site: SLC-4E - Vandenberg Space Force Base, California\nTargeted Orbit: Low Earth Orbit (LEO)\nLaunch Inclination: Southeast\nLaunch Status: Scheduled and announced\n\nMission: Starlink Group 15-21\nLaunch Provider: SpaceX\nLauncher System: Falcon 9 (Booster 1081 - Turnaround time 24 days)\nFlight for the Booster: 30\nPrevious Flights of the Booster: 29 - Crew 7, CRS-29, PACE, Transporter 10, EarthCARE, NROL-186, Transporter 13, TRACERS, NROL-48, CSG-3, USSF-153, USF-481, USSF-266, and 16 Starlink launches\nDroneship: Of Course I Still Love You (OCISLY)\n\nPrice: $74 million (without payload)\nDiameter: 3,7 m\nHeight: 70 meters\nPayload to Orbit: 22,800 LEO / 8,300 GTO\nLift...",
         "feature_image": "https://i.ytimg.com/vi/z9uME3O2xHk/maxresdefault.jpg?v=6adb1be1",
         "url": "https://www.youtube.com/watch?v=z9uME3O2xHk",
         "type": {
@@ -282,7 +214,7 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-19T16:22:00Z",
+        "start_time": "2026-12-20T20:32:00Z",
         "end_time": null,
         "live": false
       },
@@ -664,9 +596,77 @@
     "mission_patches": []
   },
   {
+    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+    "name": "Vega-C | IRIDE 1",
+    "net": "2026-12-23T09:44:25Z",
+    "net_precision": {
+      "id": 0,
+      "name": "Second",
+      "abbrev": "SEC"
+    },
+    "status": {
+      "id": 1,
+      "name": "Go for Launch",
+      "abbrev": "Go"
+    },
+    "launch_service_provider": {
+      "id": 159,
+      "name": "Avio S.p.A",
+      "abbrev": "Avio",
+      "country": [
+        {
+          "id": 3,
+          "name": "Italy",
+          "alpha_2_code": "IT",
+          "alpha_3_code": "ITA",
+          "nationality_name": "Italian",
+          "nationality_name_composed": "Italo"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Vega-C",
+        "full_name": "Vega-C",
+        "reusable": false
+      }
+    },
+    "mission": {
+      "name": "IRIDE 1",
+      "type": "Earth Science",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      }
+    },
+    "pad": {
+      "name": "Ariane Launch Area 1 (ELV)",
+      "latitude": 5.236,
+      "longitude": -52.775,
+      "location": {
+        "name": "Guiana Space Centre, French Guiana",
+        "country": {
+          "id": 50,
+          "name": "French Guiana",
+          "alpha_2_code": "GF",
+          "alpha_3_code": "GUF",
+          "nationality_name": "French Guianan",
+          "nationality_name_composed": "Franco-Guiano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
     "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
     "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-    "net": "2026-12-22T20:16:00Z",
+    "net": "2026-12-23T20:02:00Z",
     "net_precision": {
       "id": 1,
       "name": "Minute",
@@ -792,74 +792,6 @@
         "response_mode": "normal"
       }
     ]
-  },
-  {
-    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-    "name": "Vega-C | IRIDE 1",
-    "net": "2026-12-23T09:44:25Z",
-    "net_precision": {
-      "id": 0,
-      "name": "Second",
-      "abbrev": "SEC"
-    },
-    "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
-    },
-    "launch_service_provider": {
-      "id": 159,
-      "name": "Avio S.p.A",
-      "abbrev": "Avio",
-      "country": [
-        {
-          "id": 3,
-          "name": "Italy",
-          "alpha_2_code": "IT",
-          "alpha_3_code": "ITA",
-          "nationality_name": "Italian",
-          "nationality_name_composed": "Italo"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Vega-C",
-        "full_name": "Vega-C",
-        "reusable": false
-      }
-    },
-    "mission": {
-      "name": "IRIDE 1",
-      "type": "Earth Science",
-      "orbit": {
-        "abbrev": "LEO",
-        "name": "Low Earth Orbit"
-      }
-    },
-    "pad": {
-      "name": "Ariane Launch Area 1 (ELV)",
-      "latitude": 5.236,
-      "longitude": -52.775,
-      "location": {
-        "name": "Guiana Space Centre, French Guiana",
-        "country": {
-          "id": 50,
-          "name": "French Guiana",
-          "alpha_2_code": "GF",
-          "alpha_3_code": "GUF",
-          "nationality_name": "French Guianan",
-          "nationality_name_composed": "Franco-Guiano"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
   },
   {
     "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -7281,6 +7213,74 @@
     "image": {
       "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
+    "id": "50a054f3-4e03-4158-af80-18f0b25ad644",
+    "name": "Falcon 9 Block 5 | COSI (Compton Spectrometer and Imager)",
+    "net": "2027-08-31T00:00:00Z",
+    "net_precision": {
+      "id": 7,
+      "name": "Month",
+      "abbrev": "M"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 121,
+      "name": "SpaceX",
+      "abbrev": "SpX",
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Falcon 9",
+        "full_name": "Falcon 9 Block 5",
+        "reusable": true
+      }
+    },
+    "mission": {
+      "name": "COSI (Compton Spectrometer and Imager)",
+      "type": "Astrophysics",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      }
+    },
+    "pad": {
+      "name": "Space Launch Complex 40",
+      "latitude": 28.56194122,
+      "longitude": -80.57735736,
+      "location": {
+        "name": "Cape Canaveral SFS, FL, USA",
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_liftoff_from_image_20240621050513.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_liftoff_from_image_thumbnail_20240621050514.jpeg"
     },
     "webcast_live": false,
     "vid_urls": [],
