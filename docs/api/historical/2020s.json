@@ -1,5 +1,34 @@
 [
   {
+    "id": "71b49ac5-941f-4804-9943-e9346877914a",
+    "name": "Long March 6A | Yaogan 50-05",
+    "net": "2026-12-18T17:12:00Z",
+    "status": {
+      "id": 3,
+      "name": "Launch Successful",
+      "abbrev": "Success"
+    },
+    "launch_service_provider": {
+      "id": 88,
+      "name": "China Aerospace Science and Technology Corporation",
+      "country_code": null
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Long March 6A"
+      }
+    },
+    "pad": {
+      "name": "Launch Complex 9A",
+      "location": {
+        "name": "Taiyuan Satellite Launch Center, People's Republic of China"
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_20251209050223.jpeg"
+    }
+  },
+  {
     "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
     "name": "Falcon 9 Block 5 | USSF-491",
     "net": "2026-12-17T06:19:16Z",
@@ -33,9 +62,9 @@
     "name": "HASTE | Blizzard",
     "net": "2026-12-16T20:39:00Z",
     "status": {
-      "id": 9,
-      "name": "Payload Deployed",
-      "abbrev": "Deployed"
+      "id": 3,
+      "name": "Launch Successful",
+      "abbrev": "Success"
     },
     "launch_service_provider": {
       "id": 147,
