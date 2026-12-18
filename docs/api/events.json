@@ -26,40 +26,14 @@
     "feature_image": null
   },
   {
-    "id": 362,
-    "name": "SNC-1 Dream Chaser Berthing",
-    "type": {
-      "id": 4,
-      "name": "Spacecraft Berthing"
-    },
-    "date": "2026-12-31T00:00:00Z",
-    "description": "NASA TV will livestream the rendezvous and capture of Sierra Nevada Corporation's Dream Chaser cargo craft to the International Space Station.",
-    "video_url": null,
-    "launch": null,
-    "feature_image": null
-  },
-  {
     "id": 365,
     "name": "Boeing Starliner-1 Docking",
     "type": {
       "id": 2,
       "name": "Docking"
     },
-    "date": "2026-12-31T00:00:00Z",
+    "date": "2027-01-31T00:00:00Z",
     "description": "The Starliner-1 spacecraft will dock autonomously to the International Space Station, carrying four astronauts to the International Space Station.",
-    "video_url": null,
-    "launch": null,
-    "feature_image": null
-  },
-  {
-    "id": 415,
-    "name": "Boeing Starliner-1 Landing",
-    "type": {
-      "id": 9,
-      "name": "Spacecraft Landing"
-    },
-    "date": "2026-12-31T00:00:00Z",
-    "description": "Following its deorbit burn, the Boeing CST-100 Starliner will reenter the Earth's atmosphere and land at the White Sands Missile Range using its parachutes.",
     "video_url": null,
     "launch": null,
     "feature_image": null
@@ -71,34 +45,21 @@
       "id": 8,
       "name": "Spacecraft Undocking"
     },
-    "date": "2026-12-31T00:00:00Z",
+    "date": "2027-03-31T00:00:00Z",
     "description": "The Boeing CST-100 Starliner will undock from the International Space Station and conduct a deorbit burn as part of its first operational mission.\r\n\r\nFollowing the deorbit burn the capsule will renter the Earth's atmosphere and land at the 'White Sands Missile Range' using its parachutes.",
     "video_url": null,
     "launch": null,
     "feature_image": null
   },
   {
-    "id": 363,
-    "name": "SNC-1 Dream Chaser Release & Reentry",
-    "type": {
-      "id": 13,
-      "name": "Spacecraft Release"
-    },
-    "date": "2026-12-31T01:00:00Z",
-    "description": "The Sierra Nevada Corporation SNC-1 Dream Chaser will be unberthed from the ISS before re-entering the Earth's atmosphere and landing at Kennedy Space Center.",
-    "video_url": null,
-    "launch": null,
-    "feature_image": null
-  },
-  {
-    "id": 364,
-    "name": "SNC-1 Dream Chaser Landing",
+    "id": 415,
+    "name": "Boeing Starliner-1 Landing",
     "type": {
       "id": 9,
       "name": "Spacecraft Landing"
     },
-    "date": "2026-12-31T02:00:00Z",
-    "description": "The Sierra Nevada Corporation SNC-1 Dream Chaser will land autonomously at the Launch and Landing Facility of Kennedy Space Center.",
+    "date": "2027-03-31T00:00:00Z",
+    "description": "Following its deorbit burn, the Boeing CST-100 Starliner will reenter the Earth's atmosphere and land at the White Sands Missile Range using its parachutes.",
     "video_url": null,
     "launch": null,
     "feature_image": null
@@ -130,6 +91,19 @@
     "feature_image": null
   },
   {
+    "id": 362,
+    "name": "SNC-1 Dream Chaser Berthing",
+    "type": {
+      "id": 4,
+      "name": "Spacecraft Berthing"
+    },
+    "date": "2027-12-31T00:00:00Z",
+    "description": "NASA TV will livestream the rendezvous and capture of Sierra Nevada Corporation's Dream Chaser cargo craft to the International Space Station.",
+    "video_url": null,
+    "launch": null,
+    "feature_image": null
+  },
+  {
     "id": 1284,
     "name": "Hayabusa2 Earth Flyby",
     "type": {
@@ -138,6 +112,32 @@
     },
     "date": "2027-12-31T00:00:00Z",
     "description": "As part of its mission extension, JAXA's Hayabusa2 spacecraft will fly by Earth on its way to asteroid 1998 KY26.",
+    "video_url": null,
+    "launch": null,
+    "feature_image": null
+  },
+  {
+    "id": 363,
+    "name": "SNC-1 Dream Chaser Release & Reentry",
+    "type": {
+      "id": 13,
+      "name": "Spacecraft Release"
+    },
+    "date": "2027-12-31T01:00:00Z",
+    "description": "The Sierra Nevada Corporation SNC-1 Dream Chaser will be unberthed from the ISS before re-entering the Earth's atmosphere and landing at Kennedy Space Center.",
+    "video_url": null,
+    "launch": null,
+    "feature_image": null
+  },
+  {
+    "id": 364,
+    "name": "SNC-1 Dream Chaser Landing",
+    "type": {
+      "id": 9,
+      "name": "Spacecraft Landing"
+    },
+    "date": "2027-12-31T02:00:00Z",
+    "description": "The Sierra Nevada Corporation SNC-1 Dream Chaser will land autonomously at the Launch and Landing Facility of Kennedy Space Center.",
     "video_url": null,
     "launch": null,
     "feature_image": null
