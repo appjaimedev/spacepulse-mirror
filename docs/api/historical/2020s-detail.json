@@ -41075,6 +41075,31 @@
     "mission_patches": [],
     "vid_urls": []
   },
+  "9b9db235-8ffb-4569-b09b-0e852ad231a0": {
+    "mission": {
+      "type": "Communications",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      },
+      "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to…"
+    },
+    "rocket_full_name": "Falcon 9 Block 5",
+    "pad_lat": 28.56194122,
+    "pad_lon": -80.57735736,
+    "mission_patches": [],
+    "vid_urls": [
+      {
+        "url": "https://www.youtube.com/watch?v=8aPGY741lMg"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DS0Njsyy3ts"
+      },
+      {
+        "url": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj"
+      }
+    ]
+  },
   "__years__": [
     2020,
     2021,
