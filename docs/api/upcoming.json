@@ -1,198 +1,5 @@
 [
   {
-    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-    "net": "2026-12-20T21:01:29Z",
-    "net_precision": {
-      "id": 0,
-      "name": "Second",
-      "abbrev": "SEC"
-    },
-    "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
-    },
-    "launch_service_provider": {
-      "id": 121,
-      "name": "SpaceX",
-      "abbrev": "SpX",
-      "country": [
-        {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Starship",
-        "full_name": "Starship V3",
-        "reusable": true
-      }
-    },
-    "mission": {
-      "name": "Starlink Group 31-3 (Starship Flight 16)",
-      "type": "Communications",
-      "orbit": {
-        "abbrev": "LEO",
-        "name": "Low Earth Orbit"
-      }
-    },
-    "pad": {
-      "name": "Orbital Launch Pad 2",
-      "latitude": 25.99677,
-      "longitude": -97.15799,
-      "location": {
-        "name": "SpaceX Starbase, TX, USA",
-        "country": {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg"
-    },
-    "webcast_live": true,
-    "vid_urls": [
-      {
-        "priority": 9,
-        "source": "youtube.com",
-        "publisher": "SPACE AFFAIRS",
-        "title": "GO! - SpaceX - Starship - Flight 16 - Starlink 31-3 - Pad 2 - Starbase, TX - Space Affairs Live",
-        "description": "Launch Date: December 20, 2026 \nLaunch Time:  3:00 p.m. CST, 2100 UTC, 22:00 CET\nLaunch Window: 75 minutes until 4:15 p.m. CST\nStatus: Scheduled and announced, planning launch attempts on December 20, 21 and 22, and January 4, 2027\nLaunch Provider: SpaceX\nLauncher System: Starship-Super Heavy (Prototype) - (Vehicles: Starship 43 & Booster 23)\nMission: Starship Test Flight 16 - Starlink Group 31-3 V3 (24 Satellites)\nFlight: 1st flight for Super Heavy Booster 23 - 1st flight for Starship 43\nLaunch Location: Pad 2, Starbase, Texas, USA\n\nNote: if the flight has a duration of the planned 22:30h, this stream ends short before running time of 12 hours. The stream will continue here: https://www.youtube.com/watch?v=gF_CCoCEYy8\n\nFlight 16 of Starship is preparing to launch as soon as Sunday, D...",
-        "feature_image": "https://i.ytimg.com/vi/xf5Wf5uXIdI/maxresdefault.jpg?v=6b1a5470",
-        "url": "https://www.youtube.com/watch?v=xf5Wf5uXIdI",
-        "type": {
-          "id": 4,
-          "name": "Unofficial Re-stream"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-20T20:15:00Z",
-        "end_time": null,
-        "live": false
-      },
-      {
-        "priority": 10,
-        "source": "x.com",
-        "publisher": "X",
-        "title": "Starship Flight 16",
-        "description": "Livestream on X",
-        "feature_image": "https://pbs.twimg.com/media/HZ_fSYrWgAAV57o.jpg",
-        "url": "https://x.com/i/broadcasts/2MELkbklKBlopK",
-        "type": {
-          "id": 1,
-          "name": "Official Webcast"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-20T20:18:00Z",
-        "end_time": null,
-        "live": false
-      },
-      {
-        "priority": 11,
-        "source": "youtube.com",
-        "publisher": "Spaceflight Now",
-        "title": "Watch Live: SpaceX Starship launch plus double catch planned",
-        "description": "Watch live as SpaceX launches its revolutionary Starship launcher into orbit with plans to catch both the booster and ship back at the launch site. Liftoff of the Version 3 integrated Starship vehicle from Starbase in Texas is scheduled during a launch window that opens at 3 p.m. CST / 4 p.m. EST / 2100 UTC on Sunday, Dec. 20.\n\nFlight 16 will use the Ship 43 upper stage and Booster 23 for the first stage Super Heavy. SpaceX plans to deploy 24 Starlink Version 3 satellites from the ship about 35 minutes into the mission. \n\nIf all goes according to plan, Booster 23 will also return to the pad about 6.5 minutes after launch. The Ship will remain in orbit for 22.5 hours, before returning to Starbase to be caught by the launch pad 'chopstick' arms..\n\nOur live coverage, hosted by Will Robin...",
-        "feature_image": "https://i.ytimg.com/vi/kzja17_1Lmc/maxresdefault.jpg?v=6b26d08b",
-        "url": "https://www.youtube.com/watch?v=kzja17_1Lmc",
-        "type": {
-          "id": 3,
-          "name": "Unofficial Webcast"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-20T19:00:00Z",
-        "end_time": null,
-        "live": false
-      },
-      {
-        "priority": 12,
-        "source": "youtube.com",
-        "publisher": "NASASpaceflight",
-        "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt",
-        "description": "Launch Window: December 20th from 15:00 to 16:15 CST (21:00-22:15 UTC)\nTarget T0: December 20th at 15:01:00 CST (21:01:00 UTC)\n\nMission: Starship launch of 24 Starlink v3 satellites into low-Earth orbit\nLaunch location: Pad 2, Starbase, Earth.\nTarget orbit: Low-Earth Orbit (LEO); 264x277km 30.5º orbit\nBooster: B23-1\nShip: S43-1\nBooster recovery: Pad 2, Starbase\nShip recovery: Pad 2, Starbase\nRocket trajectory: Southeast passing between Cuba and the Yucatan Peninsula\nPayload mass: Between 41 and 48 metric tons, depending on the exact mass of Starlink v3 satellites. \nStats: \n  - SpaceX's 750th launch overall.\n  - SpaceX's 141st launch this year.\n  - SpaceX's 9th launch of this month. \n  - Earth's 301st orbital launch of the year. \n  - Starship's 16th launch and 3rd orbital flight. \n  - ...",
-        "feature_image": "https://i.ytimg.com/vi/HP8cnsgYsn8/maxresdefault.jpg?v=6b21bc1a",
-        "url": "https://www.youtube.com/watch?v=HP8cnsgYsn8",
-        "type": {
-          "id": 3,
-          "name": "Unofficial Webcast"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-20T17:04:16Z",
-        "end_time": null,
-        "live": true
-      },
-      {
-        "priority": 13,
-        "source": "youtube.com",
-        "publisher": "Everyday Astronaut",
-        "title": "[4K] Watch Starship Flight 16 Launch and Booster Catch(?)",
-        "description": "SpaceX is targeting Starship Flight 16 NET Sunday, December 20, 2026 at 3:00 p.m. CT (21:00 UTC), with a 75-minute window. Following Flight 15's first-ever Ship catch, this will be the second attempt to catch both stages of Starship, with Ship 43 and Booster 23, carrying 24 Starlink V3 satellites on a roughly 22.5-hour mission of about 14 orbits at around 275 km.\n\nBooster 23 will return to the tower for the first-ever catch of a V3 Super Heavy about 6.5 minutes after liftoff.\n\nIf all goes well, Ship 43 will come back to Starbase for Starship's second Ship catch around 1:32 p.m. CT on Monday, which would make it the first fully recovered orbital rocket in history and a huge step toward rapid, full reuse.\n\nWe will have a separate livestream for ship catch here - \n\nWant to know why Stars...",
-        "feature_image": "https://i.ytimg.com/vi/4JHyMzjx-o4/maxresdefault.jpg?v=6b261ca2",
-        "url": "https://www.youtube.com/watch?v=4JHyMzjx-o4",
-        "type": {
-          "id": 3,
-          "name": "Unofficial Webcast"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-20T19:00:00Z",
-        "end_time": null,
-        "live": false
-      }
-    ],
-    "mission_patches": [
-      {
-        "id": 773,
-        "name": "Starship IFT patch",
-        "priority": 10,
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/starship2520if_mission_patch_20230414221655.png",
-        "agency": {
-          "response_mode": "list",
-          "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
-          "name": "SpaceX",
-          "abbrev": "SpX",
-          "type": {
-            "id": 3,
-            "name": "Commercial"
-          }
-        },
-        "response_mode": "normal"
-      }
-    ]
-  },
-  {
     "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
     "name": "Long March 8A | SatNet LEO Group TBD?",
     "net": "2026-12-21T00:40:00Z",
@@ -327,6 +134,199 @@
     "webcast_live": false,
     "vid_urls": [],
     "mission_patches": []
+  },
+  {
+    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+    "net": "2026-12-21T21:00:00Z",
+    "net_precision": {
+      "id": 1,
+      "name": "Minute",
+      "abbrev": "MIN"
+    },
+    "status": {
+      "id": 1,
+      "name": "Go for Launch",
+      "abbrev": "Go"
+    },
+    "launch_service_provider": {
+      "id": 121,
+      "name": "SpaceX",
+      "abbrev": "SpX",
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Starship",
+        "full_name": "Starship V3",
+        "reusable": true
+      }
+    },
+    "mission": {
+      "name": "Starlink Group 31-3 (Starship Flight 16)",
+      "type": "Communications",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      }
+    },
+    "pad": {
+      "name": "Orbital Launch Pad 2",
+      "latitude": 25.99677,
+      "longitude": -97.15799,
+      "location": {
+        "name": "SpaceX Starbase, TX, USA",
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [
+      {
+        "priority": 9,
+        "source": "youtube.com",
+        "publisher": "SPACE AFFAIRS",
+        "title": "SCRUBBED - SpaceX - Starship - Flight 16 - Starlink 31-3 - Pad 2 - Starbase, TX - December 20, 2026",
+        "description": "SpaceX set the new launch attempt for Starship Flight 16 to December 21. The 75 minute launch window opens at 3:00 p.m. CST, 2100 UTC, 22:00 CET.\n\nThe stream is here: https://www.youtube.com/watch?v=sZ1Q-9AcoAs\n\nLaunch Date: December 20, 2026 \nLaunch Time:  3:10 p.m. CST, 2110 UTC, 22:10 CET\nLaunch Window: 75 minutes until 4:15 p.m. CST\nStatus: Because of a ground issue on the pad, the launch was scrubbed. New schedule will come up soon. \n\nLaunch Provider: SpaceX\nLauncher System: Starship-Super Heavy (Prototype) - (Vehicles: Starship 43 & Booster 23)\nMission: Starship Test Flight 16 - Starlink Group 31-3 V3 (24 Satellites)\nFlight: 1st flight for Super Heavy Booster 23 - 1st flight for Starship 43\nLaunch Location: Pad 2, Starbase, Texas, USA\n\nFlight 16 of Starship is preparing to launc...",
+        "feature_image": "https://i.ytimg.com/vi/xf5Wf5uXIdI/maxresdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=xf5Wf5uXIdI",
+        "type": {
+          "id": 4,
+          "name": "Unofficial Re-stream"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-20T20:23:53Z",
+        "end_time": "2026-12-20T20:59:03Z",
+        "live": false
+      },
+      {
+        "priority": 10,
+        "source": "x.com",
+        "publisher": "X",
+        "title": "Starship Flight 16",
+        "description": "Livestream on X",
+        "feature_image": "https://pbs.twimg.com/media/HZ_fSYrWgAAV57o.jpg",
+        "url": "https://x.com/i/broadcasts/2MELkbklKBlopK",
+        "type": {
+          "id": 1,
+          "name": "Official Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-20T20:28:44Z",
+        "end_time": "2026-12-20T20:54:44Z",
+        "live": false
+      },
+      {
+        "priority": 11,
+        "source": "youtube.com",
+        "publisher": "Spaceflight Now",
+        "title": "SpaceX Starship Flight 16 launch scrubbed (Dec. 20, 2026)",
+        "description": "Watch a replay of our live coverage as SpaceX scrubbed the launch of its Starship Flight 16 mission on Sunday, Dec. 20 due to a ground systems leak.\n\nOur live coverage, hosted by Will Robinson-Smith, will begin about two hours prior to launch.\n\nCamera support from our friends at Avid Space @LabPadre.\n\nVideos like this are made possible by the support of our members. Join this channel to get access to perks:\nhttps://www.youtube.com/channel/UCoLdERT4-TJ82PJOHSrsZLQ/join",
+        "feature_image": "https://i.ytimg.com/vi/kzja17_1Lmc/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=kzja17_1Lmc",
+        "type": {
+          "id": 3,
+          "name": "Unofficial Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-20T19:01:39Z",
+        "end_time": "2026-12-20T20:57:49Z",
+        "live": false
+      },
+      {
+        "priority": 12,
+        "source": "youtube.com",
+        "publisher": "NASASpaceflight",
+        "title": "[SCRUB] SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt",
+        "description": "Launch Window: December 20th from 15:00 to 16:15 CST (21:00-22:15 UTC)\nTarget T0: December 20th at 15:01:00 CST (21:01:00 UTC)\n\nMission: Starship launch of 24 Starlink v3 satellites into low-Earth orbit\nLaunch location: Pad 2, Starbase, Earth.\nTarget orbit: Low-Earth Orbit (LEO); 264x277km 30.5º orbit\nBooster: B23-1\nShip: S43-1\nBooster recovery: Pad 2, Starbase\nShip recovery: Pad 2, Starbase\nRocket trajectory: Southeast passing between Cuba and the Yucatan Peninsula\nPayload mass: Between 41 and 48 metric tons, depending on the exact mass of Starlink v3 satellites. \nStats: \n  - SpaceX's 750th launch overall.\n  - SpaceX's 141st launch this year.\n  - SpaceX's 9th launch of this month. \n  - Earth's 301st orbital launch of the year. \n  - Starship's 16th launch and 3rd orbital flight. \n  - ...",
+        "feature_image": "https://i.ytimg.com/vi/HP8cnsgYsn8/maxresdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=HP8cnsgYsn8",
+        "type": {
+          "id": 3,
+          "name": "Unofficial Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-20T17:04:16Z",
+        "end_time": "2026-12-20T22:01:55Z",
+        "live": false
+      },
+      {
+        "priority": 13,
+        "source": "youtube.com",
+        "publisher": "Everyday Astronaut",
+        "title": "[SCRUBBED] Watch Starship Flight 16 Launch and Booster Catch(?)",
+        "description": "SpaceX is targeting Starship Flight 16 NET Sunday, December 20, 2026 at 3:00 p.m. CT (21:00 UTC), with a 75-minute window. Following Flight 15's first-ever Ship catch, this will be the second attempt to catch both stages of Starship, with Ship 43 and Booster 23, carrying 24 Starlink V3 satellites on a roughly 22.5-hour mission of about 14 orbits at around 275 km.\n\nBooster 23 will return to the tower for the first-ever catch of a V3 Super Heavy about 6.5 minutes after liftoff.\n\nIf all goes well, Ship 43 will come back to Starbase for Starship's second Ship catch around 1:32 p.m. CT on Monday, which would make it the first fully recovered orbital rocket in history and a huge step toward rapid, full reuse.\n\nWe will have a separate livestream for ship catch here - \n\nWant to know why Stars...",
+        "feature_image": "https://i.ytimg.com/vi/4JHyMzjx-o4/maxresdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=4JHyMzjx-o4",
+        "type": {
+          "id": 3,
+          "name": "Unofficial Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-20T19:00:58Z",
+        "end_time": "2026-12-20T21:22:04Z",
+        "live": false
+      }
+    ],
+    "mission_patches": [
+      {
+        "id": 773,
+        "name": "Starship IFT patch",
+        "priority": 10,
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/starship2520if_mission_patch_20230414221655.png",
+        "agency": {
+          "response_mode": "list",
+          "id": 121,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "name": "SpaceX",
+          "abbrev": "SpX",
+          "type": {
+            "id": 3,
+            "name": "Commercial"
+          }
+        },
+        "response_mode": "normal"
+      }
+    ]
   },
   {
     "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -705,7 +705,7 @@
         "source": "youtube.com",
         "publisher": "SPACE AFFAIRS",
         "title": "GO! - SpaceX - Falcon 9 - Starlink 15-21 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
-        "description": "Info: If SpaceX will start the launch attempt on December 20 for the Starship Flight 16, we will not broadcast this launch here live. But, we will show afterwards the most best flight sequences in our short sections. Thanks for understanding. \n\nLaunch Date: December 20, 2026\nLaunch Time:  12:59 p.m. PST, 2059 UTC, 21:59 CET\nLaunch Window: Open until 4:45 p.m. PST\nLaunch Site: SLC-4E - Vandenberg Space Force Base, California\nTargeted Orbit: Low Earth Orbit (LEO)\nLaunch Inclination: Southeast\nLaunch Status: Scheduled and announced\n\nMission: Starlink Group 15-21\nLaunch Provider: SpaceX\nLauncher System: Falcon 9 (Booster 1081 - Turnaround time 24 days)\nFlight for the Booster: 30\nPrevious Flights of the Booster: 29 - Crew 7, CRS-29, PACE, Transporter 10, EarthCARE, NROL-186, Transporter 13...",
+        "description": "Launch Date: December 23, 2026\nLaunch Time:  12:02 p.m. PST, 2002 UTC, 21:02 CET\nLaunch Window: Open until 4:02 p.m. PST\nLaunch Site: SLC-4E - Vandenberg Space Force Base, California\nTargeted Orbit: Low Earth Orbit (LEO)\nLaunch Inclination: Southeast\nLaunch Status: Scheduled and announced\n\nMission: Starlink Group 15-21\nLaunch Provider: SpaceX\nLauncher System: Falcon 9 (Booster 1081 - Turnaround time 24 days)\nFlight for the Booster: 30\nPrevious Flights of the Booster: 29 - Crew 7, CRS-29, PACE, Transporter 10, EarthCARE, NROL-186, Transporter 13, TRACERS, NROL-48, CSG-3, USSF-153, USF-481, USSF-266, and 16 Starlink launches\nDroneship: Of Course I Still Love You (OCISLY)\n\nPrice: $74 million (without payload)\nDiameter: 3,7 m\nHeight: 70 meters\nPayload to Orbit: 22,800 LEO / 8,300 GTO\nLift...",
         "feature_image": "https://i.ytimg.com/vi/z9uME3O2xHk/maxresdefault.jpg?v=6adb1be1",
         "url": "https://www.youtube.com/watch?v=z9uME3O2xHk",
         "type": {
@@ -717,7 +717,7 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-20T20:47:00Z",
+        "start_time": "2026-12-23T19:49:00Z",
         "end_time": null,
         "live": false
       },
@@ -738,7 +738,7 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-20T20:49:00Z",
+        "start_time": "2026-12-23T19:52:00Z",
         "end_time": null,
         "live": false
       }
