@@ -1,142 +1,12 @@
 [
   {
-    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-    "net": "2026-12-20T20:59:29Z",
+    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+    "net": "2026-12-20T21:01:29Z",
     "net_precision": {
       "id": 0,
       "name": "Second",
       "abbrev": "SEC"
-    },
-    "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
-    },
-    "launch_service_provider": {
-      "id": 121,
-      "name": "SpaceX",
-      "abbrev": "SpX",
-      "country": [
-        {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Falcon 9",
-        "full_name": "Falcon 9 Block 5",
-        "reusable": true
-      }
-    },
-    "mission": {
-      "name": "Starlink Group 15-21",
-      "type": "Communications",
-      "orbit": {
-        "abbrev": "LEO",
-        "name": "Low Earth Orbit"
-      }
-    },
-    "pad": {
-      "name": "Space Launch Complex 4E",
-      "latitude": 34.632,
-      "longitude": -120.611,
-      "location": {
-        "name": "Vandenberg SFB, CA, USA",
-        "country": {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png"
-    },
-    "webcast_live": false,
-    "vid_urls": [
-      {
-        "priority": 8,
-        "source": "youtube.com",
-        "publisher": "SPACE AFFAIRS",
-        "title": "GO! - SpaceX - Falcon 9 - Starlink 15-21 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
-        "description": "Info: If SpaceX will start the launch attempt on December 20 for the Starship Flight 16, we will not broadcast this launch here live. But, we will show afterwards the most best flight sequences in our short sections. Thanks for understanding. \n\nLaunch Date: December 20, 2026\nLaunch Time:  12:59 p.m. PST, 2059 UTC, 21:59 CET\nLaunch Window: Open until 4:45 p.m. PST\nLaunch Site: SLC-4E - Vandenberg Space Force Base, California\nTargeted Orbit: Low Earth Orbit (LEO)\nLaunch Inclination: Southeast\nLaunch Status: Scheduled and announced\n\nMission: Starlink Group 15-21\nLaunch Provider: SpaceX\nLauncher System: Falcon 9 (Booster 1081 - Turnaround time 24 days)\nFlight for the Booster: 30\nPrevious Flights of the Booster: 29 - Crew 7, CRS-29, PACE, Transporter 10, EarthCARE, NROL-186, Transporter 13...",
-        "feature_image": "https://i.ytimg.com/vi/z9uME3O2xHk/maxresdefault.jpg?v=6adb1be1",
-        "url": "https://www.youtube.com/watch?v=z9uME3O2xHk",
-        "type": {
-          "id": 4,
-          "name": "Unofficial Re-stream"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-20T20:47:00Z",
-        "end_time": null,
-        "live": false
-      },
-      {
-        "priority": 10,
-        "source": "x.com",
-        "publisher": "X",
-        "title": "Starlink Mission",
-        "description": "Livestream on X",
-        "feature_image": "https://pbs.twimg.com/media/HY9kMdcWMAAhmbs.jpg",
-        "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
-        "type": {
-          "id": 1,
-          "name": "Official Webcast"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-20T20:49:00Z",
-        "end_time": null,
-        "live": false
-      }
-    ],
-    "mission_patches": [
-      {
-        "id": 7,
-        "name": "Space X Starlink Mission Patch",
-        "priority": 10,
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/space2520x252_mission_patch_20221011205756.png",
-        "agency": {
-          "response_mode": "list",
-          "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
-          "name": "SpaceX",
-          "abbrev": "SpX",
-          "type": {
-            "id": 3,
-            "name": "Commercial"
-          }
-        },
-        "response_mode": "normal"
-      }
-    ]
-  },
-  {
-    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-    "net": "2026-12-20T21:00:00Z",
-    "net_precision": {
-      "id": 1,
-      "name": "Minute",
-      "abbrev": "MIN"
     },
     "status": {
       "id": 1,
@@ -193,7 +63,7 @@
       "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg"
     },
-    "webcast_live": false,
+    "webcast_live": true,
     "vid_urls": [
       {
         "priority": 9,
@@ -212,7 +82,28 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-20T20:25:00Z",
+        "start_time": "2026-12-20T20:15:00Z",
+        "end_time": null,
+        "live": false
+      },
+      {
+        "priority": 10,
+        "source": "x.com",
+        "publisher": "X",
+        "title": "Starship Flight 16",
+        "description": "Livestream on X",
+        "feature_image": "https://pbs.twimg.com/media/HZ_fSYrWgAAV57o.jpg",
+        "url": "https://x.com/i/broadcasts/2MELkbklKBlopK",
+        "type": {
+          "id": 1,
+          "name": "Official Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-20T20:18:00Z",
         "end_time": null,
         "live": false
       },
@@ -242,7 +133,7 @@
         "source": "youtube.com",
         "publisher": "NASASpaceflight",
         "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt",
-        "description": "Target T0: December 20th at 15:00 CST (21:00 UTC)\n\nStarship News Articles: \nhttps://www.nasaspaceflight.com/?s=Starship\n\nHardcore Starship Fans: L2 SpaceX: https://forum.nasaspaceflight.com/index.php?board=60.0\nJoin L2 here: https://www.nasaspaceflight.com/l2/\n\n⚡ Become a member of NASASpaceflight's channel for exclusive discord access, fast turnaround clips, and other exclusive benefits. Your support helps us continue our 24/7 coverage. ⚡\n\n🔍 If you are interested in using footage captured by this stream, please review our content use policy: https://www.nasaspaceflight.com/content-use-policy/\n\nLDAPAABJRG2UMCU3 🎵 Intro song: New Way Out by Denis. Licensed via PremiumBeat. LDAPAABJRG2UMCU3\n🎵 Music used on streams and in videos is licensed via EpidemicSound: https://share.epidemicsound....",
+        "description": "Launch Window: December 20th from 15:00 to 16:15 CST (21:00-22:15 UTC)\nTarget T0: December 20th at 15:01:00 CST (21:01:00 UTC)\n\nMission: Starship launch of 24 Starlink v3 satellites into low-Earth orbit\nLaunch location: Pad 2, Starbase, Earth.\nTarget orbit: Low-Earth Orbit (LEO); 264x277km 30.5º orbit\nBooster: B23-1\nShip: S43-1\nBooster recovery: Pad 2, Starbase\nShip recovery: Pad 2, Starbase\nRocket trajectory: Southeast passing between Cuba and the Yucatan Peninsula\nPayload mass: Between 41 and 48 metric tons, depending on the exact mass of Starlink v3 satellites. \nStats: \n  - SpaceX's 750th launch overall.\n  - SpaceX's 141st launch this year.\n  - SpaceX's 9th launch of this month. \n  - Earth's 301st orbital launch of the year. \n  - Starship's 16th launch and 3rd orbital flight. \n  - ...",
         "feature_image": "https://i.ytimg.com/vi/HP8cnsgYsn8/maxresdefault.jpg?v=6b21bc1a",
         "url": "https://www.youtube.com/watch?v=HP8cnsgYsn8",
         "type": {
@@ -254,9 +145,9 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-20T17:00:00Z",
+        "start_time": "2026-12-20T17:04:16Z",
         "end_time": null,
-        "live": false
+        "live": true
       },
       {
         "priority": 13,
@@ -744,8 +635,8 @@
     "mission_patches": []
   },
   {
-    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
     "net": "2026-12-23T20:02:00Z",
     "net_precision": {
       "id": 1,
@@ -780,7 +671,7 @@
       }
     },
     "mission": {
-      "name": "Starlink Group 15-19",
+      "name": "Starlink Group 15-21",
       "type": "Communications",
       "orbit": {
         "abbrev": "LEO",
@@ -813,10 +704,10 @@
         "priority": 8,
         "source": "youtube.com",
         "publisher": "SPACE AFFAIRS",
-        "title": "GO! - SpaceX - Falcon 9 - Starlink 15-19 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
-        "description": "Launch Date: December 21, 2026\nLaunch Time:  12:30 p.m. PST, 2030 UTC, 21:30 CET \nLaunch Window: 4:30 p.m. PST \nLaunch Site: SLC-4E - Vandenberg Space Force Base, California\nTargeted Orbit: Low Earth Orbit (LEO)\nLaunch Inclination: Southeast\nLaunch Status: Scheduled and announced\n\nMission: Starlink Group 15-19\nLaunch Provider: SpaceX\nLauncher System: Falcon 9 (Booster 1095 - Turnaround time 14 days)\nFlight for the Booster: 10\nPrevious Flights of the Booster: 9 - GPS III-8, USSF-432, OneWeb Launch 21, and six Starlink missions.\nDroneship: Of Course I Still Love You (OCISLY)\n\nPrice: $74 million (without payload)\nDiameter: 3,7 m\nHeight: 70 meters\nPayload to Orbit: 22,800 LEO / 8,300 GTO\nLift-Off Thrust: 7,607 kilonewtons\nFairing: Diameter 5,2 meters / Height 13 meters\nStages: 2\n\nSpaceX’s...",
-        "feature_image": "https://i.ytimg.com/vi/sS0NXLyR0k4/maxresdefault.jpg?v=6b193712",
-        "url": "https://www.youtube.com/watch?v=sS0NXLyR0k4",
+        "title": "GO! - SpaceX - Falcon 9 - Starlink 15-21 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
+        "description": "Info: If SpaceX will start the launch attempt on December 20 for the Starship Flight 16, we will not broadcast this launch here live. But, we will show afterwards the most best flight sequences in our short sections. Thanks for understanding. \n\nLaunch Date: December 20, 2026\nLaunch Time:  12:59 p.m. PST, 2059 UTC, 21:59 CET\nLaunch Window: Open until 4:45 p.m. PST\nLaunch Site: SLC-4E - Vandenberg Space Force Base, California\nTargeted Orbit: Low Earth Orbit (LEO)\nLaunch Inclination: Southeast\nLaunch Status: Scheduled and announced\n\nMission: Starlink Group 15-21\nLaunch Provider: SpaceX\nLauncher System: Falcon 9 (Booster 1081 - Turnaround time 24 days)\nFlight for the Booster: 30\nPrevious Flights of the Booster: 29 - Crew 7, CRS-29, PACE, Transporter 10, EarthCARE, NROL-186, Transporter 13...",
+        "feature_image": "https://i.ytimg.com/vi/z9uME3O2xHk/maxresdefault.jpg?v=6adb1be1",
+        "url": "https://www.youtube.com/watch?v=z9uME3O2xHk",
         "type": {
           "id": 4,
           "name": "Unofficial Re-stream"
@@ -826,7 +717,7 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-21T20:17:00Z",
+        "start_time": "2026-12-20T20:47:00Z",
         "end_time": null,
         "live": false
       },
@@ -836,8 +727,8 @@
         "publisher": "X",
         "title": "Starlink Mission",
         "description": "Livestream on X",
-        "feature_image": "https://pbs.twimg.com/media/HZCfb_uXcAEpH29.jpg",
-        "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
+        "feature_image": "https://pbs.twimg.com/media/HY9kMdcWMAAhmbs.jpg",
+        "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
         "type": {
           "id": 1,
           "name": "Official Webcast"
@@ -847,7 +738,7 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-21T20:20:00Z",
+        "start_time": "2026-12-20T20:49:00Z",
         "end_time": null,
         "live": false
       }
@@ -1255,6 +1146,136 @@
     "webcast_live": false,
     "vid_urls": [],
     "mission_patches": []
+  },
+  {
+    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+    "net": "2026-12-30T18:21:00Z",
+    "net_precision": {
+      "id": 1,
+      "name": "Minute",
+      "abbrev": "MIN"
+    },
+    "status": {
+      "id": 1,
+      "name": "Go for Launch",
+      "abbrev": "Go"
+    },
+    "launch_service_provider": {
+      "id": 121,
+      "name": "SpaceX",
+      "abbrev": "SpX",
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Falcon 9",
+        "full_name": "Falcon 9 Block 5",
+        "reusable": true
+      }
+    },
+    "mission": {
+      "name": "Starlink Group 15-19",
+      "type": "Communications",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      }
+    },
+    "pad": {
+      "name": "Space Launch Complex 4E",
+      "latitude": 34.632,
+      "longitude": -120.611,
+      "location": {
+        "name": "Vandenberg SFB, CA, USA",
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png"
+    },
+    "webcast_live": false,
+    "vid_urls": [
+      {
+        "priority": 8,
+        "source": "youtube.com",
+        "publisher": "SPACE AFFAIRS",
+        "title": "GO! - SpaceX - Falcon 9 - Starlink 15-19 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
+        "description": "Launch Date: December 21, 2026\nLaunch Time:  12:30 p.m. PST, 2030 UTC, 21:30 CET \nLaunch Window: 4:30 p.m. PST \nLaunch Site: SLC-4E - Vandenberg Space Force Base, California\nTargeted Orbit: Low Earth Orbit (LEO)\nLaunch Inclination: Southeast\nLaunch Status: Scheduled and announced\n\nMission: Starlink Group 15-19\nLaunch Provider: SpaceX\nLauncher System: Falcon 9 (Booster 1095 - Turnaround time 14 days)\nFlight for the Booster: 10\nPrevious Flights of the Booster: 9 - GPS III-8, USSF-432, OneWeb Launch 21, and six Starlink missions.\nDroneship: Of Course I Still Love You (OCISLY)\n\nPrice: $74 million (without payload)\nDiameter: 3,7 m\nHeight: 70 meters\nPayload to Orbit: 22,800 LEO / 8,300 GTO\nLift-Off Thrust: 7,607 kilonewtons\nFairing: Diameter 5,2 meters / Height 13 meters\nStages: 2\n\nSpaceX’s...",
+        "feature_image": "https://i.ytimg.com/vi/sS0NXLyR0k4/maxresdefault.jpg?v=6b193712",
+        "url": "https://www.youtube.com/watch?v=sS0NXLyR0k4",
+        "type": {
+          "id": 4,
+          "name": "Unofficial Re-stream"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-21T20:17:00Z",
+        "end_time": null,
+        "live": false
+      },
+      {
+        "priority": 10,
+        "source": "x.com",
+        "publisher": "X",
+        "title": "Starlink Mission",
+        "description": "Livestream on X",
+        "feature_image": "https://pbs.twimg.com/media/HZCfb_uXcAEpH29.jpg",
+        "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
+        "type": {
+          "id": 1,
+          "name": "Official Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-21T20:20:00Z",
+        "end_time": null,
+        "live": false
+      }
+    ],
+    "mission_patches": [
+      {
+        "id": 7,
+        "name": "Space X Starlink Mission Patch",
+        "priority": 10,
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/space2520x252_mission_patch_20221011205756.png",
+        "agency": {
+          "response_mode": "list",
+          "id": 121,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "name": "SpaceX",
+          "abbrev": "SpX",
+          "type": {
+            "id": 3,
+            "name": "Commercial"
+          }
+        },
+        "response_mode": "normal"
+      }
+    ]
   },
   {
     "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
