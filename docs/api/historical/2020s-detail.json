@@ -41119,6 +41119,57 @@
       }
     ]
   },
+  "82873f6f-dc68-46bd-a3cb-456a3871ed27": {
+    "mission": {
+      "type": "Communications",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      },
+      "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching. The…"
+    },
+    "rocket_full_name": "Starship V3",
+    "pad_lat": 25.99677,
+    "pad_lon": -97.15799,
+    "mission_patches": [
+      {
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/starship2520if_mission_patch_20230414221655.png",
+        "priority": 10
+      }
+    ],
+    "vid_urls": [
+      {
+        "url": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs"
+      },
+      {
+        "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=7A95TdC6PCg"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Mx-Z-yyhORk"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=fMIxeBzASrA"
+      }
+    ]
+  },
+  "ee7f3050-0123-4b3b-a7c7-514a9745f8fb": {
+    "mission": {
+      "type": "Navigation",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      },
+      "description": "2 Chinese commercial small satellites by Beijing-based company Future Navigation for providing GNSS augmentation signals services from LEO. They are part of a planned 160 satellites constellation."
+    },
+    "rocket_full_name": "Kuaizhou 1A",
+    "pad_lat": 40.969117,
+    "pad_lon": 100.343333,
+    "mission_patches": [],
+    "vid_urls": []
+  },
   "__years__": [
     2020,
     2021,
