@@ -1,269 +1,8 @@
 [
   {
-    "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
-    "name": "Kuaizhou 11 | Unknown Payload",
-    "net": "2026-12-21T18:35:00Z",
-    "net_precision": {
-      "id": 2,
-      "name": "Hour",
-      "abbrev": "HR"
-    },
-    "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
-    },
-    "launch_service_provider": {
-      "id": 194,
-      "name": "ExPace",
-      "abbrev": "EP",
-      "country": [
-        {
-          "id": 6,
-          "name": "China",
-          "alpha_2_code": "CN",
-          "alpha_3_code": "CHN",
-          "nationality_name": "Chinese",
-          "nationality_name_composed": "Sino"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Kuaizhou 11",
-        "full_name": "Kuaizhou 11",
-        "reusable": false
-      }
-    },
-    "mission": {
-      "name": "Unknown Payload",
-      "type": "Unknown",
-      "orbit": {
-        "abbrev": "N/A",
-        "name": "Unknown"
-      }
-    },
-    "pad": {
-      "name": "Launch Area 95A",
-      "latitude": 40.969117,
-      "longitude": 100.343333,
-      "location": {
-        "name": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "country": {
-          "id": 6,
-          "name": "China",
-          "alpha_2_code": "CN",
-          "alpha_3_code": "CHN",
-          "nationality_name": "Chinese",
-          "nationality_name_composed": "Sino"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
-  },
-  {
-    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-    "net": "2026-12-21T21:01:35Z",
-    "net_precision": {
-      "id": 0,
-      "name": "Second",
-      "abbrev": "SEC"
-    },
-    "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
-    },
-    "launch_service_provider": {
-      "id": 121,
-      "name": "SpaceX",
-      "abbrev": "SpX",
-      "country": [
-        {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Starship",
-        "full_name": "Starship V3",
-        "reusable": true
-      }
-    },
-    "mission": {
-      "name": "Starlink Group 31-3 (Starship Flight 16)",
-      "type": "Communications",
-      "orbit": {
-        "abbrev": "LEO",
-        "name": "Low Earth Orbit"
-      }
-    },
-    "pad": {
-      "name": "Orbital Launch Pad 2",
-      "latitude": 25.99677,
-      "longitude": -97.15799,
-      "location": {
-        "name": "SpaceX Starbase, TX, USA",
-        "country": {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg"
-    },
-    "webcast_live": true,
-    "vid_urls": [
-      {
-        "priority": 9,
-        "source": "youtube.com",
-        "publisher": "SPACE AFFAIRS",
-        "title": "GO! - SpaceX - Starship - Flight 16 - Starlink 31-3 - Pad 2 - Starbase, TX - Space Affairs Live",
-        "description": "Launch Date: December 21, 2026\nTarget Launch Time: 3:01 p.m. CST, 2101 UTC, 22:01 CET\nLaunch Window: Starting 3:00 p.m. CST, 75 minutes until 4:15 p.m. CST\nStatus: Scheduled and announced. \n\nLaunch Provider: SpaceX\nLauncher System: Starship-Super Heavy (Prototype) - (Vehicles: Starship 43 & Booster 23)\nMission: Starship Test Flight 16 - Starlink Group 31-3 V3 (24 Satellites)\nFlight: 1st flight for Super Heavy Booster 23 - 1st flight for Starship 43\nLaunch Location: Pad 2, Starbase, Texas, USA\n\nNote: if the flight has a duration of the planned 22:30h, this stream ends short before running time of 12 hours. The stream will continue here: https://www.youtube.com/watch?v=gF_CCoCEYy8\n\nFlight 16 of Starship is preparing to launch as soon as December 21. The 75-minute launch window will open...",
-        "feature_image": "https://i.ytimg.com/vi/sZ1Q-9AcoAs/maxresdefault.jpg?v=6b2847c9",
-        "url": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs",
-        "type": {
-          "id": 4,
-          "name": "Unofficial Re-stream"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-21T20:23:00Z",
-        "end_time": null,
-        "live": false
-      },
-      {
-        "priority": 10,
-        "source": "x.com",
-        "publisher": "X",
-        "title": "Starship Flight 16",
-        "description": "Livestream on X",
-        "feature_image": "https://pbs.twimg.com/media/HaAzfjiXwAAQkKL.jpg",
-        "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm",
-        "type": {
-          "id": 1,
-          "name": "Official Webcast"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-21T20:27:00Z",
-        "end_time": null,
-        "live": false
-      },
-      {
-        "priority": 11,
-        "source": "youtube.com",
-        "publisher": "Spaceflight Now",
-        "title": "Watch Live: SpaceX Starship launch plus double catch planned",
-        "description": "Watch live as SpaceX launches its revolutionary Starship launcher into orbit with plans to catch both the booster and ship back at the launch site. Liftoff of the Version 3 integrated Starship vehicle from Starbase in Texas is scheduled for no earlier than 3 p.m. CST / 4 p.m. EST / 2100 UTC on Monday, Dec. 2.\n\nFlight 16 will use the Ship 43 upper stage and Booster 23 for the first stage Super Heavy. SpaceX plans to deploy 24 Starlink Version 3 satellites from the ship about 35 minutes into the mission. \n\nIf all goes according to plan, Booster 23 will also return to the pad about 6.5 minutes after launch. The Ship will remain in orbit for 22.5 hours, before returning to Starbase to be caught by the launch pad 'chopstick' arms..\n\nOur live coverage, hosted by Will Robinson-Smith, will be...",
-        "feature_image": "https://i.ytimg.com/vi/7A95TdC6PCg/maxresdefault.jpg?v=6b284378",
-        "url": "https://www.youtube.com/watch?v=7A95TdC6PCg",
-        "type": {
-          "id": 3,
-          "name": "Unofficial Webcast"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-21T19:00:00Z",
-        "end_time": null,
-        "live": false
-      },
-      {
-        "priority": 12,
-        "source": "youtube.com",
-        "publisher": "NASASpaceflight",
-        "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
-        "description": "Launch Window: December 21st from 15:00 to 16:15 CST (21:00-22:15 UTC)\nTarget T0: December 21st at 15:01:00 CST (21:01:00 UTC)\n\nMission: Starship launch of 24 Starlink v3 satellites into low-Earth orbit\nLaunch location: Pad 2, Starbase, Earth.\nTarget orbit: Low-Earth Orbit (LEO); 264x277km 30.5º orbit\nBooster: B23-1\nShip: S43-1\nBooster recovery: Pad 2, Starbase\nShip recovery: Pad 2, Starbase\nRocket trajectory: Southeast passing between Cuba and the Yucatan Peninsula\nPayload mass: Between 41 and 48 metric tons, depending on the exact mass of Starlink v3 satellites. \nStats: \n  - SpaceX's 750th launch overall.\n  - SpaceX's 141st launch this year.\n  - SpaceX's 9th launch of this month. \n  - Earth's 301st orbital launch of the year. \n  - Starship's 16th launch and 3rd orbital flight. \n  - ...",
-        "feature_image": "https://i.ytimg.com/vi/Mx-Z-yyhORk/maxresdefault.jpg?v=6b28515c",
-        "url": "https://www.youtube.com/watch?v=Mx-Z-yyhORk",
-        "type": {
-          "id": 3,
-          "name": "Unofficial Webcast"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-21T16:59:59Z",
-        "end_time": null,
-        "live": true
-      },
-      {
-        "priority": 13,
-        "source": "youtube.com",
-        "publisher": "Everyday Astronaut",
-        "title": "Watch Starship Flight 16 Launch and Booster Catch(?)",
-        "description": "SpaceX is targeting Starship Flight 16 NET Sunday, December 20, 2026 at 3:00 p.m. CT (21:00 UTC), with a 75-minute window. Following Flight 15's first-ever Ship catch, this will be the second attempt to catch both stages of Starship, with Ship 43 and Booster 23, carrying 24 Starlink V3 satellites on a roughly 22.5-hour mission of about 14 orbits at around 275 km.\n\nBooster 23 will return to the tower for the first-ever catch of a V3 Super Heavy about 6.5 minutes after liftoff.\n\nIf all goes well, Ship 43 will come back to Starbase for Starship's second Ship catch around 1:32 p.m. CT on Monday, which would make it the first fully recovered orbital rocket in history and a huge step toward rapid, full reuse.\n\nWe will have a separate livestream for ship catch here - \n\nWant to know why Stars...",
-        "feature_image": "https://i.ytimg.com/vi/fMIxeBzASrA/maxresdefault.jpg?v=6b285115",
-        "url": "https://www.youtube.com/watch?v=fMIxeBzASrA",
-        "type": {
-          "id": 3,
-          "name": "Unofficial Webcast"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-21T19:00:00Z",
-        "end_time": null,
-        "live": false
-      }
-    ],
-    "mission_patches": [
-      {
-        "id": 773,
-        "name": "Starship IFT patch",
-        "priority": 10,
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/starship2520if_mission_patch_20230414221655.png",
-        "agency": {
-          "response_mode": "list",
-          "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
-          "name": "SpaceX",
-          "abbrev": "SpX",
-          "type": {
-            "id": 3,
-            "name": "Commercial"
-          }
-        },
-        "response_mode": "normal"
-      }
-    ]
-  },
-  {
     "id": "22e117bf-041c-49d5-9d09-7b180036e143",
     "name": "Ariane 62 | Metop-SG B1",
-    "net": "2026-12-22T00:36:00Z",
+    "net": "2026-12-23T00:36:00Z",
     "net_precision": {
       "id": 1,
       "name": "Minute",
@@ -331,7 +70,7 @@
         "source": "youtube.com",
         "publisher": "Arianespace",
         "title": "Postponed | Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
-        "description": "Due to unfavorable weather conditions (high-altitude wind conditions), today's launch of Arianespace flight VA272 is rescheduled.\n\nThe launch is now planned on Monday December 21st, 2026 at:\n\n19:36 (Washington, D.C.)\n21:36 (Kourou),\n00:36 (UTC), in the night from Monday December 21st to Tuesday 22nd, 2026 \n01:36 (Paris/Berlin), in the night from Monday December 21st to Tuesday 22nd, 2026\nAriane 6 and its passenger, the Metop-SGB1 satellite, are in stable and safe conditions.\n\n► Subscribe to our channel to keep on touch on our futur contents: https://www.youtube.com/c/arianespace/featured\n\n► Arianespace is the world’s leading satellite launch company. Founded in 1980, it provides launch services with Ariane to meet the needs of commercial and government customers.\n\n► Follow this link t...",
+        "description": "After today's weather conditions checks completed, high-altitude wind conditions are again not in favor of a launch today. Therefore, today's Arianespace flight VA272 launch is rescheduled.\n\nThe launch is now planned on Tuesday December 22nd, 2026 at:\n\n19:36 (Washington, D.C.)\n21:36 (Kourou)\n00:36 (UTC), in the night from Tuesday December 22nd to Wednesday 23rd, 2026  \n01:36 (Paris/Berlin), in the night from Tuesday December 22nd to Wednesday 23rd, 2026  \n\n► Subscribe to our channel to keep on touch on our futur contents: https://www.youtube.com/c/arianespace/featured\n\n► Arianespace is the world’s leading satellite launch company. Founded in 1980, it provides launch services with Ariane to meet the needs of commercial and government customers.\n\n► Follow this link to discover the world...",
         "feature_image": "https://i.ytimg.com/vi/mBuMJ2oDjbQ/maxresdefault.jpg",
         "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
         "type": {
@@ -343,7 +82,7 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-22T00:07:00Z",
+        "start_time": "2026-12-23T00:07:00Z",
         "end_time": null,
         "live": false
       },
@@ -352,7 +91,7 @@
         "source": "youtube.com",
         "publisher": "European Space Agency, ESA",
         "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
-        "description": "UPDATE 19 December 23:55 CET: Due to unfavorable weather conditions (high-altitude wind conditions), today's launch of Arianespace flight VA272 is rescheduled.\n\nEurope’s next-generation weather satellite, MetOp-SG-B1, is set to launch aboard an Ariane 6 rocket from Europe’s Spaceport in French Guiana on 22 December 2026 (21 December at 21:36 local time). The live broadcast begins at 01:10 CET, with liftoff expected at 01:36 CET.\n\nDeveloped by ESA in partnership with @EUMETSAT1, the MetOp-SG mission will deliver advanced observations of Earth’s atmosphere and environment, supporting weather forecasting and climate monitoring.\n\nCopyright information about our videos is available here: https://www.esa.int/publications/about-us/publications/copyright",
+        "description": "UPDATE 21 December 20:50 CET: Due to unfavourable weather conditions (high-altitude wind conditions), today's launch of Arianespace flight VA272 is rescheduled.\n\nEurope’s next-generation weather satellite, MetOp-SG-B1, is set to launch aboard an Ariane 6 rocket from Europe’s Spaceport in French Guiana on 23 December 2026 (22 December at 21:36 local time). The live broadcast begins at 01:10 CET, with liftoff expected at 01:36 CET.\n\nDeveloped by ESA in partnership with @EUMETSAT1, the MetOp-SG mission will deliver advanced observations of Earth’s atmosphere and environment, supporting weather forecasting and climate monitoring.\n\nCopyright information about our videos is available here: https://www.esa.int/publications/about-us/publications/copyright",
         "feature_image": "https://i.ytimg.com/vi/KctsOOi_jis/maxresdefault.jpg?v=6b264250",
         "url": "https://www.youtube.com/watch?v=KctsOOi_jis",
         "type": {
@@ -364,7 +103,7 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-22T00:07:00Z",
+        "start_time": "2026-12-23T00:07:00Z",
         "end_time": null,
         "live": false
       },
@@ -373,7 +112,7 @@
         "source": "youtube.com",
         "publisher": "Arianespace",
         "title": "Report | Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
-        "description": "En raison des conditions météorologiques défavorables (vents en altitude), le vol Arianespace VA272 de ce jour est reprogrammé.\n\nLe lancement est désormais prévu lundi 21 décembre 2026 à :\n\n19:36 (Washington, D.C.)\n21:36 (Kourou),\n00:36 (UTC), dans la nuit de lundi 21 décembre à mardi 22 décembre 2026\n01:36 (Paris/Berlin), dans la nuit de lundi 21 décembre à mardi 22 décembre 2026\nAriane 6 et son passager, le satellite Metop-SGB1, sont dans des conditions stabilisées et en sécurité.\n\n► Subscribe to our channel to keep on touch on our futur contents: https://www.youtube.com/c/arianespace/featured\n\n► Arianespace is the world’s leading satellite launch company. Founded in 1980, it provides launch services with Ariane to meet the needs of commercial and government customers.\n\n► Follow thi...",
+        "description": "Après les vérifications des conditions météorologiques faites ce jour, il s'avère que les vents en haute altitude restent défavorables à un lancement aujourd'hui.  Le vol Arianespace VA272 de ce jour est reprogrammé.\n\nLe lancement est désormais prévu mardi 22 décembre 2026 à : \n\n19:36 (Washington, D.C.)\n21:36 (Kourou)\n00:36 (UTC), dans la nuit du mardi 22 décembre au mercredi 23 décembre 2026\n01:36 (Paris/Berlin), dans la nuit du mardi 22 décembre au mercredi 23 décembre 2026\n\n► Subscribe to our channel to keep on touch on our futur contents: https://www.youtube.com/c/arianespace/featured\n\n► Arianespace is the world’s leading satellite launch company. Founded in 1980, it provides launch services with Ariane to meet the needs of commercial and government customers.\n\n► Follow this link ...",
         "feature_image": "https://i.ytimg.com/vi/PK3ktub36WM/maxresdefault.jpg",
         "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
         "type": {
@@ -385,7 +124,7 @@
           "name": "French",
           "code": "fr"
         },
-        "start_time": "2026-12-22T00:07:00Z",
+        "start_time": "2026-12-23T00:07:00Z",
         "end_time": null,
         "live": false
       }
@@ -497,74 +236,6 @@
         "response_mode": "normal"
       }
     ]
-  },
-  {
-    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-    "name": "Vega-C | IRIDE 1",
-    "net": "2026-12-23T09:44:25Z",
-    "net_precision": {
-      "id": 0,
-      "name": "Second",
-      "abbrev": "SEC"
-    },
-    "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
-    },
-    "launch_service_provider": {
-      "id": 159,
-      "name": "Avio S.p.A",
-      "abbrev": "Avio",
-      "country": [
-        {
-          "id": 3,
-          "name": "Italy",
-          "alpha_2_code": "IT",
-          "alpha_3_code": "ITA",
-          "nationality_name": "Italian",
-          "nationality_name_composed": "Italo"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Vega-C",
-        "full_name": "Vega-C",
-        "reusable": false
-      }
-    },
-    "mission": {
-      "name": "IRIDE 1",
-      "type": "Earth Science",
-      "orbit": {
-        "abbrev": "LEO",
-        "name": "Low Earth Orbit"
-      }
-    },
-    "pad": {
-      "name": "Ariane Launch Area 1 (ELV)",
-      "latitude": 5.236,
-      "longitude": -52.775,
-      "location": {
-        "name": "Guiana Space Centre, French Guiana",
-        "country": {
-          "id": 50,
-          "name": "French Guiana",
-          "alpha_2_code": "GF",
-          "alpha_3_code": "GUF",
-          "nationality_name": "French Guianan",
-          "nationality_name_composed": "Franco-Guiano"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
   },
   {
     "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -759,6 +430,74 @@
     "image": {
       "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg",
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193713.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
+    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+    "name": "Vega-C | IRIDE 1",
+    "net": "2026-12-26T09:44:25Z",
+    "net_precision": {
+      "id": 0,
+      "name": "Second",
+      "abbrev": "SEC"
+    },
+    "status": {
+      "id": 8,
+      "name": "To Be Confirmed",
+      "abbrev": "TBC"
+    },
+    "launch_service_provider": {
+      "id": 159,
+      "name": "Avio S.p.A",
+      "abbrev": "Avio",
+      "country": [
+        {
+          "id": 3,
+          "name": "Italy",
+          "alpha_2_code": "IT",
+          "alpha_3_code": "ITA",
+          "nationality_name": "Italian",
+          "nationality_name_composed": "Italo"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Vega-C",
+        "full_name": "Vega-C",
+        "reusable": false
+      }
+    },
+    "mission": {
+      "name": "IRIDE 1",
+      "type": "Earth Science",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      }
+    },
+    "pad": {
+      "name": "Ariane Launch Area 1 (ELV)",
+      "latitude": 5.236,
+      "longitude": -52.775,
+      "location": {
+        "name": "Guiana Space Centre, French Guiana",
+        "country": {
+          "id": 50,
+          "name": "French Guiana",
+          "alpha_2_code": "GF",
+          "alpha_3_code": "GUF",
+          "nationality_name": "French Guianan",
+          "nationality_name_composed": "Franco-Guiano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg"
     },
     "webcast_live": false,
     "vid_urls": [],
@@ -2695,6 +2434,74 @@
     "mission_patches": []
   },
   {
+    "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+    "name": "H3-22 | JSDF SDA satellite",
+    "net": "2027-02-28T00:00:00Z",
+    "net_precision": {
+      "id": 7,
+      "name": "Month",
+      "abbrev": "M"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 98,
+      "name": "Mitsubishi Heavy Industries",
+      "abbrev": "MHI",
+      "country": [
+        {
+          "id": 28,
+          "name": "Japan",
+          "alpha_2_code": "JP",
+          "alpha_3_code": "JPN",
+          "nationality_name": "Japanese",
+          "nationality_name_composed": "Nippo"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "H3-22",
+        "full_name": "H3-22",
+        "reusable": false
+      }
+    },
+    "mission": {
+      "name": "JSDF SDA satellite",
+      "type": "Government/Top Secret",
+      "orbit": {
+        "abbrev": "GTO",
+        "name": "Geostationary Transfer Orbit"
+      }
+    },
+    "pad": {
+      "name": "Yoshinobu Launch Complex LP-2",
+      "latitude": 30.400938,
+      "longitude": 130.97564,
+      "location": {
+        "name": "Tanegashima Space Center, Japan",
+        "country": {
+          "id": 28,
+          "name": "Japan",
+          "alpha_2_code": "JP",
+          "alpha_3_code": "JPN",
+          "nationality_name": "Japanese",
+          "nationality_name_composed": "Nippo"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_20251028183835.jpg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_thumbnail_20251028183835.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
     "id": "3624047e-9891-420b-820f-7db4a7570383",
     "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
     "net": "2027-02-28T00:00:00Z",
@@ -3872,74 +3679,6 @@
     "image": {
       "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_20240313170026.jpeg",
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_thumbnail_20240313170027.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
-  },
-  {
-    "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
-    "name": "H3-22 | JSDF SDA satellite",
-    "net": "2027-03-31T00:00:00Z",
-    "net_precision": {
-      "id": 8,
-      "name": "Quarter 1",
-      "abbrev": "Q1"
-    },
-    "status": {
-      "id": 2,
-      "name": "To Be Determined",
-      "abbrev": "TBD"
-    },
-    "launch_service_provider": {
-      "id": 98,
-      "name": "Mitsubishi Heavy Industries",
-      "abbrev": "MHI",
-      "country": [
-        {
-          "id": 28,
-          "name": "Japan",
-          "alpha_2_code": "JP",
-          "alpha_3_code": "JPN",
-          "nationality_name": "Japanese",
-          "nationality_name_composed": "Nippo"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "H3-22",
-        "full_name": "H3-22",
-        "reusable": false
-      }
-    },
-    "mission": {
-      "name": "JSDF SDA satellite",
-      "type": "Government/Top Secret",
-      "orbit": {
-        "abbrev": "GTO",
-        "name": "Geostationary Transfer Orbit"
-      }
-    },
-    "pad": {
-      "name": "Yoshinobu Launch Complex LP-2",
-      "latitude": 30.400938,
-      "longitude": 130.97564,
-      "location": {
-        "name": "Tanegashima Space Center, Japan",
-        "country": {
-          "id": 28,
-          "name": "Japan",
-          "alpha_2_code": "JP",
-          "alpha_3_code": "JPN",
-          "nationality_name": "Japanese",
-          "nationality_name_composed": "Nippo"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_20251028183835.jpg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_thumbnail_20251028183835.jpeg"
     },
     "webcast_live": false,
     "vid_urls": [],
@@ -7321,6 +7060,161 @@
       "orbit": {
         "abbrev": "LEO",
         "name": "Low Earth Orbit"
+      }
+    },
+    "pad": {
+      "name": "Unknown Pad",
+      "latitude": 28.458,
+      "longitude": -80.528,
+      "location": {
+        "name": "Cape Canaveral SFS, FL, USA",
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
+    "id": "a831a433-f60c-4229-864c-b1b0429b1890",
+    "name": "Falcon 9 Block 5 | Transporter 21 (Dedicated SSO Rideshare)",
+    "net": "2027-10-31T00:00:00Z",
+    "net_precision": {
+      "id": 7,
+      "name": "Month",
+      "abbrev": "M"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 121,
+      "name": "SpaceX",
+      "abbrev": "SpX",
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Falcon 9",
+        "full_name": "Falcon 9 Block 5",
+        "reusable": true
+      }
+    },
+    "mission": {
+      "name": "Transporter 21 (Dedicated SSO Rideshare)",
+      "type": "Dedicated Rideshare",
+      "orbit": {
+        "abbrev": "SSO",
+        "name": "Sun-Synchronous Orbit"
+      }
+    },
+    "pad": {
+      "name": "Space Launch Complex 4E",
+      "latitude": 34.632,
+      "longitude": -120.611,
+      "location": {
+        "name": "Vandenberg SFB, CA, USA",
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": [
+      {
+        "id": 761,
+        "name": "SpaceX Transporter Patch v2",
+        "priority": 10,
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/spacex2520tran_mission_patch_20230102202140.png",
+        "agency": {
+          "response_mode": "list",
+          "id": 121,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "name": "SpaceX",
+          "abbrev": "SpX",
+          "type": {
+            "id": 3,
+            "name": "Commercial"
+          }
+        },
+        "response_mode": "normal"
+      }
+    ]
+  },
+  {
+    "id": "c07cac30-849b-4e24-91e2-c064e6db456e",
+    "name": "Falcon 9 Block 5 | Arabsat 7A",
+    "net": "2027-10-31T00:00:00Z",
+    "net_precision": {
+      "id": 7,
+      "name": "Month",
+      "abbrev": "M"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 121,
+      "name": "SpaceX",
+      "abbrev": "SpX",
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Falcon 9",
+        "full_name": "Falcon 9 Block 5",
+        "reusable": true
+      }
+    },
+    "mission": {
+      "name": "Arabsat 7A",
+      "type": "Communications",
+      "orbit": {
+        "abbrev": "GTO",
+        "name": "Geostationary Transfer Orbit"
       }
     },
     "pad": {
