@@ -106,6 +106,27 @@
         "start_time": "2026-12-23T19:52:00Z",
         "end_time": null,
         "live": false
+      },
+      {
+        "priority": 11,
+        "source": "youtube.com",
+        "publisher": "The Space Devs",
+        "title": "SpaceX Starlink Group 15-21",
+        "description": "On Wednesday December 23, 2026 at 20:02 UTC, SpaceX plans to launch the Starlink Group 15-21 mission with a Falcon 9 Block 5 from Space Launch Complex 4E at Vandenberg SFB, CA, USA.\n\nDescription generated from the Launch Library 2 API.\n——————————————————————\nObject in the Launch Library 2 API: https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/\nRelated news in the Spaceflight News API: https://api.spaceflightnewsapi.net/v4/articles/?launch=3cdb9dee-b5cb-406c-bbd1-06a219930fb7\n——————————————————————\n\nRehosted on YouTube by The Space Devs.\nSupport our work on https://www.patreon.com/TheSpaceDevs\n——————————————————————\nWebsite: https://thespacedevs.com\nX: https://x.com/thespacedevs\nDiscord: https://discord.com/invite/p7ntkNA\n——————————————————————\n\nOriginal v...",
+        "feature_image": "https://i.ytimg.com/vi/Rz3I3dsrDwM/hqdefault.jpg?v=6b2bdaec",
+        "url": "https://www.youtube.com/watch?v=Rz3I3dsrDwM",
+        "type": {
+          "id": 4,
+          "name": "Unofficial Re-stream"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-23T19:52:00Z",
+        "end_time": null,
+        "live": false
       }
     ],
     "mission_patches": [
@@ -513,72 +534,113 @@
     "mission_patches": []
   },
   {
-    "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
-    "name": "Long March 12 | SatNet LEO Group TBD?",
-    "net": "2026-12-28T20:00:00Z",
+    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+    "name": "Vega-C | IRIDE 1",
+    "net": "2026-12-28T09:44:25Z",
     "net_precision": {
-      "id": 2,
-      "name": "Hour",
-      "abbrev": "HR"
+      "id": 0,
+      "name": "Second",
+      "abbrev": "SEC"
     },
     "status": {
-      "id": 8,
-      "name": "To Be Confirmed",
-      "abbrev": "TBC"
+      "id": 1,
+      "name": "Go for Launch",
+      "abbrev": "Go"
     },
     "launch_service_provider": {
-      "id": 88,
-      "name": "China Aerospace Science and Technology Corporation",
-      "abbrev": "CASC",
+      "id": 159,
+      "name": "Avio S.p.A",
+      "abbrev": "Avio",
       "country": [
         {
-          "id": 6,
-          "name": "China",
-          "alpha_2_code": "CN",
-          "alpha_3_code": "CHN",
-          "nationality_name": "Chinese",
-          "nationality_name_composed": "Sino"
+          "id": 3,
+          "name": "Italy",
+          "alpha_2_code": "IT",
+          "alpha_3_code": "ITA",
+          "nationality_name": "Italian",
+          "nationality_name_composed": "Italo"
         }
       ]
     },
     "rocket": {
       "configuration": {
-        "name": "Long March 12",
-        "full_name": "Long March 12",
+        "name": "Vega-C",
+        "full_name": "Vega-C",
         "reusable": false
       }
     },
     "mission": {
-      "name": "SatNet LEO Group TBD?",
-      "type": "Communications",
+      "name": "IRIDE 1",
+      "type": "Earth Science",
       "orbit": {
         "abbrev": "LEO",
         "name": "Low Earth Orbit"
       }
     },
     "pad": {
-      "name": "Commercial LC-2",
-      "latitude": 19.59755,
-      "longitude": 110.936481,
+      "name": "Ariane Launch Area 1 (ELV)",
+      "latitude": 5.236,
+      "longitude": -52.775,
       "location": {
-        "name": "Wenchang Space Launch Site, People's Republic of China",
+        "name": "Guiana Space Centre, French Guiana",
         "country": {
-          "id": 6,
-          "name": "China",
-          "alpha_2_code": "CN",
-          "alpha_3_code": "CHN",
-          "nationality_name": "Chinese",
-          "nationality_name_composed": "Sino"
+          "id": 50,
+          "name": "French Guiana",
+          "alpha_2_code": "GF",
+          "alpha_3_code": "GUF",
+          "nationality_name": "French Guianan",
+          "nationality_name_composed": "Franco-Guiano"
         }
       }
     },
     "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg"
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg"
     },
     "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
+    "vid_urls": [
+      {
+        "priority": 10,
+        "source": "youtube.com",
+        "publisher": "European Space Agency, ESA",
+        "title": "IRIDE satellite launch on Vega-C (Official broadcast)",
+        "description": "The next six satellites in Italy's IRIDE Earth observation constellation are set to launch aboard a Vega-C rocket from Europe’s Spaceport in French Guiana on 28 December 2026.\n\nWatch live as the satellites begin their journey into orbit, adding advanced synthetic aperture radar (SAR) imaging capabilities to the IRIDE constellation and strengthening its ability to monitor Earth's surface.\n\nThe live broadcast begins at 10:25 CET, ahead of the scheduled 10:44 CET liftoff.\n\nCopyright information about our videos is available here: https://www.esa.int/publications/about-us/publications/copyright",
+        "feature_image": "https://i.ytimg.com/vi/Y4-I-_FLO8w/maxresdefault.jpg?v=6b2274a6",
+        "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
+        "type": {
+          "id": 1,
+          "name": "Official Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-28T09:25:00Z",
+        "end_time": null,
+        "live": false
+      }
+    ],
+    "mission_patches": [
+      {
+        "id": 1363,
+        "name": "IRIDE VV31 Patch",
+        "priority": 10,
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/iride2520vv31_mission_patch_20261223154125.png",
+        "agency": {
+          "response_mode": "list",
+          "id": 159,
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/159/",
+          "name": "Avio S.p.A",
+          "abbrev": "Avio",
+          "type": {
+            "id": 3,
+            "name": "Commercial"
+          }
+        },
+        "response_mode": "normal"
+      }
+    ]
   },
   {
     "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -711,8 +773,8 @@
     ]
   },
   {
-    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-    "name": "Vega-C | IRIDE 1",
+    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+    "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
     "net": "2026-12-31T00:00:00Z",
     "net_precision": {
       "id": 7,
@@ -725,122 +787,54 @@
       "abbrev": "TBD"
     },
     "launch_service_provider": {
-      "id": 159,
-      "name": "Avio S.p.A",
-      "abbrev": "Avio",
+      "id": 193,
+      "name": "Russian Space Forces",
+      "abbrev": "VKS",
       "country": [
         {
-          "id": 3,
-          "name": "Italy",
-          "alpha_2_code": "IT",
-          "alpha_3_code": "ITA",
-          "nationality_name": "Italian",
-          "nationality_name_composed": "Italo"
+          "id": 5,
+          "name": "Russia",
+          "alpha_2_code": "RU",
+          "alpha_3_code": "RUS",
+          "nationality_name": "Russian",
+          "nationality_name_composed": "Russo"
         }
       ]
     },
     "rocket": {
       "configuration": {
-        "name": "Vega-C",
-        "full_name": "Vega-C",
+        "name": "Soyuz 2.1b/Fregat",
+        "full_name": "Soyuz 2.1b Fregat",
         "reusable": false
       }
     },
     "mission": {
-      "name": "IRIDE 1",
-      "type": "Earth Science",
+      "name": "Kosmos (EKS 7/Tundra 7?)",
+      "type": "Government/Top Secret",
       "orbit": {
-        "abbrev": "LEO",
-        "name": "Low Earth Orbit"
+        "abbrev": "Elliptical",
+        "name": "Elliptical Orbit"
       }
     },
     "pad": {
-      "name": "Ariane Launch Area 1 (ELV)",
-      "latitude": 5.236,
-      "longitude": -52.775,
+      "name": "Unknown Pad",
+      "latitude": 62.925556,
+      "longitude": 40.577778,
       "location": {
-        "name": "Guiana Space Centre, French Guiana",
+        "name": "Plesetsk Cosmodrome, Russian Federation",
         "country": {
-          "id": 50,
-          "name": "French Guiana",
-          "alpha_2_code": "GF",
-          "alpha_3_code": "GUF",
-          "nationality_name": "French Guianan",
-          "nationality_name_composed": "Franco-Guiano"
+          "id": 5,
+          "name": "Russia",
+          "alpha_2_code": "RU",
+          "alpha_3_code": "RUS",
+          "nationality_name": "Russian",
+          "nationality_name_composed": "Russo"
         }
       }
     },
     "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
-  },
-  {
-    "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
-    "name": "Long March 12A | Flight 2",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": {
-      "id": 14,
-      "name": "Year",
-      "abbrev": "Y"
-    },
-    "status": {
-      "id": 2,
-      "name": "To Be Determined",
-      "abbrev": "TBD"
-    },
-    "launch_service_provider": {
-      "id": 88,
-      "name": "China Aerospace Science and Technology Corporation",
-      "abbrev": "CASC",
-      "country": [
-        {
-          "id": 6,
-          "name": "China",
-          "alpha_2_code": "CN",
-          "alpha_3_code": "CHN",
-          "nationality_name": "Chinese",
-          "nationality_name_composed": "Sino"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Long March 12A",
-        "full_name": "Long March 12A",
-        "reusable": true
-      }
-    },
-    "mission": {
-      "name": "Flight 2",
-      "type": "Test Flight",
-      "orbit": {
-        "abbrev": "LEO",
-        "name": "Low Earth Orbit"
-      }
-    },
-    "pad": {
-      "name": "Long March 12 series Pad",
-      "latitude": 40.891596,
-      "longitude": 100.217289,
-      "location": {
-        "name": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "country": {
-          "id": 6,
-          "name": "China",
-          "alpha_2_code": "CN",
-          "alpha_3_code": "CHN",
-          "nationality_name": "Chinese",
-          "nationality_name_composed": "Sino"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_12a__image_20251224005749.jpg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_12a__image_thumbnail_20251224005750.jpeg"
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg"
     },
     "webcast_live": false,
     "vid_urls": [],
@@ -996,6 +990,74 @@
     "image": {
       "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-30_f6_liftof_image_20261120032629.jpg",
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-30_f6_liftof_image_thumbnail_20261120032630.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
+    "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+    "name": "Long March 12 | SatNet LEO Group TBD?",
+    "net": "2027-01-16T14:00:00Z",
+    "net_precision": {
+      "id": 2,
+      "name": "Hour",
+      "abbrev": "HR"
+    },
+    "status": {
+      "id": 8,
+      "name": "To Be Confirmed",
+      "abbrev": "TBC"
+    },
+    "launch_service_provider": {
+      "id": 88,
+      "name": "China Aerospace Science and Technology Corporation",
+      "abbrev": "CASC",
+      "country": [
+        {
+          "id": 6,
+          "name": "China",
+          "alpha_2_code": "CN",
+          "alpha_3_code": "CHN",
+          "nationality_name": "Chinese",
+          "nationality_name_composed": "Sino"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Long March 12",
+        "full_name": "Long March 12",
+        "reusable": false
+      }
+    },
+    "mission": {
+      "name": "SatNet LEO Group TBD?",
+      "type": "Communications",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      }
+    },
+    "pad": {
+      "name": "Commercial LC-2",
+      "latitude": 19.59755,
+      "longitude": 110.936481,
+      "location": {
+        "name": "Wenchang Space Launch Site, People's Republic of China",
+        "country": {
+          "id": 6,
+          "name": "China",
+          "alpha_2_code": "CN",
+          "alpha_3_code": "CHN",
+          "nationality_name": "Chinese",
+          "nationality_name_composed": "Sino"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg"
     },
     "webcast_live": false,
     "vid_urls": [],
@@ -5187,7 +5249,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1066,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1066/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1066/?format=json",
           "name": "HyImpulse",
           "abbrev": "HYI",
           "type": {
@@ -5342,7 +5404,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1098,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/?format=json",
           "name": "Innospace",
           "abbrev": "IS",
           "type": {
@@ -5429,7 +5491,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -7074,7 +7136,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
