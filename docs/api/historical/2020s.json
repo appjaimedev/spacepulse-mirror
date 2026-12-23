@@ -29,35 +29,6 @@
     }
   },
   {
-    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-    "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-    "net": "2026-12-22T21:00:00Z",
-    "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
-    },
-    "launch_service_provider": {
-      "id": 193,
-      "name": "Russian Space Forces",
-      "country_code": null
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Soyuz 2.1b/Fregat"
-      }
-    },
-    "pad": {
-      "name": "Unknown Pad",
-      "location": {
-        "name": "Plesetsk Cosmodrome, Russian Federation"
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg"
-    }
-  },
-  {
     "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
     "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
     "net": "2026-12-21T21:13:57Z",
