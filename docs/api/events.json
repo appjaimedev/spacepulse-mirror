@@ -1,31 +1,5 @@
 [
   {
-    "id": 1582,
-    "name": "Crew-13 Crew Dragon Relocation",
-    "type": {
-      "id": 25,
-      "name": "Spacecraft Relocation"
-    },
-    "date": "2026-12-21T11:20:00Z",
-    "description": "The Crew-13 Dragon spacecraft will be moved from the forward port of Harmony/PMA-2 to the zenith port of Harmony module/PMA-3, to clear the Harmony module’s forward port for upcoming spacecraft operations with Starliner-1.",
-    "video_url": null,
-    "launch": null,
-    "feature_image": null
-  },
-  {
-    "id": 1583,
-    "name": "NASA Moon Base Fireside Chat",
-    "type": {
-      "id": 20,
-      "name": "Press Event"
-    },
-    "date": "2026-12-21T15:30:00Z",
-    "description": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs, live from the agency’s Johnson Space Center in Houston.\r\n\r\nAs NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, how they are supported from Earth will be critical to mission operations. Tune in to learn more about what the future of mission control looks like with the NASA administrator, current and former flight operations team members, and Moon Base leadership.\r\n\r\nParticipants include:\r\n- NASA Administrator Jared Isaacman\r\n- Gene Kranz, Apollo flight director\r\n- Carlos García-Galán, program manager, Moon Base\r\n- Emily Nelson, chief flight director",
-    "video_url": null,
-    "launch": null,
-    "feature_image": null
-  },
-  {
     "id": 1584,
     "name": "Starship Ship 43 RTLS Catch Attempt",
     "type": {
@@ -47,6 +21,32 @@
     },
     "date": "2026-12-24T00:00:00Z",
     "description": "Solar Orbiter, a partnership between ESA and NASA, will perform a gravity assist maneuver with Venus on December 24, 2026. Throughout its mission it also makes repeated gravity assist flybys of Venus to get closer to the Sun, and to change its orbital inclination, boosting it out of the ecliptic plane, to get the best – and first – views of the Sun’s poles.",
+    "video_url": null,
+    "launch": null,
+    "feature_image": null
+  },
+  {
+    "id": 1585,
+    "name": "US EVA-102",
+    "type": {
+      "id": 3,
+      "name": "EVA"
+    },
+    "date": "2026-12-24T12:00:00Z",
+    "description": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will perform the 1st of up to 3 EVAs to replace a pump module in the ISS port side’s cooling loop that failed on 21 December 2026. They will exit the space station’s Quest airlock to begin work to replace the failed pump module. The spacewalkers will prepare the faulty pump for replacement by removing fluid connections and electrical cables, as well as install jumper cables. The crew then will prepare the spare for installation on the second spacewalk.",
+    "video_url": null,
+    "launch": null,
+    "feature_image": null
+  },
+  {
+    "id": 1586,
+    "name": "US EVA-103",
+    "type": {
+      "id": 3,
+      "name": "EVA"
+    },
+    "date": "2026-12-26T00:00:00Z",
+    "description": "Two astronauts will perform the 2nd of up to 3 EVAs to replace a pump module in the ISS port side’s cooling loop that failed on 21 December 2026. They will remove the failed pump module and temporarily stow the unit. The crew then will install the spare pump module by hooking up bolts and electrical connectors. If time permits, the crew also will store the failed pump in its permanent storage location on the space station.",
     "video_url": null,
     "launch": null,
     "feature_image": null
