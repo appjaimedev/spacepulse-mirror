@@ -1,73 +1,5 @@
 [
   {
-    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
-    "name": "Long March 2C | Unknown Payload",
-    "net": "2026-12-24T14:25:00Z",
-    "net_precision": {
-      "id": 2,
-      "name": "Hour",
-      "abbrev": "HR"
-    },
-    "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
-    },
-    "launch_service_provider": {
-      "id": 88,
-      "name": "China Aerospace Science and Technology Corporation",
-      "abbrev": "CASC",
-      "country": [
-        {
-          "id": 6,
-          "name": "China",
-          "alpha_2_code": "CN",
-          "alpha_3_code": "CHN",
-          "nationality_name": "Chinese",
-          "nationality_name_composed": "Sino"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Long March 2C",
-        "full_name": "Long March 2C",
-        "reusable": false
-      }
-    },
-    "mission": {
-      "name": "Unknown Payload",
-      "type": "Unknown",
-      "orbit": {
-        "abbrev": "N/A",
-        "name": "Unknown"
-      }
-    },
-    "pad": {
-      "name": "Launch Complex 3 (LC-3/LA-1)",
-      "latitude": 28.247059,
-      "longitude": 102.029008,
-      "location": {
-        "name": "Xichang Satellite Launch Center, People's Republic of China",
-        "country": {
-          "id": 6,
-          "name": "China",
-          "alpha_2_code": "CN",
-          "alpha_3_code": "CHN",
-          "nationality_name": "Chinese",
-          "nationality_name_composed": "Sino"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193713.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
-  },
-  {
     "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
     "name": "Long March 4B | Unknown Payload",
     "net": "2026-12-26T11:40:00Z",
@@ -278,7 +210,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -425,6 +357,27 @@
     "webcast_live": false,
     "vid_urls": [
       {
+        "priority": 1,
+        "source": "youtube.com",
+        "publisher": "The Space Devs",
+        "title": "SpaceX USSF-494",
+        "description": "On Monday December 28, 2026 at 01:48 UTC, SpaceX will launch the USSF-494 mission with a Falcon 9 Block 5 from Space Launch Complex 4E at Vandenberg SFB, CA, USA.\n\nDescription generated from the Launch Library 2 API.\n——————————————————————\nObject in the Launch Library 2 API: https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/\nRelated news in the Spaceflight News API: https://api.spaceflightnewsapi.net/v4/articles/?launch=0825dab9-0f0f-4855-818e-3e88038d5799\n——————————————————————\n\nRehosted on YouTube by The Space Devs.\nSupport our work on https://www.patreon.com/TheSpaceDevs\n——————————————————————\nWebsite: https://thespacedevs.com\nX: https://x.com/thespacedevs\nDiscord: https://discord.com/invite/p7ntkNA\n——————————————————————\n\nOriginal video: https://x.com...",
+        "feature_image": "https://i.ytimg.com/vi/uIQvVStUl_k/hqdefault.jpg?v=6b2d296e",
+        "url": "https://www.youtube.com/watch?v=uIQvVStUl_k",
+        "type": {
+          "id": 1,
+          "name": "Official Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-28T01:36:00Z",
+        "end_time": null,
+        "live": false
+      },
+      {
         "priority": 8,
         "source": "youtube.com",
         "publisher": "SPACE AFFAIRS",
@@ -448,7 +401,7 @@
       {
         "priority": 10,
         "source": "x.com",
-        "publisher": "X",
+        "publisher": "SpaceX",
         "title": "USSF-494 Mission",
         "description": "Livestream on X",
         "feature_image": "https://pbs.twimg.com/media/HZ2ifGOXAAAk6n6.jpg",
@@ -696,7 +649,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -851,7 +804,7 @@
         "agency": {
           "response_mode": "list",
           "id": 181,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/",
           "name": "National Reconnaissance Office",
           "abbrev": "NRO",
           "type": {
@@ -1992,7 +1945,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -2351,7 +2304,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -7215,6 +7168,74 @@
     "image": {
       "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
+    "id": "2b33643b-681b-4616-96a2-f1e986e03615",
+    "name": "Falcon 9 Block 5 | SICRAL 3B",
+    "net": "2027-11-30T00:00:00Z",
+    "net_precision": {
+      "id": 7,
+      "name": "Month",
+      "abbrev": "M"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 121,
+      "name": "SpaceX",
+      "abbrev": "SpX",
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Falcon 9",
+        "full_name": "Falcon 9 Block 5",
+        "reusable": true
+      }
+    },
+    "mission": {
+      "name": "SICRAL 3B",
+      "type": "Communications",
+      "orbit": {
+        "abbrev": "GTO",
+        "name": "Geostationary Transfer Orbit"
+      }
+    },
+    "pad": {
+      "name": "Unknown Pad",
+      "latitude": 28.458,
+      "longitude": -80.528,
+      "location": {
+        "name": "Cape Canaveral SFS, FL, USA",
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
     },
     "webcast_live": false,
     "vid_urls": [],
