@@ -1,5 +1,34 @@
 [
   {
+    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+    "name": "Long March 2C | Yaogan 51-01 to 03",
+    "net": "2026-12-24T14:27:00Z",
+    "status": {
+      "id": 3,
+      "name": "Launch Successful",
+      "abbrev": "Success"
+    },
+    "launch_service_provider": {
+      "id": 88,
+      "name": "China Aerospace Science and Technology Corporation",
+      "country_code": null
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Long March 2C"
+      }
+    },
+    "pad": {
+      "name": "Launch Complex 3 (LC-3/LA-1)",
+      "location": {
+        "name": "Xichang Satellite Launch Center, People's Republic of China"
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg"
+    }
+  },
+  {
     "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
     "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
     "net": "2026-12-23T05:16:00Z",
