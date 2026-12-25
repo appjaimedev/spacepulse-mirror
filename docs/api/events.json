@@ -1,18 +1,5 @@
 [
   {
-    "id": 384,
-    "name": "Solar Orbiter Venus Flyby",
-    "type": {
-      "id": 23,
-      "name": "Flyby"
-    },
-    "date": "2026-12-24T00:00:00Z",
-    "description": "Solar Orbiter, a partnership between ESA and NASA, will perform a gravity assist maneuver with Venus on December 24, 2026. Throughout its mission it also makes repeated gravity assist flybys of Venus to get closer to the Sun, and to change its orbital inclination, boosting it out of the ecliptic plane, to get the best – and first – views of the Sun’s poles.",
-    "video_url": null,
-    "launch": null,
-    "feature_image": null
-  },
-  {
     "id": 1585,
     "name": "US EVA-102",
     "type": {
@@ -32,8 +19,8 @@
       "id": 3,
       "name": "EVA"
     },
-    "date": "2026-12-26T00:00:00Z",
-    "description": "Two astronauts will perform the 2nd of up to 3 EVAs to replace a pump module in the ISS port side’s cooling loop that failed on 21 December 2026. They will remove the failed pump module and temporarily stow the unit. The crew then will install the spare pump module by hooking up bolts and electrical connectors. If time permits, the crew also will store the failed pump in its permanent storage location on the space station.",
+    "date": "2026-12-27T12:30:00Z",
+    "description": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will perform the 2nd of up to 3 EVAs to replace a pump module in the ISS port side’s cooling loop that failed on 21 December 2026. They will remove the failed pump module and temporarily stow the unit. The crew then will install the spare pump module by hooking up bolts and electrical connectors. If time permits, the crew also will store the failed pump in its permanent storage location on the space station.",
     "video_url": null,
     "launch": null,
     "feature_image": null
@@ -46,7 +33,7 @@
       "name": "Docking"
     },
     "date": "2027-01-31T00:00:00Z",
-    "description": "The Starliner-1 spacecraft will dock autonomously to the International Space Station, carrying four astronauts to the International Space Station.",
+    "description": "The Starliner-1 spacecraft will dock autonomously to the International Space Station.",
     "video_url": null,
     "launch": null,
     "feature_image": null
