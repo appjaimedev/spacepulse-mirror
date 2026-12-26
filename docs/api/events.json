@@ -1,18 +1,5 @@
 [
   {
-    "id": 1585,
-    "name": "US EVA-102",
-    "type": {
-      "id": 3,
-      "name": "EVA"
-    },
-    "date": "2026-12-24T12:00:00Z",
-    "description": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will perform the 1st of up to 3 EVAs to replace a pump module in the ISS port side’s cooling loop that failed on 21 December 2026. They will exit the space station’s Quest airlock to begin work to replace the failed pump module. The spacewalkers will prepare the faulty pump for replacement by removing fluid connections and electrical cables, as well as install jumper cables. The crew then will prepare the spare for installation on the second spacewalk.",
-    "video_url": null,
-    "launch": null,
-    "feature_image": null
-  },
-  {
     "id": 1586,
     "name": "US EVA-103",
     "type": {
@@ -21,6 +8,45 @@
     },
     "date": "2026-12-27T12:30:00Z",
     "description": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will perform the 2nd of up to 3 EVAs to replace a pump module in the ISS port side’s cooling loop that failed on 21 December 2026. They will remove the failed pump module and temporarily stow the unit. The crew then will install the spare pump module by hooking up bolts and electrical connectors. If time permits, the crew also will store the failed pump in its permanent storage location on the space station.",
+    "video_url": null,
+    "launch": null,
+    "feature_image": null
+  },
+  {
+    "id": 1587,
+    "name": "Artemis III SLS Wet Dress Rehearsal Rollout",
+    "type": {
+      "id": 27,
+      "name": "Rollout"
+    },
+    "date": "2026-12-28T11:00:00Z",
+    "description": "NASA will roll out their third fully stacked Space Launch System (SLS) rocket (without the payload section) to LC-39B of the Kennedy Space Center for a Wet Dress Rehearsal to be conducted in early January 2027. The rollout is expected to take up to 12 hours.",
+    "video_url": null,
+    "launch": null,
+    "feature_image": null
+  },
+  {
+    "id": 1588,
+    "name": "Artemis III Wet Dress Rehearsal",
+    "type": {
+      "id": 22,
+      "name": "Wet Dress Rehearsal"
+    },
+    "date": "2027-01-06T12:00:00Z",
+    "description": "The Space Launch System (SLS) rocket for the Artemis III mission, without the payload section, will perform a Wet Dress Rehearsal to test newly redesigned, manufactured, and installed quick disconnect hardware that previously experienced hydrogen leaks during Artemis I and II missions. During the WDR, cryogenic propellants will be loaded into the roughly 733,000-gallon core stage tanks.\r\n\r\nThe tanking test will include practicing terminal count, the final 10 minutes of the countdown. The countdown will stop just after T-30 seconds, when the ground launch sequencer hands control over to the automated launch sequencer. Teams will then reset the clock to T-10 minutes and conduct a quick disconnect pressurization test of the ground support cryogenic lines, helping prevent any contaminants from entering the system.",
+    "video_url": null,
+    "launch": null,
+    "feature_image": null
+  },
+  {
+    "id": 1589,
+    "name": "Artemis III Wet Dress Rehearsal Press Conference",
+    "type": {
+      "id": 20,
+      "name": "Press Event"
+    },
+    "date": "2027-01-07T18:00:00Z",
+    "description": "Following a fueling test of NASA’s SLS (Space Launch System) rocket at the launch pad for the Artemis III Moon mission, leaders will discuss initial results during a news conference.\r\n\r\nParticipants in the news conference include:\r\n\r\n- Jeremy Parsons, Artemis program manager\r\n- Nate Rychlik, Artemis III mission manager\r\n- John Blevins, SLS chief engineer\r\n- Charlie Blackwell-Thompson, Artemis launch director",
     "video_url": null,
     "launch": null,
     "feature_image": null
