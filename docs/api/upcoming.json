@@ -1,76 +1,8 @@
 [
   {
-    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-    "name": "Long March 4B | Unknown Payload",
-    "net": "2026-12-26T11:40:00Z",
-    "net_precision": {
-      "id": 2,
-      "name": "Hour",
-      "abbrev": "HR"
-    },
-    "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
-    },
-    "launch_service_provider": {
-      "id": 88,
-      "name": "China Aerospace Science and Technology Corporation",
-      "abbrev": "CASC",
-      "country": [
-        {
-          "id": 6,
-          "name": "China",
-          "alpha_2_code": "CN",
-          "alpha_3_code": "CHN",
-          "nationality_name": "Chinese",
-          "nationality_name_composed": "Sino"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Long March 4B",
-        "full_name": "Long March 4B",
-        "reusable": false
-      }
-    },
-    "mission": {
-      "name": "Unknown Payload",
-      "type": "Unknown",
-      "orbit": {
-        "abbrev": "N/A",
-        "name": "Unknown"
-      }
-    },
-    "pad": {
-      "name": "Launch Area 94 (SLS-2 / 603)",
-      "latitude": 40.960482,
-      "longitude": 100.298059,
-      "location": {
-        "name": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "country": {
-          "id": 6,
-          "name": "China",
-          "alpha_2_code": "CN",
-          "alpha_3_code": "CHN",
-          "nationality_name": "Chinese",
-          "nationality_name_composed": "Sino"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
-  },
-  {
     "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
     "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-    "net": "2026-12-26T20:00:00Z",
+    "net": "2026-12-26T20:07:45Z",
     "net_precision": {
       "id": 0,
       "name": "Second",
@@ -138,8 +70,8 @@
         "source": "youtube.com",
         "publisher": "The Space Devs",
         "title": "SpaceX Starlink Group 15-21",
-        "description": "On Saturday December 26, 2026 at 20:00 UTC, SpaceX will launch the Starlink Group 15-21 mission with a Falcon 9 Block 5 from Space Launch Complex 4E at Vandenberg SFB, CA, USA.\n\nDescription generated from the Launch Library 2 API.\n——————————————————————\nObject in the Launch Library 2 API: https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/\nRelated news in the Spaceflight News API: https://api.spaceflightnewsapi.net/v4/articles/?launch=3cdb9dee-b5cb-406c-bbd1-06a219930fb7\n——————————————————————\n\nRehosted on YouTube by The Space Devs.\nSupport our work on https://www.patreon.com/TheSpaceDevs\n——————————————————————\nWebsite: https://thespacedevs.com\nX: https://x.com/thespacedevs\nDiscord: https://discord.com/invite/p7ntkNA\n——————————————————————\n\nOriginal video:...",
-        "feature_image": "https://i.ytimg.com/vi/usLQWdGPMII/hqdefault.jpg?v=6b2ed826",
+        "description": "On Saturday December 26, 2026 at 20:07 UTC, SpaceX will launch the Starlink Group 15-21 mission with a Falcon 9 Block 5 from Space Launch Complex 4E at Vandenberg SFB, CA, USA.\n\nDescription generated from the Launch Library 2 API.\n——————————————————————\nObject in the Launch Library 2 API: https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/\nRelated news in the Spaceflight News API: https://api.spaceflightnewsapi.net/v4/articles/?launch=3cdb9dee-b5cb-406c-bbd1-06a219930fb7\n——————————————————————\n\nRehosted on YouTube by The Space Devs.\nSupport our work on https://www.patreon.com/TheSpaceDevs\n——————————————————————\nWebsite: https://thespacedevs.com\nX: https://x.com/thespacedevs\nDiscord: https://discord.com/invite/p7ntkNA\n——————————————————————\n\nOriginal video:...",
+        "feature_image": "https://i.ytimg.com/vi/usLQWdGPMII/hqdefault.jpg?v=6b2fcad9",
         "url": "https://www.youtube.com/watch?v=usLQWdGPMII",
         "type": {
           "id": 1,
@@ -572,74 +504,6 @@
         "live": false
       }
     ],
-    "mission_patches": []
-  },
-  {
-    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-    "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": {
-      "id": 7,
-      "name": "Month",
-      "abbrev": "M"
-    },
-    "status": {
-      "id": 2,
-      "name": "To Be Determined",
-      "abbrev": "TBD"
-    },
-    "launch_service_provider": {
-      "id": 193,
-      "name": "Russian Space Forces",
-      "abbrev": "VKS",
-      "country": [
-        {
-          "id": 5,
-          "name": "Russia",
-          "alpha_2_code": "RU",
-          "alpha_3_code": "RUS",
-          "nationality_name": "Russian",
-          "nationality_name_composed": "Russo"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Soyuz 2.1b/Fregat",
-        "full_name": "Soyuz 2.1b Fregat",
-        "reusable": false
-      }
-    },
-    "mission": {
-      "name": "Kosmos (EKS 7/Tundra 7?)",
-      "type": "Government/Top Secret",
-      "orbit": {
-        "abbrev": "Elliptical",
-        "name": "Elliptical Orbit"
-      }
-    },
-    "pad": {
-      "name": "Unknown Pad",
-      "latitude": 62.925556,
-      "longitude": 40.577778,
-      "location": {
-        "name": "Plesetsk Cosmodrome, Russian Federation",
-        "country": {
-          "id": 5,
-          "name": "Russia",
-          "alpha_2_code": "RU",
-          "alpha_3_code": "RUS",
-          "nationality_name": "Russian",
-          "nationality_name_composed": "Russo"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
     "mission_patches": []
   },
   {
@@ -1731,74 +1595,6 @@
     "mission_patches": []
   },
   {
-    "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-    "name": "Falcon Heavy | Griffin Mission One",
-    "net": "2027-01-31T00:00:00Z",
-    "net_precision": {
-      "id": 7,
-      "name": "Month",
-      "abbrev": "M"
-    },
-    "status": {
-      "id": 2,
-      "name": "To Be Determined",
-      "abbrev": "TBD"
-    },
-    "launch_service_provider": {
-      "id": 121,
-      "name": "SpaceX",
-      "abbrev": "SpX",
-      "country": [
-        {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Falcon Heavy",
-        "full_name": "Falcon Heavy",
-        "reusable": true
-      }
-    },
-    "mission": {
-      "name": "Griffin Mission One",
-      "type": "Lunar Exploration",
-      "orbit": {
-        "abbrev": "LO",
-        "name": "Lunar Orbit"
-      }
-    },
-    "pad": {
-      "name": "Launch Complex 39A",
-      "latitude": 28.60822681,
-      "longitude": -80.60428186,
-      "location": {
-        "name": "Kennedy Space Center, FL, USA",
-        "country": {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193632.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
-  },
-  {
     "id": "de3d5d91-f115-4a86-b923-203a91a08735",
     "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
     "net": "2027-01-31T00:00:00Z",
@@ -2579,6 +2375,74 @@
     "image": {
       "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_20240313170026.jpeg",
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_thumbnail_20240313170027.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
+    "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+    "name": "Falcon Heavy | Griffin Mission One",
+    "net": "2027-02-28T00:00:00Z",
+    "net_precision": {
+      "id": 7,
+      "name": "Month",
+      "abbrev": "M"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 121,
+      "name": "SpaceX",
+      "abbrev": "SpX",
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Falcon Heavy",
+        "full_name": "Falcon Heavy",
+        "reusable": true
+      }
+    },
+    "mission": {
+      "name": "Griffin Mission One",
+      "type": "Lunar Exploration",
+      "orbit": {
+        "abbrev": "LO",
+        "name": "Lunar Orbit"
+      }
+    },
+    "pad": {
+      "name": "Launch Complex 39A",
+      "latitude": 28.60822681,
+      "longitude": -80.60428186,
+      "location": {
+        "name": "Kennedy Space Center, FL, USA",
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193632.jpeg"
     },
     "webcast_live": false,
     "vid_urls": [],
@@ -7279,6 +7143,142 @@
       "orbit": {
         "abbrev": "GTO",
         "name": "Geostationary Transfer Orbit"
+      }
+    },
+    "pad": {
+      "name": "Unknown Pad",
+      "latitude": 28.458,
+      "longitude": -80.528,
+      "location": {
+        "name": "Cape Canaveral SFS, FL, USA",
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
+    "id": "5756f935-71f4-44de-a5e9-ecf1fb04ca3c",
+    "name": "Vega-C | PLATiNO 2",
+    "net": "2027-11-30T00:00:00Z",
+    "net_precision": {
+      "id": 7,
+      "name": "Month",
+      "abbrev": "M"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 159,
+      "name": "Avio S.p.A",
+      "abbrev": "Avio",
+      "country": [
+        {
+          "id": 3,
+          "name": "Italy",
+          "alpha_2_code": "IT",
+          "alpha_3_code": "ITA",
+          "nationality_name": "Italian",
+          "nationality_name_composed": "Italo"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Vega-C",
+        "full_name": "Vega-C",
+        "reusable": false
+      }
+    },
+    "mission": {
+      "name": "PLATiNO-2",
+      "type": "Earth Science",
+      "orbit": {
+        "abbrev": "SSO",
+        "name": "Sun-Synchronous Orbit"
+      }
+    },
+    "pad": {
+      "name": "Ariane Launch Area 1 (ELV)",
+      "latitude": 5.236,
+      "longitude": -52.775,
+      "location": {
+        "name": "Guiana Space Centre, French Guiana",
+        "country": {
+          "id": 50,
+          "name": "French Guiana",
+          "alpha_2_code": "GF",
+          "alpha_3_code": "GUF",
+          "nationality_name": "French Guianan",
+          "nationality_name_composed": "Franco-Guiano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
+    "id": "01642f58-d8a9-4322-87b9-f051591ee165",
+    "name": "Falcon 9 Block 5 | Nova-C IM-4 & 2 Lunar Data Relay Satellites",
+    "net": "2027-12-31T00:00:00Z",
+    "net_precision": {
+      "id": 13,
+      "name": "Year Half 2",
+      "abbrev": "H2"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 121,
+      "name": "SpaceX",
+      "abbrev": "SpX",
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Falcon 9",
+        "full_name": "Falcon 9 Block 5",
+        "reusable": true
+      }
+    },
+    "mission": {
+      "name": "Nova-C IM-4 & 2 Lunar Data Relay Satellites",
+      "type": "Lunar Exploration",
+      "orbit": {
+        "abbrev": "LO",
+        "name": "Lunar Orbit"
       }
     },
     "pad": {
