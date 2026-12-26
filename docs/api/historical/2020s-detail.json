@@ -41209,6 +41209,21 @@
     "mission_patches": [],
     "vid_urls": []
   },
+  "f7478a55-a68d-4cf3-90e6-b5aa889eb141": {
+    "mission": {
+      "type": "Government/Top Secret",
+      "orbit": {
+        "abbrev": "Sub",
+        "name": "Suborbital"
+      },
+      "description": "In-flight environmental test flight supporting the development of the United States Space Force's new Mk21A ICBM Return Vehicle (RV) for the in-development LGM-35 Sentinel ICBM."
+    },
+    "rocket_full_name": "Minotaur I Lite",
+    "pad_lat": 34.804223,
+    "pad_lon": -120.58887,
+    "mission_patches": [],
+    "vid_urls": []
+  },
   "__years__": [
     2020,
     2021,

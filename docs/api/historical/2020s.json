@@ -1943,6 +1943,35 @@
     }
   },
   {
+    "id": "f7478a55-a68d-4cf3-90e6-b5aa889eb141",
+    "name": "Minotaur I Lite | Mk 21-2B RV",
+    "net": "2026-10-09T07:43:00Z",
+    "status": {
+      "id": 3,
+      "name": "Launch Successful",
+      "abbrev": "Success"
+    },
+    "launch_service_provider": {
+      "id": 257,
+      "name": "Northrop Grumman Space Systems",
+      "country_code": null
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Minotaur I"
+      }
+    },
+    "pad": {
+      "name": "TP-01",
+      "location": {
+        "name": "Vandenberg SFB, CA, USA"
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/minotaur2520i_image_20190224012247.jpeg"
+    }
+  },
+  {
     "id": "e0741415-6c63-4236-9736-24a6c04485bc",
     "name": "Nuri | NeonSat-2 to 6",
     "net": "2026-10-07T03:25:00Z",
@@ -6666,7 +6695,7 @@
       }
     },
     "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/minotaur_iv_lau_image_20240307170209.jpeg"
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/minotaur_iv_nro_image_20261226043443.jpeg"
     }
   },
   {
