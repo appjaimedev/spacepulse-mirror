@@ -8783,10 +8783,10 @@
     "mission_patches": [],
     "vid_urls": [
       {
-        "url": "https://www.youtube.com/watch?v=O1OaCfLTPnw"
+        "url": "https://plus.nasa.gov/scheduled-video/progress-94-cargo-ship-launch/"
       },
       {
-        "url": "https://plus.nasa.gov/scheduled-video/progress-94-cargo-ship-launch/"
+        "url": "https://www.youtube.com/watch?v=O1OaCfLTPnw"
       },
       {
         "url": "https://www.youtube.com/watch?v=IlCZbwnYW5o"
@@ -40923,7 +40923,7 @@
         "abbrev": "SSO",
         "name": "Sun-Synchronous Orbit"
       },
-      "description": "Classified satellite(s) for the Russian military."
+      "description": "Note: Payload identities and Kosmos designation uncertain. 4 classified satellites for the Russian military, presumably for optical reconnaissance purposes."
     },
     "rocket_full_name": "Angara 1.2",
     "pad_lat": 62.927319,
@@ -41246,13 +41246,43 @@
         "abbrev": "Elliptical",
         "name": "Elliptical Orbit"
       },
-      "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites."
+      "description": "Note: Payload identity and launch time are tentative, based on actual orbit parameters. Kosmos designation uncertain. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites."
     },
     "rocket_full_name": "Soyuz 2.1b Fregat",
     "pad_lat": 62.92883,
     "pad_lon": 40.457098,
     "mission_patches": [],
     "vid_urls": []
+  },
+  "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
+    "mission": {
+      "type": "Communications",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      },
+      "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system."
+    },
+    "rocket_full_name": "Falcon 9 Block 5",
+    "pad_lat": 34.632,
+    "pad_lon": -120.611,
+    "mission_patches": [
+      {
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/space2520x252_mission_patch_20221011205756.png",
+        "priority": 10
+      }
+    ],
+    "vid_urls": [
+      {
+        "url": "https://www.youtube.com/watch?v=usLQWdGPMII"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=YQo5e6UHRyY"
+      },
+      {
+        "url": "https://x.com/i/broadcasts/2LPEklXbaRzaPX"
+      }
+    ]
   },
   "__years__": [
     2020,
