@@ -41224,6 +41224,36 @@
     "mission_patches": [],
     "vid_urls": []
   },
+  "517a5db1-26e7-499c-9b1b-67a81d88e7bd": {
+    "mission": {
+      "type": "Government/Top Secret",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      },
+      "description": "6 Chinese military “remote sensing” satellite of unknown purposes."
+    },
+    "rocket_full_name": "Long March 4B",
+    "pad_lat": 40.960482,
+    "pad_lon": 100.298059,
+    "mission_patches": [],
+    "vid_urls": []
+  },
+  "82949491-5117-4e7c-8d48-10304d2868ca": {
+    "mission": {
+      "type": "Government/Top Secret",
+      "orbit": {
+        "abbrev": "Elliptical",
+        "name": "Elliptical Orbit"
+      },
+      "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites."
+    },
+    "rocket_full_name": "Soyuz 2.1b Fregat",
+    "pad_lat": 62.92883,
+    "pad_lon": 40.457098,
+    "mission_patches": [],
+    "vid_urls": []
+  },
   "__years__": [
     2020,
     2021,
