@@ -185,7 +185,7 @@
         "agency": {
           "response_mode": "list",
           "id": 159,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/159/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/159/?format=json",
           "name": "Avio S.p.A",
           "abbrev": "Avio",
           "type": {
@@ -426,7 +426,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -717,7 +717,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1083,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1083/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1083/?format=json",
           "name": "Space One",
           "abbrev": "Space One",
           "type": {
@@ -936,7 +936,7 @@
         "agency": {
           "response_mode": "list",
           "id": 115,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/115/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/115/?format=json",
           "name": "Arianespace",
           "abbrev": "ASA",
           "type": {
@@ -6814,7 +6814,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1041,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1041/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1041/?format=json",
           "name": "United States Space Force",
           "abbrev": "USSF",
           "type": {
