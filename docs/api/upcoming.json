@@ -4371,7 +4371,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1066,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1066/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1066/?format=json",
           "name": "HyImpulse",
           "abbrev": "HYI",
           "type": {
@@ -4526,7 +4526,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1098,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/?format=json",
           "name": "Innospace",
           "abbrev": "IS",
           "type": {
