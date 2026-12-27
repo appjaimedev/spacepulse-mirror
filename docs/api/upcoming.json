@@ -1,73 +1,5 @@
 [
   {
-    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-    "name": "Electron | BlackSky Gen-3 7",
-    "net": "2026-12-27T12:15:00Z",
-    "net_precision": {
-      "id": 2,
-      "name": "Hour",
-      "abbrev": "HR"
-    },
-    "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
-    },
-    "launch_service_provider": {
-      "id": 147,
-      "name": "Rocket Lab",
-      "abbrev": "RL",
-      "country": [
-        {
-          "id": 2,
-          "name": "United States of America",
-          "alpha_2_code": "US",
-          "alpha_3_code": "USA",
-          "nationality_name": "American",
-          "nationality_name_composed": "Americano"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Electron",
-        "full_name": "Electron",
-        "reusable": false
-      }
-    },
-    "mission": {
-      "name": "BlackSky Gen-3 7",
-      "type": "Earth Science",
-      "orbit": {
-        "abbrev": "LEO",
-        "name": "Low Earth Orbit"
-      }
-    },
-    "pad": {
-      "name": "Unknown Pad",
-      "latitude": -39.260881,
-      "longitude": 177.865826,
-      "location": {
-        "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "country": {
-          "id": 51,
-          "name": "New Zealand",
-          "alpha_2_code": "NZ",
-          "alpha_3_code": "NZL",
-          "nationality_name": "Kiwi",
-          "nationality_name_composed": "Kiwi"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg"
-    },
-    "webcast_live": false,
-    "vid_urls": [],
-    "mission_patches": []
-  },
-  {
     "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
     "name": "Vega-C | IRIDE 1",
     "net": "2026-12-28T09:44:25Z",
@@ -185,7 +117,7 @@
         "agency": {
           "response_mode": "list",
           "id": 159,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/159/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/159/",
           "name": "Avio S.p.A",
           "abbrev": "Avio",
           "type": {
@@ -426,7 +358,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -717,7 +649,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1083,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1083/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1083/",
           "name": "Space One",
           "abbrev": "Space One",
           "type": {
@@ -936,7 +868,7 @@
         "agency": {
           "response_mode": "list",
           "id": 115,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/115/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/115/",
           "name": "Arianespace",
           "abbrev": "ASA",
           "type": {
@@ -1741,7 +1673,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -4371,7 +4303,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1066,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1066/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1066/",
           "name": "HyImpulse",
           "abbrev": "HYI",
           "type": {
@@ -4526,7 +4458,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1098,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/",
           "name": "Innospace",
           "abbrev": "IS",
           "type": {
@@ -6814,7 +6746,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1041,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1041/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1041/",
           "name": "United States Space Force",
           "abbrev": "USSF",
           "type": {
@@ -7208,6 +7140,74 @@
       "orbit": {
         "abbrev": "PO",
         "name": "Polar Orbit"
+      }
+    },
+    "pad": {
+      "name": "Unknown Pad",
+      "latitude": 28.458,
+      "longitude": -80.528,
+      "location": {
+        "name": "Cape Canaveral SFS, FL, USA",
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
+    "id": "1ce39fa1-5f79-4d7b-9aa9-9a5aad74a46a",
+    "name": "Falcon 9 Block 5 | Telesat Lightspeed 7",
+    "net": "2027-12-31T00:00:00Z",
+    "net_precision": {
+      "id": 14,
+      "name": "Year",
+      "abbrev": "Y"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 121,
+      "name": "SpaceX",
+      "abbrev": "SpX",
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Falcon 9",
+        "full_name": "Falcon 9 Block 5",
+        "reusable": true
+      }
+    },
+    "mission": {
+      "name": "Telesat Lightspeed 7",
+      "type": "Communications",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
       }
     },
     "pad": {
