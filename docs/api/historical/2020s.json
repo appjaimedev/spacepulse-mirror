@@ -1,12 +1,12 @@
 [
   {
     "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-    "name": "Electron | BlackSky Gen-3 7",
-    "net": "2026-12-27T12:45:00Z",
+    "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
+    "net": "2026-12-27T13:56:00Z",
     "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
+      "id": 3,
+      "name": "Launch Successful",
+      "abbrev": "Success"
     },
     "launch_service_provider": {
       "id": 147,
@@ -19,7 +19,7 @@
       }
     },
     "pad": {
-      "name": "Unknown Pad",
+      "name": "Rocket Lab Launch Complex 1A",
       "location": {
         "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
       }
