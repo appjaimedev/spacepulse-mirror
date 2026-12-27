@@ -8783,10 +8783,10 @@
     "mission_patches": [],
     "vid_urls": [
       {
-        "url": "https://plus.nasa.gov/scheduled-video/progress-94-cargo-ship-launch/"
+        "url": "https://www.youtube.com/watch?v=O1OaCfLTPnw"
       },
       {
-        "url": "https://www.youtube.com/watch?v=O1OaCfLTPnw"
+        "url": "https://plus.nasa.gov/scheduled-video/progress-94-cargo-ship-launch/"
       },
       {
         "url": "https://www.youtube.com/watch?v=IlCZbwnYW5o"
@@ -41281,6 +41281,25 @@
       },
       {
         "url": "https://x.com/i/broadcasts/2LPEklXbaRzaPX"
+      }
+    ]
+  },
+  "fa12ae06-9a43-447b-836b-977e5a3fdc97": {
+    "mission": {
+      "type": "Communications",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      },
+      "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation."
+    },
+    "rocket_full_name": "Smart Dragon 3",
+    "pad_lat": 36.631333,
+    "pad_lon": 121.198361,
+    "mission_patches": [],
+    "vid_urls": [
+      {
+        "url": "https://weibo.com/l/wblive/p/show/1022:2321325380658007769309"
       }
     ]
   },
