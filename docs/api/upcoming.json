@@ -63,7 +63,7 @@
       "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg"
     },
-    "webcast_live": false,
+    "webcast_live": true,
     "vid_urls": [
       {
         "priority": 10,
@@ -82,9 +82,9 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-28T09:17:00Z",
+        "start_time": "2026-12-28T09:22:26Z",
         "end_time": null,
-        "live": false
+        "live": true
       },
       {
         "priority": 11,
@@ -103,9 +103,9 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-28T09:25:00Z",
+        "start_time": "2026-12-28T09:23:33Z",
         "end_time": null,
-        "live": false
+        "live": true
       }
     ],
     "mission_patches": [
@@ -117,7 +117,7 @@
         "agency": {
           "response_mode": "list",
           "id": 159,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/159/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/159/",
           "name": "Avio S.p.A",
           "abbrev": "Avio",
           "type": {
@@ -358,7 +358,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -1023,7 +1023,7 @@
         "agency": {
           "response_mode": "list",
           "id": 181,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/",
           "name": "National Reconnaissance Office",
           "abbrev": "NRO",
           "type": {
@@ -1314,7 +1314,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -1673,7 +1673,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -4303,7 +4303,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1066,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1066/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1066/?format=json",
           "name": "HyImpulse",
           "abbrev": "HYI",
           "type": {
@@ -4458,7 +4458,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1098,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/?format=json",
           "name": "Innospace",
           "abbrev": "IS",
           "type": {
@@ -4545,7 +4545,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -6054,7 +6054,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -6746,7 +6746,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1041,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1041/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1041/?format=json",
           "name": "United States Space Force",
           "abbrev": "USSF",
           "type": {
