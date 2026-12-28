@@ -4,9 +4,9 @@
     "name": "Vega-C | IRIDE 1",
     "net": "2026-12-28T09:44:25Z",
     "status": {
-      "id": 9,
-      "name": "Payload Deployed",
-      "abbrev": "Deployed"
+      "id": 3,
+      "name": "Launch Successful",
+      "abbrev": "Success"
     },
     "launch_service_provider": {
       "id": 159,
@@ -147,7 +147,7 @@
   {
     "id": "82949491-5117-4e7c-8d48-10304d2868ca",
     "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
-    "net": "2026-12-26T03:30:00Z",
+    "net": "2026-12-26T03:06:00Z",
     "status": {
       "id": 3,
       "name": "Launch Successful",
