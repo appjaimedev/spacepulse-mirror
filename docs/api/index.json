@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T09:40:32.309Z",
+  "generatedAt": "2026-12-28T12:29:34.682Z",
   "decades": {
-    "2020s": 1642,
+    "2020s": 1643,
     "1950s": 59,
     "1960s": 1060,
     "1970s": 1239,
@@ -12,7 +12,7 @@
   },
   "upcomingCount": 100,
   "astronautCount": 10,
-  "eventCount": 26,
+  "eventCount": 27,
   "marsPhotos": true,
   "moonPhotoCount": 20,
   "astronautCatalogCount": 848

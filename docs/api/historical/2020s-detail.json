@@ -41323,6 +41323,33 @@
     ],
     "vid_urls": []
   },
+  "912a8aee-8fc2-47b4-81a5-040fa0e0a36f": {
+    "mission": {
+      "type": "Earth Science",
+      "orbit": {
+        "abbrev": "LEO",
+        "name": "Low Earth Orbit"
+      },
+      "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard."
+    },
+    "rocket_full_name": "Vega-C",
+    "pad_lat": 5.236,
+    "pad_lon": -52.775,
+    "mission_patches": [
+      {
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/iride2520vv31_mission_patch_20261223154125.png",
+        "priority": 10
+      }
+    ],
+    "vid_urls": [
+      {
+        "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w"
+      }
+    ]
+  },
   "__years__": [
     2020,
     2021,

@@ -1,135 +1,5 @@
 [
   {
-    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-    "name": "Vega-C | IRIDE 1",
-    "net": "2026-12-28T09:44:25Z",
-    "net_precision": {
-      "id": 0,
-      "name": "Second",
-      "abbrev": "SEC"
-    },
-    "status": {
-      "id": 1,
-      "name": "Go for Launch",
-      "abbrev": "Go"
-    },
-    "launch_service_provider": {
-      "id": 159,
-      "name": "Avio S.p.A",
-      "abbrev": "Avio",
-      "country": [
-        {
-          "id": 3,
-          "name": "Italy",
-          "alpha_2_code": "IT",
-          "alpha_3_code": "ITA",
-          "nationality_name": "Italian",
-          "nationality_name_composed": "Italo"
-        }
-      ]
-    },
-    "rocket": {
-      "configuration": {
-        "name": "Vega-C",
-        "full_name": "Vega-C",
-        "reusable": false
-      }
-    },
-    "mission": {
-      "name": "IRIDE 1",
-      "type": "Earth Science",
-      "orbit": {
-        "abbrev": "LEO",
-        "name": "Low Earth Orbit"
-      }
-    },
-    "pad": {
-      "name": "Ariane Launch Area 1 (ELV)",
-      "latitude": 5.236,
-      "longitude": -52.775,
-      "location": {
-        "name": "Guiana Space Centre, French Guiana",
-        "country": {
-          "id": 50,
-          "name": "French Guiana",
-          "alpha_2_code": "GF",
-          "alpha_3_code": "GUF",
-          "nationality_name": "French Guianan",
-          "nationality_name_composed": "Franco-Guiano"
-        }
-      }
-    },
-    "image": {
-      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg"
-    },
-    "webcast_live": true,
-    "vid_urls": [
-      {
-        "priority": 10,
-        "source": "youtube.com",
-        "publisher": "Avio SpA",
-        "title": "Vega C | Flight VV31 | IRIDE Nimbus SAR | Avio",
-        "description": "On December 28th at 06.44 AM local time (09.44 UTC; 10.44 AM CET), Avio will launch six Nimbus SAR satellites for the Italian IRIDE program.\n\nThe mission, designated “VV31”, will be carried out by a Vega-C launcher, the third operated by Avio, lifting off from the European Spaceport in French Guiana. The six Nimbus SAR will be released into a Low Earth Orbit at an altitude of about 550 km. The mission duration, from liftoff to the separation of the last satellite, is about 107 minutes. Nimbus SAR satellites are part of IRIDE, Italy’s Earth Observation program, owned by the Italian Space Agency (ASI) and developed under the National Recovery and Resilience Plan (PNRR), complemented by the National Complementary Plan (PNC), funded by the European Union – NextGenerationEU and the Preside...",
-        "feature_image": "https://i.ytimg.com/vi/bWJNVIyAQ1U/maxresdefault.jpg?v=6b22a5ae",
-        "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U",
-        "type": {
-          "id": 1,
-          "name": "Official Webcast"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-28T09:22:26Z",
-        "end_time": null,
-        "live": true
-      },
-      {
-        "priority": 11,
-        "source": "youtube.com",
-        "publisher": "European Space Agency, ESA",
-        "title": "IRIDE satellite launch on Vega-C (Official broadcast)",
-        "description": "The next six satellites in Italy's IRIDE Earth observation constellation are set to launch aboard a Vega-C rocket from Europe’s Spaceport in French Guiana on 28 December 2026.\n\nWatch live as the satellites begin their journey into orbit, adding advanced synthetic aperture radar (SAR) imaging capabilities to the IRIDE constellation and strengthening its ability to monitor Earth's surface.\n\nThe live broadcast begins at 10:25 CET, ahead of the scheduled 10:44 CET liftoff.\n\nCopyright information about our videos is available here: https://www.esa.int/publications/about-us/publications/copyright",
-        "feature_image": "https://i.ytimg.com/vi/Y4-I-_FLO8w/maxresdefault.jpg?v=6b2274a6",
-        "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
-        "type": {
-          "id": 1,
-          "name": "Official Webcast"
-        },
-        "language": {
-          "id": 1,
-          "name": "English",
-          "code": "en"
-        },
-        "start_time": "2026-12-28T09:23:33Z",
-        "end_time": null,
-        "live": true
-      }
-    ],
-    "mission_patches": [
-      {
-        "id": 1363,
-        "name": "IRIDE VV31 Patch",
-        "priority": 10,
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/mission_patch_images/iride2520vv31_mission_patch_20261223154125.png",
-        "agency": {
-          "response_mode": "list",
-          "id": 159,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/159/",
-          "name": "Avio S.p.A",
-          "abbrev": "Avio",
-          "type": {
-            "id": 3,
-            "name": "Commercial"
-          }
-        },
-        "response_mode": "normal"
-      }
-    ]
-  },
-  {
     "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
     "name": "Falcon 9 Block 5 | USSF-494",
     "net": "2026-12-30T01:20:00Z",
@@ -4303,7 +4173,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1066,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1066/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1066/",
           "name": "HyImpulse",
           "abbrev": "HYI",
           "type": {
@@ -4458,7 +4328,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1098,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/",
           "name": "Innospace",
           "abbrev": "IS",
           "type": {
@@ -4545,7 +4415,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -6054,7 +5924,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -7229,6 +7099,74 @@
     "image": {
       "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
+    },
+    "webcast_live": false,
+    "vid_urls": [],
+    "mission_patches": []
+  },
+  {
+    "id": "1e74ee8f-c0fe-4ad6-9db3-26ae953d8a2e",
+    "name": "Vulcan | SDA Tranche 2 Transport Layer B",
+    "net": "2027-12-31T00:00:00Z",
+    "net_precision": {
+      "id": 14,
+      "name": "Year",
+      "abbrev": "Y"
+    },
+    "status": {
+      "id": 2,
+      "name": "To Be Determined",
+      "abbrev": "TBD"
+    },
+    "launch_service_provider": {
+      "id": 124,
+      "name": "United Launch Alliance",
+      "abbrev": "ULA",
+      "country": [
+        {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      ]
+    },
+    "rocket": {
+      "configuration": {
+        "name": "Vulcan",
+        "full_name": "Vulcan",
+        "reusable": false
+      }
+    },
+    "mission": {
+      "name": "SDA Tranche 2 Transport Layer B",
+      "type": "Government/Top Secret",
+      "orbit": {
+        "abbrev": "PO",
+        "name": "Polar Orbit"
+      }
+    },
+    "pad": {
+      "name": "Space Launch Complex 3E",
+      "latitude": 34.64,
+      "longitude": -120.5895,
+      "location": {
+        "name": "Vandenberg SFB, CA, USA",
+        "country": {
+          "id": 2,
+          "name": "United States of America",
+          "alpha_2_code": "US",
+          "alpha_3_code": "USA",
+          "nationality_name": "American",
+          "nationality_name_composed": "Americano"
+        }
+      }
+    },
+    "image": {
+      "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vulcan_image_20240107162928.jpeg",
+      "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193953.jpeg"
     },
     "webcast_live": false,
     "vid_urls": [],
