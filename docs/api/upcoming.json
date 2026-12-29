@@ -2,11 +2,11 @@
   {
     "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
     "name": "Falcon 9 Block 5 | USSF-494",
-    "net": "2026-12-30T01:20:00Z",
+    "net": "2026-12-30T01:28:11Z",
     "net_precision": {
-      "id": 1,
-      "name": "Minute",
-      "abbrev": "MIN"
+      "id": 0,
+      "name": "Second",
+      "abbrev": "SEC"
     },
     "status": {
       "id": 1,
@@ -70,8 +70,8 @@
         "source": "youtube.com",
         "publisher": "The Space Devs",
         "title": "SpaceX USSF-494",
-        "description": "On Wednesday December 30, 2026 at 01:20 UTC, SpaceX will launch the USSF-494 mission with a Falcon 9 Block 5 from Space Launch Complex 4E at Vandenberg SFB, CA, USA.\n\nDescription generated from the Launch Library 2 API.\n——————————————————————\nObject in the Launch Library 2 API: https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/\nRelated news in the Spaceflight News API: https://api.spaceflightnewsapi.net/v4/articles/?launch=0825dab9-0f0f-4855-818e-3e88038d5799\n——————————————————————\n\nRehosted on YouTube by The Space Devs.\nSupport our work on https://www.patreon.com/TheSpaceDevs\n——————————————————————\nWebsite: https://thespacedevs.com\nX: https://x.com/thespacedevs\nDiscord: https://discord.com/invite/p7ntkNA\n——————————————————————\n\nOriginal video: https://x....",
-        "feature_image": "https://i.ytimg.com/vi/uIQvVStUl_k/hqdefault.jpg?v=6b2e1359",
+        "description": "On Wednesday December 30, 2026 at 01:28 UTC, SpaceX will launch the USSF-494 mission with a Falcon 9 Block 5 from Space Launch Complex 4E at Vandenberg SFB, CA, USA.\n\nDescription generated from the Launch Library 2 API.\n——————————————————————\nObject in the Launch Library 2 API: https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/\nRelated news in the Spaceflight News API: https://api.spaceflightnewsapi.net/v4/articles/?launch=0825dab9-0f0f-4855-818e-3e88038d5799\n——————————————————————\n\nRehosted on YouTube by The Space Devs.\nSupport our work on https://www.patreon.com/TheSpaceDevs\n——————————————————————\nWebsite: https://thespacedevs.com\nX: https://x.com/thespacedevs\nDiscord: https://discord.com/invite/p7ntkNA\n——————————————————————\n\nOriginal video: https://x....",
+        "feature_image": "https://i.ytimg.com/vi/uIQvVStUl_k/hqdefault.jpg?v=6b33e1fd",
         "url": "https://www.youtube.com/watch?v=uIQvVStUl_k",
         "type": {
           "id": 4,
@@ -82,7 +82,28 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-30T01:08:00Z",
+        "start_time": "2026-12-30T01:16:00Z",
+        "end_time": null,
+        "live": false
+      },
+      {
+        "priority": 9,
+        "source": "youtube.com",
+        "publisher": "Spaceflight Now",
+        "title": "SpaceX Falcon 9 rocket launches from California on secretive mission for U.S. Space Force",
+        "description": "Watch live coverage as SpaceX launches a Falcon 9 rocket from California carrying a classified payload for the U.S. Space Force. Liftoff from Space Launch Complex 4E (SLC-4E) at Vandenberg Space Force Base is scheduled at 5:28 p.m. PST on Tuesday, Dec. 29 (8:28 p.m. EST / 0128 UTC on Wednesday, Dec. 30).\n\nThe first-stage booster, serial number B1082, launching for an 28th time, will land on the drone ship 'Of Course I Still Love You' about 8.5 minutes into the flight.\n\nThe USSF-494 mission will take a south-easterly trajectory upon departure from Vandenberg. \n\nLive commentary from Spaceflight Now's Will Robinson-Smith will be provided starting about 30 minutes prior to launch.\n\nVideos like this are made possible by the support of our members. Join this channel to get access to perks:\n...",
+        "feature_image": "https://i.ytimg.com/vi/kHD2ATjdk3g/maxresdefault.jpg?v=6b32d209",
+        "url": "https://www.youtube.com/watch?v=kHD2ATjdk3g",
+        "type": {
+          "id": 3,
+          "name": "Unofficial Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2026-12-30T00:58:00Z",
         "end_time": null,
         "live": false
       },
@@ -103,7 +124,7 @@
           "name": "English",
           "code": "en"
         },
-        "start_time": "2026-12-30T01:08:00Z",
+        "start_time": "2026-12-30T01:16:00Z",
         "end_time": null,
         "live": false
       }
@@ -386,9 +407,9 @@
       "abbrev": "MIN"
     },
     "status": {
-      "id": 8,
-      "name": "To Be Confirmed",
-      "abbrev": "TBC"
+      "id": 1,
+      "name": "Go for Launch",
+      "abbrev": "Go"
     },
     "launch_service_provider": {
       "id": 124,
@@ -738,7 +759,7 @@
         "agency": {
           "response_mode": "list",
           "id": 115,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/115/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/115/?format=json",
           "name": "Arianespace",
           "abbrev": "ASA",
           "type": {
@@ -1184,7 +1205,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -1543,7 +1564,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -1669,8 +1690,8 @@
     },
     "pad": {
       "name": "Launch Complex 36A",
-      "latitude": 28.4705556,
-      "longitude": -80.542194,
+      "latitude": 28.471819,
+      "longitude": -80.538195,
       "location": {
         "name": "Cape Canaveral SFS, FL, USA",
         "country": {
@@ -2009,8 +2030,8 @@
     },
     "pad": {
       "name": "Space Launch Complex 14",
-      "latitude": 28.49103,
-      "longitude": -80.54687,
+      "latitude": 28.491125,
+      "longitude": -80.547175,
       "location": {
         "name": "Cape Canaveral SFS, FL, USA",
         "country": {
@@ -2289,8 +2310,8 @@
     },
     "pad": {
       "name": "Launch Complex 36A",
-      "latitude": 28.4705556,
-      "longitude": -80.542194,
+      "latitude": 28.471819,
+      "longitude": -80.538195,
       "location": {
         "name": "Cape Canaveral SFS, FL, USA",
         "country": {
@@ -3037,8 +3058,8 @@
     },
     "pad": {
       "name": "Launch Complex 36A",
-      "latitude": 28.4705556,
-      "longitude": -80.542194,
+      "latitude": 28.471819,
+      "longitude": -80.538195,
       "location": {
         "name": "Cape Canaveral SFS, FL, USA",
         "country": {
@@ -3202,7 +3223,7 @@
         "agency": {
           "response_mode": "list",
           "id": 27,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/27/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/27/",
           "name": "European Space Agency",
           "abbrev": "ESA",
           "type": {
@@ -4008,8 +4029,8 @@
     },
     "pad": {
       "name": "Launch Complex 36A",
-      "latitude": 28.4705556,
-      "longitude": -80.542194,
+      "latitude": 28.471819,
+      "longitude": -80.538195,
       "location": {
         "name": "Cape Canaveral SFS, FL, USA",
         "country": {
@@ -4328,7 +4349,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1098,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/?format=api",
           "name": "Innospace",
           "abbrev": "IS",
           "type": {
