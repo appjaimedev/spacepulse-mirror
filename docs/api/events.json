@@ -1,31 +1,5 @@
 [
   {
-    "id": 1586,
-    "name": "US EVA-103",
-    "type": {
-      "id": 3,
-      "name": "EVA"
-    },
-    "date": "2026-12-27T12:30:00Z",
-    "description": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will perform the 2nd of up to 3 EVAs to replace a pump module in the ISS port side’s cooling loop that failed on 21 December 2026. They will remove the failed pump module and temporarily stow the unit. The crew then will install the spare pump module by hooking up bolts and electrical connectors. If time permits, the crew also will store the failed pump in its permanent storage location on the space station.",
-    "video_url": null,
-    "launch": null,
-    "feature_image": null
-  },
-  {
-    "id": 1587,
-    "name": "Artemis III SLS Wet Dress Rehearsal Rollout",
-    "type": {
-      "id": 27,
-      "name": "Rollout"
-    },
-    "date": "2026-12-28T11:00:00Z",
-    "description": "NASA will roll out their third fully stacked Space Launch System (SLS) rocket (without the payload section) to LC-39B of the Kennedy Space Center for a Wet Dress Rehearsal to be conducted in early January 2027. The rollout is expected to take up to 12 hours.",
-    "video_url": null,
-    "launch": null,
-    "feature_image": null
-  },
-  {
     "id": 1590,
     "name": "US EVA-104",
     "type": {
@@ -33,7 +7,7 @@
       "name": "EVA"
     },
     "date": "2026-12-29T12:30:00Z",
-    "description": "Two astronauts will perform the 3rd of 3 EVAs to replace a pump module in the ISS port side’s cooling loop that failed on 21 December 2026. They will continue installing the spare pump module, including connecting the fluid connectors to the new pump module. The crew also will store the failed pump in its permanent storage location on the space station.",
+    "description": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will perform the 3rd of 3 EVAs to replace a pump module in the ISS port side’s cooling loop that failed on 21 December 2026. They will continue installing the spare pump module, including connecting the fluid connectors to the new pump module. The crew also will store the failed pump in its permanent storage location on the space station.",
     "video_url": null,
     "launch": null,
     "feature_image": null

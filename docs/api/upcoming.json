@@ -1184,7 +1184,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -3202,7 +3202,7 @@
         "agency": {
           "response_mode": "list",
           "id": 27,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/27/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/27/?format=json",
           "name": "European Space Agency",
           "abbrev": "ESA",
           "type": {
