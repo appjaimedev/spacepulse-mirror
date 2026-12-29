@@ -41023,7 +41023,7 @@
         "abbrev": "Sub",
         "name": "Suborbital"
       },
-      "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD."
+      "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program. This launch was the first HASTE launch conducted for the U.S. Space Force’s Space Systems Command’s System Delta 80's Rocket Systems Launch Program (RSLP) in support of missile defense."
     },
     "rocket_full_name": "Electron",
     "pad_lat": 37.833262,
