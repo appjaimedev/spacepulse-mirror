@@ -496,7 +496,7 @@
         "agency": {
           "response_mode": "list",
           "id": 181,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/181/?format=json",
           "name": "National Reconnaissance Office",
           "abbrev": "NRO",
           "type": {
@@ -4547,7 +4547,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1098,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/",
           "name": "Innospace",
           "abbrev": "IS",
           "type": {
@@ -6143,7 +6143,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
