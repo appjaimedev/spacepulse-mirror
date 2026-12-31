@@ -676,7 +676,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1083,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1083/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1083/",
           "name": "Space One",
           "abbrev": "Space One",
           "type": {
@@ -895,7 +895,7 @@
         "agency": {
           "response_mode": "list",
           "id": 115,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/115/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/115/",
           "name": "Arianespace",
           "abbrev": "ASA",
           "type": {
@@ -4591,7 +4591,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
