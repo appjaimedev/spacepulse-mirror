@@ -895,7 +895,7 @@
         "agency": {
           "response_mode": "list",
           "id": 115,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/115/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/115/?format=json",
           "name": "Arianespace",
           "abbrev": "ASA",
           "type": {
@@ -3378,7 +3378,7 @@
         "agency": {
           "response_mode": "list",
           "id": 27,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/27/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/27/?format=json",
           "name": "European Space Agency",
           "abbrev": "ESA",
           "type": {
