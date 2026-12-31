@@ -2,16 +2,16 @@
   {
     "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
     "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-    "net": "2027-01-07T23:49:00Z",
+    "net": "2027-01-07T23:59:00Z",
     "net_precision": {
       "id": 1,
       "name": "Minute",
       "abbrev": "MIN"
     },
     "status": {
-      "id": 8,
-      "name": "To Be Confirmed",
-      "abbrev": "TBC"
+      "id": 1,
+      "name": "Go for Launch",
+      "abbrev": "Go"
     },
     "launch_service_provider": {
       "id": 121,
@@ -64,7 +64,50 @@
       "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg"
     },
     "webcast_live": false,
-    "vid_urls": [],
+    "vid_urls": [
+      {
+        "priority": 1,
+        "source": "youtube.com",
+        "publisher": "The Space Devs",
+        "title": "SpaceX Amazon Leo (LF-05)",
+        "description": "On Thursday January 07, 2027 at 23:59 UTC, SpaceX will launch the Amazon Leo (LF-05) mission with a Falcon 9 Block 5 from Space Launch Complex 40 at Cape Canaveral SFS, FL, USA.\n\nDescription generated from the Launch Library 2 API.\n——————————————————————\nObject in the Launch Library 2 API: https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/\nRelated news in the Spaceflight News API: https://api.spaceflightnewsapi.net/v4/articles/?launch=c277ebf9-3ce3-49d6-b212-2f350a2b89ee\n——————————————————————\n\nRehosted on YouTube by The Space Devs.\nSupport our work on https://www.patreon.com/TheSpaceDevs\n——————————————————————\nWebsite: https://thespacedevs.com\nX: https://x.com/thespacedevs\nDiscord: https://discord.com/invite/p7ntkNA\n——————————————————————\n\nOriginal video...",
+        "feature_image": "https://i.ytimg.com/vi/OieIynvKKUs/maxresdefault.jpg?v=6b369751",
+        "url": "https://www.youtube.com/watch?v=OieIynvKKUs",
+        "type": {
+          "id": 4,
+          "name": "Unofficial Re-stream"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2027-01-07T23:47:00Z",
+        "end_time": null,
+        "live": false
+      },
+      {
+        "priority": 10,
+        "source": "x.com",
+        "publisher": "SpaceX",
+        "title": "LF-05 Mission",
+        "description": "Livestream on X",
+        "feature_image": "https://pbs.twimg.com/media/Ha4RvcFXoAA42FI.jpg",
+        "url": "https://x.com/i/broadcasts/2ReNZvEprgWVBZ",
+        "type": {
+          "id": 1,
+          "name": "Official Webcast"
+        },
+        "language": {
+          "id": 1,
+          "name": "English",
+          "code": "en"
+        },
+        "start_time": "2027-01-07T23:47:00Z",
+        "end_time": null,
+        "live": false
+      }
+    ],
     "mission_patches": []
   },
   {
@@ -1719,7 +1762,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -3378,7 +3421,7 @@
         "agency": {
           "response_mode": "list",
           "id": 27,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/27/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/27/",
           "name": "European Space Agency",
           "abbrev": "ESA",
           "type": {
@@ -4349,7 +4392,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1066,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1066/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1066/",
           "name": "HyImpulse",
           "abbrev": "HYI",
           "type": {
@@ -6100,7 +6143,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -6792,7 +6835,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1041,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1041/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1041/",
           "name": "United States Space Force",
           "abbrev": "USSF",
           "type": {
