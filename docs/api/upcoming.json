@@ -938,7 +938,7 @@
         "agency": {
           "response_mode": "list",
           "id": 115,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/115/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/115/?format=json",
           "name": "Arianespace",
           "abbrev": "ASA",
           "type": {
@@ -2940,7 +2940,7 @@
   },
   {
     "id": "dfac5ab7-7017-454f-b6cf-eeed277a97b5",
-    "name": "LVM-3 | Gaganyaan-1",
+    "name": "LVM-3 | Gaganyaan G1",
     "net": "2027-03-31T00:00:00Z",
     "net_precision": {
       "id": 8,
@@ -2975,7 +2975,7 @@
       }
     },
     "mission": {
-      "name": "Gaganyaan-1",
+      "name": "Gaganyaan G1",
       "type": "Test Flight",
       "orbit": {
         "abbrev": "LEO",
@@ -3421,7 +3421,7 @@
         "agency": {
           "response_mode": "list",
           "id": 27,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/27/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/27/?format=json",
           "name": "European Space Agency",
           "abbrev": "ESA",
           "type": {
@@ -6143,7 +6143,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -6835,7 +6835,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1041,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1041/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1041/",
           "name": "United States Space Force",
           "abbrev": "USSF",
           "type": {
