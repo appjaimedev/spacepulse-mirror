@@ -1762,7 +1762,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
@@ -3421,7 +3421,7 @@
         "agency": {
           "response_mode": "list",
           "id": 27,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/27/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/27/",
           "name": "European Space Agency",
           "abbrev": "ESA",
           "type": {
@@ -4547,7 +4547,7 @@
         "agency": {
           "response_mode": "list",
           "id": 1098,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/1098/",
           "name": "Innospace",
           "abbrev": "IS",
           "type": {
@@ -4634,7 +4634,7 @@
         "agency": {
           "response_mode": "list",
           "id": 121,
-          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/?format=json",
+          "url": "https://ll.thespacedevs.com/2.3.0/agencies/121/",
           "name": "SpaceX",
           "abbrev": "SpX",
           "type": {
